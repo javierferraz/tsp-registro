@@ -1,0 +1,36 @@
+{
+ "id": "bb004bd297e41444",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-28T20:15:09.243931Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-11-28-10"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-11-28-10:n1-ee2a0c48266aef09",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-11-28T18:06:28Z",
+  "actualizada": "2026-11-28T18:33:19Z",
+  "tarjeta": "S-1350",
+  "repo": "2611-funky-monkey",
+  "tamano": "M",
+  "modelo": "claude-opus-5-5",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 27,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 6
+  },
+  "commits": 2,
+  "rama": "t2026112810-userassist",
+  "subida": true,
+  "con_informe": true
+ }
+}

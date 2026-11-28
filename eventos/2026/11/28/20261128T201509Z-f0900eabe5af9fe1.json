@@ -1,0 +1,28 @@
+{
+ "id": "f0900eabe5af9fe1",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-28T20:15:09.210655Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1356"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1356",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-11-28T19:59:23Z",
+  "actualizada": "2026-11-28T19:59:23Z",
+  "huella_texto": "53b93a74e30f3a1f",
+  "notas": 1,
+  "etiquetas": [
+   "barrido"
+  ],
+  "prioridad": "media"
+ }
+}
