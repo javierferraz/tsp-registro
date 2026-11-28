@@ -1,0 +1,26 @@
+{
+ "id": "1a0288cd7d0d3dd0",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-28T22:15:51.168895Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1352"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1352:n1-d6736e169cc90c30",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-11-28T18:25:21Z",
+  "actualizada": "2026-11-28T20:32:07Z",
+  "huella_texto": "db3c5cc3e399bdf1",
+  "notas": 5,
+  "app": "Release Factory",
+  "check": "ojos"
+ }
+}
