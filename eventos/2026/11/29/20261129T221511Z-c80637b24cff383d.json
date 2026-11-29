@@ -1,0 +1,37 @@
+{
+ "id": "c80637b24cff383d",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T22:15:11.421902Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1377"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1377",
+ "datos": {
+  "estado": "validar",
+  "revision": 2,
+  "creada": "2026-11-29T20:15:15Z",
+  "actualizada": "2026-11-29T21:13:44Z",
+  "huella_texto": "bb6d9ab5f14df4dd",
+  "notas": 3,
+  "app": "Proud Peacock",
+  "check": "ojos",
+  "commits": [
+   "de1b39b4f586"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-11-29T21:13:44Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

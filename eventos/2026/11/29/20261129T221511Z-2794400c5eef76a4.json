@@ -1,0 +1,35 @@
+{
+ "id": "2794400c5eef76a4",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T22:15:11.426878Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-11-29-06"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-11-29-06:n1-87e94443a0704386",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-11-29T19:51:31Z",
+  "actualizada": "2026-11-29T20:31:42Z",
+  "repo": "2606-clever-cat",
+  "tamano": "S",
+  "modelo": "claude-opus-5-5",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 40,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 5
+  },
+  "commits": 1,
+  "rama": "feat/tab-copy-path",
+  "subida": true,
+  "con_informe": true
+ }
+}
