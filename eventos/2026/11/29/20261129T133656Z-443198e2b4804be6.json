@@ -1,0 +1,19 @@
+{
+ "id": "443198e2b4804be6",
+ "tipo": "tarea.lista",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T13:36:56.160877Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1365"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1365:alta:1:tarea.lista",
+ "datos": {
+  "motivo": "tablero: propuesta -> validar (claude)"
+ }
+}

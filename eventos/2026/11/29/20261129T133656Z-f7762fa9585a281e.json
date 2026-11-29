@@ -1,0 +1,22 @@
+{
+ "id": "f7762fa9585a281e",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T13:36:56.168687Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1365"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1365:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1365 a Por validar",
+  "commits": [
+   "6b0b92e145dc"
+  ]
+ }
+}
