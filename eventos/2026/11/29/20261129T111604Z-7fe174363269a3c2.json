@@ -1,0 +1,23 @@
+{
+ "id": "7fe174363269a3c2",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T11:16:04.839124Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1360"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1360:sync4:0:tarea.entregada",
+ "datos": {
+  "resumen": "S-1360 a Por validar",
+  "commits": [
+   "fd57301a6519",
+   "eb55c59bb94c"
+  ]
+ }
+}
