@@ -1,0 +1,50 @@
+{
+ "id": "83606e414b77ddeb",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T10:15:56.731047Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1188"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1188:n2-1c7a564b6bf9fe6c",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 23,
+  "creada": "2026-11-13T00:31:14Z",
+  "actualizada": "2026-11-29T08:58:25Z",
+  "huella_texto": "9d3ad9f702121849",
+  "notas": 46,
+  "app": "Funky Monkey",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "9077f02fe8c3",
+   "7a2592a56c83",
+   "da65d60de606",
+   "092b2d6af764",
+   "0484e4412415",
+   "81b986254f4b",
+   "77bb737ede7c",
+   "6c3cef1bd053",
+   "337a09843be8",
+   "b3fa2ad2bd05",
+   "16ad37e8eaa4",
+   "113368cf5dd2",
+   "ef11b7215ad6",
+   "0b704a5e1d14",
+   "0b3a4cc595fb",
+   "025129f7f7e5",
+   "2ff9ea5693e9",
+   "4cd6b34b342d",
+   "ca56ecea1581"
+  ]
+ }
+}
