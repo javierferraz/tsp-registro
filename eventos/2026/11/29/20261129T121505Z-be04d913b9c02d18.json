@@ -1,0 +1,51 @@
+{
+ "id": "be04d913b9c02d18",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T12:15:05.397847Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-656"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-656:n1-e75ea7f7a5f399b2",
+ "datos": {
+  "estado": "validar",
+  "revision": 12,
+  "creada": "2026-10-14T21:15:57Z",
+  "actualizada": "2026-11-29T11:44:11Z",
+  "huella_texto": "609d1d40ec76c8d0",
+  "notas": 21,
+  "app": "Diligent Beaver",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "baja",
+  "check": "ojos",
+  "commits": [
+   "b446f5ccba33",
+   "0f5dac4beccc",
+   "6a8f77c2ee60",
+   "6ffb3c91267c",
+   "bf99d0abab33",
+   "05fa6849a38d",
+   "cfbd036e3195",
+   "a663c2e95b79",
+   "6275ef15c180",
+   "392525e7e0c2",
+   "9678443e2718"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "validar",
+    "fecha": "2026-11-29T11:44:11Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
