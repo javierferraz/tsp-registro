@@ -1,0 +1,29 @@
+{
+ "id": "7fb4f311836fdffa",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T20:15:21.179690Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1366"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1366:n1-1431adb75025a8c2",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-11-29T14:22:51Z",
+  "actualizada": "2026-11-29T19:49:24Z",
+  "huella_texto": "4a734bb436d96bec",
+  "notas": 3,
+  "app": "Mindful Meerkat",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

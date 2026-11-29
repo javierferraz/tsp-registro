@@ -1,0 +1,29 @@
+{
+ "id": "2db4e0dee6846be8",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T20:15:21.224644Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1374"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1374",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-11-29T19:45:23Z",
+  "actualizada": "2026-11-29T19:55:47Z",
+  "huella_texto": "57fca31824b9783b",
+  "notas": 3,
+  "app": "Measuring Marmot",
+  "etiquetas": [
+   "linux"
+  ],
+  "prioridad": "alta"
+ }
+}

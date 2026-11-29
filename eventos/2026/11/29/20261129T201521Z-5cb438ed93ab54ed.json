@@ -1,0 +1,25 @@
+{
+ "id": "5cb438ed93ab54ed",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T20:15:21.172375Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1364"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1364:n2-b578512a94c7509d",
+ "datos": {
+  "estado": "curso",
+  "revision": 8,
+  "creada": "2026-11-29T12:45:47Z",
+  "actualizada": "2026-11-29T19:51:11Z",
+  "huella_texto": "bf5b752fba375093",
+  "notas": 15,
+  "app": "Measuring Mole"
+ }
+}
