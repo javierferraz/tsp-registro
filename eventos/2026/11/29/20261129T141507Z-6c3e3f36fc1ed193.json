@@ -1,0 +1,39 @@
+{
+ "id": "6c3e3f36fc1ed193",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T14:15:07.507716Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1364"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1364",
+ "datos": {
+  "estado": "curso",
+  "revision": 4,
+  "creada": "2026-11-29T12:45:47Z",
+  "actualizada": "2026-11-29T13:35:23Z",
+  "huella_texto": "bf5b752fba375093",
+  "notas": 7,
+  "app": "Measuring Mole",
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "info",
+    "fecha": "2026-11-29T12:49:17Z",
+    "por": "claude"
+   },
+   {
+    "de": "info",
+    "a": "curso",
+    "fecha": "2026-11-29T12:49:55Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
