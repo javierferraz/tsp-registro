@@ -1,0 +1,33 @@
+{
+ "id": "4bf6a0db55066d0b",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T06:15:09.343016Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1343"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1343:n2-d056505ffc8d4deb",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-11-28T11:55:47Z",
+  "actualizada": "2026-11-29T02:03:33Z",
+  "huella_texto": "4bdf7aae0a9843e6",
+  "notas": 4,
+  "app": "Orderly Owl",
+  "etiquetas": [
+   "site"
+  ],
+  "check": "ojos",
+  "commits": [
+   "cf95d6fd76b2",
+   "e9332355e728"
+  ]
+ }
+}

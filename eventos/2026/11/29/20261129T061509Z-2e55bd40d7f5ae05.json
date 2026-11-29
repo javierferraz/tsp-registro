@@ -1,0 +1,33 @@
+{
+ "id": "2e55bd40d7f5ae05",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T06:15:09.309197Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1329"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1329:n5-688d70437c7818b6",
+ "datos": {
+  "estado": "validar",
+  "revision": 6,
+  "creada": "2026-11-27T08:58:09Z",
+  "actualizada": "2026-11-29T02:03:33Z",
+  "huella_texto": "197afaabd2bf3458",
+  "notas": 12,
+  "app": "Sharp Crab",
+  "etiquetas": [
+   "app"
+  ],
+  "check": "ojos",
+  "commits": [
+   "d82d98f42de9",
+   "8c64bc9a703f"
+  ]
+ }
+}

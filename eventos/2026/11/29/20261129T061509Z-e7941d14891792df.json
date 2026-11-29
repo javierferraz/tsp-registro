@@ -1,0 +1,35 @@
+{
+ "id": "e7941d14891792df",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T06:15:09.371462Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1350"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1350:n2-0cc69ac6cc14019d",
+ "datos": {
+  "estado": "validar",
+  "revision": 5,
+  "creada": "2026-11-28T18:05:11Z",
+  "actualizada": "2026-11-29T02:03:33Z",
+  "huella_texto": "5bdc76ad1f2b4d77",
+  "notas": 10,
+  "app": "Funky Monkey",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "9077f02fe8c3",
+   "aa7c7b9d4a04",
+   "b27a9ef9c35b"
+  ]
+ }
+}

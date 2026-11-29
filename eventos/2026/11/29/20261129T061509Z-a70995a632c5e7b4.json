@@ -1,0 +1,30 @@
+{
+ "id": "a70995a632c5e7b4",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T06:15:09.318588Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1336"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1336:n3-2dd70f4a44750163",
+ "datos": {
+  "estado": "validar",
+  "revision": 5,
+  "creada": "2026-11-27T23:44:31Z",
+  "actualizada": "2026-11-29T02:03:33Z",
+  "huella_texto": "efeb11c6c505c406",
+  "notas": 8,
+  "app": "Handy Raccoon",
+  "check": "ojos",
+  "commits": [
+   "b7f3d28aeeac",
+   "d966d470558d"
+  ]
+ }
+}

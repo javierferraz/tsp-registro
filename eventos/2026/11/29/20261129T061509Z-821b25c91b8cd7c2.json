@@ -1,0 +1,42 @@
+{
+ "id": "821b25c91b8cd7c2",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-29T06:15:09.292761Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-658"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-658:n3-50591f5cc2e0f27d",
+ "datos": {
+  "estado": "validar",
+  "revision": 15,
+  "creada": "2026-10-14T21:15:59Z",
+  "actualizada": "2026-11-29T02:03:33Z",
+  "huella_texto": "23cc1abe87682e83",
+  "notas": 25,
+  "app": "Sneaky Spider",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "baja",
+  "check": "ojos",
+  "commits": [
+   "d966d470558d",
+   "2330f447da2f",
+   "08ee773f7b18",
+   "b99bd1ee7929",
+   "b890c76116a9",
+   "ed4f2414d134",
+   "72f05d579e7f",
+   "8aa39ec8e1be",
+   "02575fdd5c02",
+   "63bd853bca01"
+  ]
+ }
+}
