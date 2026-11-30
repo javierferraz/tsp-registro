@@ -1,0 +1,22 @@
+{
+ "id": "28b901b4960b84c9",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T06:15:39.780519Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-vigia-releases"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:tsp-vigia-releases:46270224117",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-11-29T13:58:00.000000Z",
+  "origen": "github",
+  "detalle": "run 46270224117: success"
+ }
+}

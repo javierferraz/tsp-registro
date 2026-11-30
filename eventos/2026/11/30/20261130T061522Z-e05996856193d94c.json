@@ -1,0 +1,46 @@
+{
+ "id": "e05996856193d94c",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T06:15:22.115549Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-659"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-659:n2-2117502446c28a5c",
+ "datos": {
+  "estado": "hecha",
+  "revision": 10,
+  "creada": "2026-10-14T21:16:00Z",
+  "actualizada": "2026-11-30T02:05:08Z",
+  "huella_texto": "a534363cf1d37591",
+  "notas": 14,
+  "app": "Tidy Koala",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "baja",
+  "commits": [
+   "8972a1da0a11",
+   "32b52156c841",
+   "26a6fd6be680",
+   "c464c3166664",
+   "46ff571e11ae",
+   "2eba2ff1b83e",
+   "597af39585c9"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-11-30T02:05:08Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

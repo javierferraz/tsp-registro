@@ -1,0 +1,50 @@
+{
+ "id": "e668af90e29cfd89",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T06:15:22.199442Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1363"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1363:n4-29d56000b0cc14ad",
+ "datos": {
+  "estado": "validar",
+  "revision": 9,
+  "creada": "2026-11-29T12:45:20Z",
+  "actualizada": "2026-11-30T06:11:21Z",
+  "huella_texto": "6dc687c597ad29c7",
+  "notas": 17,
+  "app": "Mindful Meerkat",
+  "check": "ojos",
+  "commits": [
+   "774549a32c44",
+   "14df818c9dd5",
+   "070bdb4f78d9",
+   "ad3142cb573c",
+   "25371b54061a",
+   "3e77c6f92cf6",
+   "fdb61edf5f50",
+   "d19f05792606",
+   "8d5c027ed228",
+   "733a4eae5546",
+   "8f2699cb206c",
+   "9b5513bcc1a2",
+   "fb6a2caf7a19",
+   "9e5054259040"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-11-30T06:11:21Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

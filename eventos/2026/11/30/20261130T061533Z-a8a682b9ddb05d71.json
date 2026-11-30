@@ -1,0 +1,22 @@
+{
+ "id": "a8a682b9ddb05d71",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T06:15:33.741575Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "planificador"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:planificador:46280268859",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-11-29T15:46:17.000000Z",
+  "origen": "github",
+  "detalle": "run 46280268859: success"
+ }
+}

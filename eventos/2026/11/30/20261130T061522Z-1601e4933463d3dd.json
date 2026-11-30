@@ -1,0 +1,45 @@
+{
+ "id": "1601e4933463d3dd",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T06:15:22.135760Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-984"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-984:n2-ae6c7b6690808118",
+ "datos": {
+  "estado": "hecha",
+  "revision": 12,
+  "creada": "2026-10-25T06:43:31Z",
+  "actualizada": "2026-11-30T02:05:08Z",
+  "huella_texto": "a497447b1b730083",
+  "notas": 17,
+  "app": "Agile Ant",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "e69effe649b0",
+   "12d743d30b42",
+   "1e24cb96da4c",
+   "04c88af24f0b",
+   "58c2db78024f",
+   "01ca162740bd"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-11-30T02:05:08Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
