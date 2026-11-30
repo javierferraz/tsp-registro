@@ -1,0 +1,21 @@
+{
+ "id": "7728ab71516a318b",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T22:50:22.630091Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1423"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1423:alta",
+ "datos": {
+  "titulo": "S-1423",
+  "repo": "2606-clever-cat",
+  "tipo_trabajo": "tablero"
+ }
+}
