@@ -1,0 +1,23 @@
+{
+ "id": "0175aa8bdeee0535",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T09:58:58.036820Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1384"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1384:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1384 a Por validar",
+  "commits": [
+   "d7e7c4824be4",
+   "60f0179f47b4"
+  ]
+ }
+}
