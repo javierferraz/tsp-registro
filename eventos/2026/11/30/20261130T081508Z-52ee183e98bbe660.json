@@ -1,0 +1,29 @@
+{
+ "id": "52ee183e98bbe660",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T08:15:08.300677Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1377"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1377:n2-516c9ce6f1048e04",
+ "datos": {
+  "estado": "validar",
+  "revision": 5,
+  "creada": "2026-11-29T20:15:15Z",
+  "actualizada": "2026-11-30T06:17:37Z",
+  "huella_texto": "bb6d9ab5f14df4dd",
+  "notas": 8,
+  "app": "Proud Peacock",
+  "check": "ojos",
+  "commits": [
+   "de1b39b4f586"
+  ]
+ }
+}

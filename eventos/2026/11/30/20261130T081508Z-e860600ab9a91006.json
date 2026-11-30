@@ -1,0 +1,29 @@
+{
+ "id": "e860600ab9a91006",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T08:15:08.262272Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1068"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1068:n1-03fb4baf85b07876",
+ "datos": {
+  "estado": "adelante",
+  "revision": 7,
+  "creada": "2026-11-01T10:53:25Z",
+  "actualizada": "2026-11-30T06:17:35Z",
+  "huella_texto": "1bc83aa1d527a59f",
+  "notas": 3,
+  "etiquetas": [
+   "fallo",
+   "tablero"
+  ],
+  "modelo": "sonnet"
+ }
+}

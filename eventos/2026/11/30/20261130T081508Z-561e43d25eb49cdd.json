@@ -1,0 +1,34 @@
+{
+ "id": "561e43d25eb49cdd",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T08:15:08.290341Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1371"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1371:n1-3ac6747bc3123a7b",
+ "datos": {
+  "estado": "curso",
+  "revision": 2,
+  "creada": "2026-11-29T19:42:57Z",
+  "actualizada": "2026-11-30T07:33:27Z",
+  "huella_texto": "41814fb8455e2e46",
+  "notas": 3,
+  "app": "Measuring Marmot",
+  "prioridad": "media",
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-11-30T07:33:27Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
