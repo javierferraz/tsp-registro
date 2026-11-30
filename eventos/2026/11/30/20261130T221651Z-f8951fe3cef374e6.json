@@ -1,0 +1,33 @@
+{
+ "id": "f8951fe3cef374e6",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T22:16:51.449730Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1416"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1416",
+ "datos": {
+  "estado": "curso",
+  "revision": 5,
+  "creada": "2026-11-30T20:16:29Z",
+  "actualizada": "2026-11-30T22:11:20Z",
+  "huella_texto": "04f581613bf17be6",
+  "notas": 9,
+  "prioridad": "media",
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-11-30T21:34:33Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

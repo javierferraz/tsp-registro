@@ -1,0 +1,29 @@
+{
+ "id": "d7c2c5e4243c8e94",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T22:16:53.097414Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1419"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1419",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-11-30T20:46:34Z",
+  "actualizada": "2026-11-30T20:46:34Z",
+  "huella_texto": "7f9794ac667a4f77",
+  "notas": 1,
+  "app": "Quick Mouse",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

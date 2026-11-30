@@ -1,0 +1,26 @@
+{
+ "id": "2428e05778b37868",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T22:16:53.121513Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1420"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1420",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-11-30T20:46:42Z",
+  "actualizada": "2026-11-30T20:46:42Z",
+  "huella_texto": "64e838eef20d9351",
+  "notas": 1,
+  "app": "Quick Mouse",
+  "prioridad": "baja"
+ }
+}
