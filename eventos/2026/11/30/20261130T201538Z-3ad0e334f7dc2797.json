@@ -1,0 +1,27 @@
+{
+ "id": "3ad0e334f7dc2797",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T20:15:38.111020Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1411"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1411",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-11-30T19:52:55Z",
+  "actualizada": "2026-11-30T19:52:55Z",
+  "huella_texto": "54c439394550a9a6",
+  "notas": 2,
+  "etiquetas": [
+   "site"
+  ]
+ }
+}

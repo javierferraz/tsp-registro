@@ -1,0 +1,27 @@
+{
+ "id": "9413c371f7cd3ff3",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T20:15:38.049020Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1400"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1400",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-11-30T19:51:04Z",
+  "actualizada": "2026-11-30T19:51:04Z",
+  "huella_texto": "e638af7ef7ceb058",
+  "notas": 1,
+  "etiquetas": [
+   "site"
+  ]
+ }
+}

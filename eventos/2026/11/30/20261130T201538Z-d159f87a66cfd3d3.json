@@ -1,0 +1,34 @@
+{
+ "id": "d159f87a66cfd3d3",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T20:15:38.038512Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1398"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1398",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-11-30T19:30:20Z",
+  "actualizada": "2026-11-30T19:34:06Z",
+  "huella_texto": "30395909c1c1981a",
+  "notas": 5,
+  "app": "License Server",
+  "check": "decision",
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-11-30T19:31:33Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

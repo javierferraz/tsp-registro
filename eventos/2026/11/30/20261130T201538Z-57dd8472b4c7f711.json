@@ -1,0 +1,26 @@
+{
+ "id": "57dd8472b4c7f711",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T20:15:38.151208Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1414"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1414",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-11-30T19:55:37Z",
+  "actualizada": "2026-11-30T19:55:37Z",
+  "huella_texto": "f7ad8760df62eebc",
+  "notas": 1,
+  "app": "Proud Peacock",
+  "prioridad": "media"
+ }
+}

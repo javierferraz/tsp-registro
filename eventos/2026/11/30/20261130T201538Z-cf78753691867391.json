@@ -1,0 +1,37 @@
+{
+ "id": "cf78753691867391",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-11-30T20:15:38.033326Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1397"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1397",
+ "datos": {
+  "estado": "validar",
+  "revision": 2,
+  "creada": "2026-11-30T17:04:15Z",
+  "actualizada": "2026-11-30T17:36:28Z",
+  "huella_texto": "1b51b651a68131ff",
+  "notas": 3,
+  "app": "Measuring Marmot",
+  "check": "ojos",
+  "commits": [
+   "c679017ca233"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-11-30T17:36:28Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
