@@ -1,0 +1,32 @@
+{
+ "id": "5ded2a982d9efe05",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T11:57:55.032408Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1427"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1427:n1-016558fff2ac3335",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-12-01T06:26:45Z",
+  "actualizada": "2026-12-01T11:39:00Z",
+  "huella_texto": "6024bcec25adb1ab",
+  "notas": 4,
+  "app": "Quiet Panda",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "86a1305296f6"
+  ]
+ }
+}

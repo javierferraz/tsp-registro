@@ -1,0 +1,33 @@
+{
+ "id": "6ac0d8a9489fe934",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T11:57:55.023372Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1251"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1251:n2-5814b9176dde246d",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 3,
+  "creada": "2026-11-22T10:54:12Z",
+  "actualizada": "2026-12-01T11:17:16Z",
+  "huella_texto": "6c3f30eb76b910e0",
+  "notas": 6,
+  "app": "Trusty Pigeon",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "15804562cd94",
+   "da25f61c7f41"
+  ]
+ }
+}
