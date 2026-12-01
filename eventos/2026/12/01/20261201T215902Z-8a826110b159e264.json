@@ -1,0 +1,49 @@
+{
+ "id": "8a826110b159e264",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T21:59:02.438104Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1416"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1416:n4-be73cd5508d81ab5",
+ "datos": {
+  "estado": "curso",
+  "revision": 18,
+  "creada": "2026-11-30T20:16:29Z",
+  "actualizada": "2026-12-01T21:51:32Z",
+  "huella_texto": "04f581613bf17be6",
+  "notas": 35,
+  "prioridad": "media",
+  "commits": [
+   "755ace790a5a",
+   "4f3e9479a8ce",
+   "2998b617aaf2",
+   "713c36be99a5",
+   "56f429da55e5",
+   "b96a1623dc94",
+   "824d557a3e20",
+   "6bb12c73b630",
+   "fcb9d6fd85b8",
+   "671fa41d14fe",
+   "371b7f691f10",
+   "bac97a787598",
+   "2203dd5e0f51",
+   "417411c52e5d"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-01T21:51:32Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "ee916d1a99789371",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T21:59:02.512181Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1436"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1436",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-12-01T21:53:20Z",
+  "actualizada": "2026-12-01T21:53:20Z",
+  "huella_texto": "942068ef50814f41",
+  "notas": 1,
+  "app": "Humble Hedgehog"
+ }
+}
