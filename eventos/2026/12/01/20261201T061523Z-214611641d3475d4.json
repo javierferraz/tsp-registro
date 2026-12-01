@@ -1,0 +1,29 @@
+{
+ "id": "214611641d3475d4",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T06:15:23.138120Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1424"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1424",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-11-30T22:44:18Z",
+  "actualizada": "2026-11-30T23:32:21Z",
+  "huella_texto": "3f5c9865fd811ad4",
+  "notas": 3,
+  "app": "Tidy Koala",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

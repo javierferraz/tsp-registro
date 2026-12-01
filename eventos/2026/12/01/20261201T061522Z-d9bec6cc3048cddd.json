@@ -1,0 +1,42 @@
+{
+ "id": "d9bec6cc3048cddd",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T06:15:22.831292Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1363"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1363:n6-9460e664a37fff4b",
+ "datos": {
+  "estado": "validar",
+  "revision": 11,
+  "creada": "2026-11-29T12:45:20Z",
+  "actualizada": "2026-12-01T02:06:02Z",
+  "huella_texto": "6dc687c597ad29c7",
+  "notas": 20,
+  "app": "Mindful Meerkat",
+  "check": "ojos",
+  "commits": [
+   "774549a32c44",
+   "14df818c9dd5",
+   "070bdb4f78d9",
+   "ad3142cb573c",
+   "25371b54061a",
+   "3e77c6f92cf6",
+   "fdb61edf5f50",
+   "d19f05792606",
+   "8d5c027ed228",
+   "733a4eae5546",
+   "8f2699cb206c",
+   "9b5513bcc1a2",
+   "fb6a2caf7a19",
+   "9e5054259040"
+  ]
+ }
+}

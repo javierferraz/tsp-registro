@@ -1,0 +1,33 @@
+{
+ "id": "4bfa860846f56156",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T06:15:22.782658Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1224"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1224:n2-e1632e53e98c62a2",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-11-16T23:22:52Z",
+  "actualizada": "2026-12-01T02:06:02Z",
+  "huella_texto": "0dabb2d4ea44d185",
+  "notas": 6,
+  "app": "Fearless Tiger",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "edd7d9fa557a"
+  ]
+ }
+}

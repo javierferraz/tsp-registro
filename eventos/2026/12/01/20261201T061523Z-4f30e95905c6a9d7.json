@@ -1,0 +1,55 @@
+{
+ "id": "4f30e95905c6a9d7",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T06:15:23.116785Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1421"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1421:n1-7450042bbb31de12",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-11-30T21:22:23Z",
+  "actualizada": "2026-12-01T02:06:02Z",
+  "huella_texto": "ed09fd6504fccacd",
+  "notas": 4,
+  "etiquetas": [
+   "diseño"
+  ],
+  "check": "ojos",
+  "commits": [
+   "35f34ac11585",
+   "5a06dc788e97",
+   "bad0b53a960a",
+   "f965dc5af41a",
+   "b403dccf57a9",
+   "0d8b94e37c1b",
+   "15804562cd94",
+   "8f8bd37db226",
+   "224a9bb9cdaa",
+   "369cade8e097",
+   "494d3c7b89e9",
+   "66bfbfb2571f",
+   "701c5723dd7e",
+   "8b07c4c587ae",
+   "a1c1e6969ee2",
+   "86a1305296f6",
+   "81b29dc3d380"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-11-30T22:41:43Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
