@@ -1,0 +1,34 @@
+{
+ "id": "5948e5bd7cb1028c",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T23:58:01.360161Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1250"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1250:n4-e45a4b017e43869a",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 5,
+  "creada": "2026-11-22T10:53:59Z",
+  "actualizada": "2026-12-01T22:08:34Z",
+  "huella_texto": "c26c7e7fd055b692",
+  "notas": 11,
+  "app": "Sharp Crab",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "b403dccf57a9",
+   "d465356629b5",
+   "5c8cba874c30"
+  ]
+ }
+}

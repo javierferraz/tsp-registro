@@ -1,0 +1,33 @@
+{
+ "id": "96ab310c04958a4d",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T23:58:01.391947Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1426"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1426:n1-cf54c3119298a7ac",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-12-01T06:26:33Z",
+  "actualizada": "2026-12-01T22:22:12Z",
+  "huella_texto": "e980485f615677a0",
+  "notas": 4,
+  "app": "Sneaky Spider",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "a1c1e6969ee2",
+   "713c36be99a5"
+  ]
+ }
+}

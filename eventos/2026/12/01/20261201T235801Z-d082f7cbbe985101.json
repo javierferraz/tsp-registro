@@ -1,0 +1,25 @@
+{
+ "id": "d082f7cbbe985101",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T23:58:01.412833Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1439"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1439",
+ "datos": {
+  "estado": "curso",
+  "revision": 3,
+  "creada": "2026-12-01T22:33:50Z",
+  "actualizada": "2026-12-01T22:47:37Z",
+  "huella_texto": "80960ab792a5c948",
+  "notas": 5,
+  "app": "Quick Squirrel"
+ }
+}
