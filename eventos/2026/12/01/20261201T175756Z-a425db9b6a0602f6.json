@@ -1,0 +1,38 @@
+{
+ "id": "a425db9b6a0602f6",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T17:57:56.235127Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-883"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-883:n3-54da8bd139a9e15b",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 13,
+  "creada": "2026-10-21T22:49:51Z",
+  "actualizada": "2026-12-01T17:06:30Z",
+  "huella_texto": "7b1519e0bb73d53d",
+  "notas": 24,
+  "app": "Clever Cat",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "baja",
+  "commits": [
+   "66bfbfb2571f",
+   "8600d95c5f97",
+   "af5a0b342101",
+   "2dee26873925",
+   "901f27147366",
+   "4b7981f485e2",
+   "303efdae5b47"
+  ]
+ }
+}
