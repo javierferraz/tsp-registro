@@ -1,0 +1,19 @@
+{
+ "id": "cc5c61427b3a16f9",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T07:08:16.419653Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1430"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1430:S-1430-note-2:0:tarea.entregada",
+ "datos": {
+  "resumen": "S-1430 a Por validar"
+ }
+}
