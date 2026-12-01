@@ -1,0 +1,35 @@
+{
+ "id": "a4215197edffe45d",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T09:58:04.963479Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-01-01"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-01-01:n1-8ead7dcc2af82fe9",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-01T06:14:14Z",
+  "actualizada": "2026-12-01T06:20:15Z",
+  "repo": "2604-limpieza",
+  "tamano": "S",
+  "modelo": "claude-opus-5-5",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 6,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 5
+  },
+  "commits": 7,
+  "rama": "cuota-disco-javierferraz",
+  "subida": false,
+  "con_informe": true
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "627d2b8f4b254260",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-01T09:58:04.914228Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1425"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1425",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-01T06:26:26Z",
+  "actualizada": "2026-12-01T06:26:26Z",
+  "huella_texto": "a92a2a08b6d38392",
+  "notas": 3,
+  "app": "Handy Raccoon",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "8b07c4c587ae",
+   "2998b617aaf2"
+  ]
+ }
+}
