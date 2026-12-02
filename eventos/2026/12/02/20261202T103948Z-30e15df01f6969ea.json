@@ -1,0 +1,36 @@
+{
+ "id": "30e15df01f6969ea",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T10:39:48.842206Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-01-05"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-01-05:n1-a124250e7eee6556",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-01T21:52:35Z",
+  "actualizada": "2026-12-02T09:54:04Z",
+  "tarjeta": "S-1436",
+  "repo": "2606-thestromboliproject",
+  "tamano": "L",
+  "modelo": "claude-opus-5-5",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 721,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 6
+  },
+  "commits": 21,
+  "rama": "main",
+  "subida": true,
+  "con_informe": true
+ }
+}
