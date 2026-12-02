@@ -1,0 +1,22 @@
+{
+ "id": "c5afa77ce4b9e6fc",
+ "tipo": "proceso.alerta",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T06:21:04.525965Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "vigilante-github"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-vigia-fichas"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "alerta:tsp-vigia-fichas:falla:2026-12-02T03:58:19.000000Z",
+ "datos": {
+  "clase": "falla",
+  "esperado_horas": 192,
+  "vigilante": "vigilante-github",
+  "ultimo": "2026-12-02T03:58:19.000000Z"
+ }
+}
