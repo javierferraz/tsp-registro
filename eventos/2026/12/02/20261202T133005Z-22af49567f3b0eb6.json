@@ -1,0 +1,24 @@
+{
+ "id": "22af49567f3b0eb6",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T13:30:05.875501Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1448"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1448:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1448 a Por validar",
+  "commits": [
+   "077f83804c31",
+   "8bc6c811ccd2",
+   "44326337f2fa"
+  ]
+ }
+}
