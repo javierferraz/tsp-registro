@@ -1,0 +1,36 @@
+{
+ "id": "0ccf333d866afe38",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T16:39:43.298847Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1451"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1451",
+ "datos": {
+  "estado": "validar",
+  "revision": 2,
+  "creada": "2026-12-02T15:42:09Z",
+  "actualizada": "2026-12-02T15:51:01Z",
+  "huella_texto": "b871e0a388ec4ed7",
+  "notas": 3,
+  "etiquetas": [
+   "distribucion"
+  ],
+  "check": "ojos",
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-02T15:51:01Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
