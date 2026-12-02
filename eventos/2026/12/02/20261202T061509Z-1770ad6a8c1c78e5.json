@@ -1,0 +1,28 @@
+{
+ "id": "1770ad6a8c1c78e5",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T06:15:09.902770Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1446"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1446",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-01T23:59:44Z",
+  "actualizada": "2026-12-01T23:59:44Z",
+  "huella_texto": "cc2173871c036850",
+  "notas": 1,
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "baja"
+ }
+}

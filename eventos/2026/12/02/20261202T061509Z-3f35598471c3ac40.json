@@ -1,0 +1,39 @@
+{
+ "id": "3f35598471c3ac40",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T06:15:09.897313Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1445"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1445:n1-722b673569e70804",
+ "datos": {
+  "estado": "hecha",
+  "revision": 4,
+  "creada": "2026-12-01T23:43:00Z",
+  "actualizada": "2026-12-02T02:08:17Z",
+  "huella_texto": "b42796e75a4ba9da",
+  "notas": 5,
+  "etiquetas": [
+   "distribucion"
+  ],
+  "commits": [
+   "24531f6904b7",
+   "3c4748a988b7"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-02T02:08:17Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

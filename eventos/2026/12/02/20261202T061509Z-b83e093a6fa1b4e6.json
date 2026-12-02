@@ -1,0 +1,29 @@
+{
+ "id": "b83e093a6fa1b4e6",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T06:15:09.762736Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-226"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-226:n2-6625ebc8321f0138",
+ "datos": {
+  "estado": "validar",
+  "revision": 8,
+  "creada": "2026-09-14T05:43:12Z",
+  "actualizada": "2026-12-02T02:06:44Z",
+  "huella_texto": "47f122b6a709b4e0",
+  "notas": 13,
+  "app": "Quick Squirrel",
+  "check": "decision",
+  "commits": [
+   "a279cdc3ba16"
+  ]
+ }
+}

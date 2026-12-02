@@ -1,0 +1,28 @@
+{
+ "id": "0b0f8100771f28ad",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T06:15:09.880600Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1430"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1430:n1-f689e08d377472e1",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-01T06:30:44Z",
+  "actualizada": "2026-12-02T02:06:44Z",
+  "huella_texto": "650bd5eba8a351d6",
+  "notas": 4,
+  "etiquetas": [
+   "distribucion"
+  ],
+  "check": "ojos"
+ }
+}

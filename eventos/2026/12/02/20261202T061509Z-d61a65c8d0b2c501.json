@@ -1,0 +1,52 @@
+{
+ "id": "d61a65c8d0b2c501",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T06:15:09.859566Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1416"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1416:n6-e6aef8775f80122b",
+ "datos": {
+  "estado": "validar",
+  "revision": 20,
+  "creada": "2026-11-30T20:16:29Z",
+  "actualizada": "2026-12-02T02:06:44Z",
+  "huella_texto": "04f581613bf17be6",
+  "notas": 38,
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "755ace790a5a",
+   "4f3e9479a8ce",
+   "2998b617aaf2",
+   "713c36be99a5",
+   "56f429da55e5",
+   "b96a1623dc94",
+   "824d557a3e20",
+   "6bb12c73b630",
+   "fcb9d6fd85b8",
+   "671fa41d14fe",
+   "371b7f691f10",
+   "bac97a787598",
+   "2203dd5e0f51",
+   "417411c52e5d",
+   "e43cb50e3ee0",
+   "95f9d246f14e",
+   "e7b34e13c9bd",
+   "4db97f712bc9",
+   "192277fe7360",
+   "8d1fd36413b1",
+   "19e978e7d130",
+   "40a54d53953c",
+   "6f5af6f00093",
+   "dfd9bac4326f"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "55173541601f3b80",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T06:15:09.872807Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1428"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1428:n3-6907dfac79b6a67f",
+ "datos": {
+  "estado": "hecha",
+  "revision": 6,
+  "creada": "2026-12-01T06:26:54Z",
+  "actualizada": "2026-12-02T02:08:17Z",
+  "huella_texto": "b9117fcd052bcb2b",
+  "notas": 9,
+  "app": "Bright Cardinal",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "81b29dc3d380",
+   "bac97a787598",
+   "6f5af6f00093"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "validar",
+    "fecha": "2026-12-02T00:41:04Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-02T02:08:17Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

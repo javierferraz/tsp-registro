@@ -1,0 +1,22 @@
+{
+ "id": "8585969012c72581",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T06:15:23.750941Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-vigia-fichas"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:tsp-vigia-fichas:46806451639",
+ "datos": {
+  "resultado": "falla",
+  "ejecutado": "2026-12-02T03:58:19.000000Z",
+  "origen": "github",
+  "detalle": "run 46806451639: failure"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "d5ed977f8d6ec7f1",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T06:15:09.790163Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1367"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1367:n1-bb310b89f8f94bda",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-11-29T19:30:52Z",
+  "actualizada": "2026-12-02T00:22:34Z",
+  "huella_texto": "e106310345bac2eb",
+  "notas": 3,
+  "app": "Proud Peacock",
+  "etiquetas": [
+   "linux"
+  ],
+  "prioridad": "media"
+ }
+}
