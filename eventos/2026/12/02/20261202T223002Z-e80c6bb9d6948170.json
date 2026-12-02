@@ -1,0 +1,30 @@
+{
+ "id": "e80c6bb9d6948170",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T22:30:02.786828Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-883"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-883:S-883-note-26:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-883 a Por validar",
+  "commits": [
+   "66bfbfb2571f",
+   "8600d95c5f97",
+   "af5a0b342101",
+   "2dee26873925",
+   "901f27147366",
+   "4b7981f485e2",
+   "303efdae5b47",
+   "671fa41d14fe",
+   "40a54d53953c"
+  ]
+ }
+}
