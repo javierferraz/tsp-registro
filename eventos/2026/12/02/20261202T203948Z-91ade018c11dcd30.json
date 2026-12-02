@@ -1,0 +1,50 @@
+{
+ "id": "91ade018c11dcd30",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-02T20:39:48.164619Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1448"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1448:n1-5b4b3f692a00e4e0",
+ "datos": {
+  "estado": "validar",
+  "revision": 8,
+  "creada": "2026-12-02T13:17:40Z",
+  "actualizada": "2026-12-02T19:23:05Z",
+  "huella_texto": "13534dddb47254c4",
+  "notas": 15,
+  "app": "Site",
+  "check": "ojos",
+  "commits": [
+   "077f83804c31",
+   "8bc6c811ccd2",
+   "44326337f2fa",
+   "18e104c7de2e",
+   "184009b17187",
+   "a183dfadfdca",
+   "e910742ccfae",
+   "5a00696ebf8a"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-02T19:18:56Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-02T19:23:05Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
