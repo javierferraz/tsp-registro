@@ -1,0 +1,19 @@
+{
+ "id": "65a4a03e6bf52b6b",
+ "tipo": "tarea.aprobada",
+ "version_esquema": 1,
+ "fecha": "2026-12-03T10:12:16.211488Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1461"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1461:alta:0:tarea.aprobada",
+ "datos": {
+  "motivo": "tablero: propuesta -> validar (claude)"
+ }
+}
