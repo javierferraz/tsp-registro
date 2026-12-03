@@ -1,0 +1,33 @@
+{
+ "id": "a4dda5782a1971de",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-03T22:15:23.718493Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1458"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1458:n1-29f47db6110d4431",
+ "datos": {
+  "estado": "curso",
+  "revision": 2,
+  "creada": "2026-12-03T01:01:31Z",
+  "actualizada": "2026-12-03T21:35:46Z",
+  "huella_texto": "ac30044df14180d4",
+  "notas": 3,
+  "app": "Clear Parrot",
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-03T21:35:46Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

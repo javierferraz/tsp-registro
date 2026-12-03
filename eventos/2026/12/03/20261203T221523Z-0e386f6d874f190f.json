@@ -1,0 +1,25 @@
+{
+ "id": "0e386f6d874f190f",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-03T22:15:23.745406Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1472"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1472",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-12-03T21:25:40Z",
+  "actualizada": "2026-12-03T21:25:40Z",
+  "huella_texto": "e770523186825203",
+  "notas": 1,
+  "app": "Clever Cat"
+ }
+}
