@@ -1,0 +1,25 @@
+{
+ "id": "7a04334952857dc9",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-03T06:15:09.621829Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1458"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1458",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-03T01:01:31Z",
+  "actualizada": "2026-12-03T01:01:31Z",
+  "huella_texto": "ac30044df14180d4",
+  "notas": 1,
+  "app": "Clear Parrot"
+ }
+}

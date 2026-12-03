@@ -1,0 +1,36 @@
+{
+ "id": "d988843e840f52f0",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-03T06:15:09.583904Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1436"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1436:n2-dcfaa3de601d3261",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-01T21:53:20Z",
+  "actualizada": "2026-12-03T02:00:36Z",
+  "huella_texto": "942068ef50814f41",
+  "notas": 4,
+  "app": "Humble Hedgehog",
+  "check": "ojos",
+  "commits": [
+   "453f90587c0f",
+   "855ca88b3300",
+   "9dc118305baa",
+   "0c3aa1398e04",
+   "a0943d8f8a76",
+   "93e45823f5fe",
+   "8642ec146010",
+   "05889ae8c80e"
+  ]
+ }
+}
