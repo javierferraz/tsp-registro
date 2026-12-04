@@ -1,0 +1,19 @@
+{
+ "id": "b8ba5fffbbfd7410",
+ "tipo": "tarea.lista",
+ "version_esquema": 1,
+ "fecha": "2026-12-04T05:58:03.213971Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1068"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1068:S-1068-note-4:0:tarea.lista",
+ "datos": {
+  "motivo": "tablero: adelante -> curso (claude)"
+ }
+}
