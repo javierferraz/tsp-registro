@@ -1,0 +1,37 @@
+{
+ "id": "b6e057ef890abb25",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-04T06:15:17.368481Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1475"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1475:n1-534010299b8c75f3",
+ "datos": {
+  "estado": "hecha",
+  "revision": 5,
+  "creada": "2026-12-03T21:47:15Z",
+  "actualizada": "2026-12-04T02:05:03Z",
+  "huella_texto": "0ac7c1f248def5a5",
+  "notas": 7,
+  "app": "Measuring Marmot",
+  "prioridad": "media",
+  "commits": [
+   "279ca9d72f8d"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-04T02:05:03Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

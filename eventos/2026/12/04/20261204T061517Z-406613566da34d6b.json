@@ -1,0 +1,29 @@
+{
+ "id": "406613566da34d6b",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-04T06:15:17.356340Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1470"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1470:n1-f8d341da32f538b6",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-03T20:28:03Z",
+  "actualizada": "2026-12-04T02:04:42Z",
+  "huella_texto": "60f1771a9d55112e",
+  "notas": 4,
+  "app": "Roaring Lion",
+  "check": "ojos",
+  "commits": [
+   "f70edac23e43"
+  ]
+ }
+}
