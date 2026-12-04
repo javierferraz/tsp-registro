@@ -1,0 +1,25 @@
+{
+ "id": "74b1189dd9d47851",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-04T22:15:15.549953Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1481"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1481:n1-8d74cd7c32a2a454",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 3,
+  "creada": "2026-12-04T17:28:40Z",
+  "actualizada": "2026-12-04T20:21:52Z",
+  "huella_texto": "8bc9c6c10c0b690e",
+  "notas": 5,
+  "prioridad": "media"
+ }
+}
