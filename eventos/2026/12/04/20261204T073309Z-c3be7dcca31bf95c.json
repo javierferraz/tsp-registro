@@ -1,0 +1,22 @@
+{
+ "id": "c3be7dcca31bf95c",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-04T07:33:09.959838Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1476"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1476:S-1476-note-2:0:tarea.entregada",
+ "datos": {
+  "resumen": "S-1476 a Por validar",
+  "commits": [
+   "fab009d5942e"
+  ]
+ }
+}
