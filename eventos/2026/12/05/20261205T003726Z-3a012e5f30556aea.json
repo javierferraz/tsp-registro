@@ -1,0 +1,19 @@
+{
+ "id": "3a012e5f30556aea",
+ "tipo": "tarea.asignada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T00:37:26.995950Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1482"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1482:S-1482-note-4:1:tarea.asignada",
+ "datos": {
+  "ejecutor": "claude"
+ }
+}
