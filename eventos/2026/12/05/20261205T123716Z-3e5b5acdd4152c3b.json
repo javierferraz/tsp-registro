@@ -1,0 +1,19 @@
+{
+ "id": "3e5b5acdd4152c3b",
+ "tipo": "tarea.lista",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T12:37:16.965433Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1487"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1487:alta:1:tarea.lista",
+ "datos": {
+  "motivo": "tablero: propuesta -> curso (tablero)"
+ }
+}
