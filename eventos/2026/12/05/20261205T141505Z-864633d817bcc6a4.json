@@ -1,0 +1,24 @@
+{
+ "id": "864633d817bcc6a4",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T14:15:05.048107Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1490"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1490",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-12-05T13:59:11Z",
+  "actualizada": "2026-12-05T13:59:11Z",
+  "huella_texto": "67fb46888191369a",
+  "notas": 1
+ }
+}
