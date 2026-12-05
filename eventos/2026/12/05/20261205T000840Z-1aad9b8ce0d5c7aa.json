@@ -1,0 +1,19 @@
+{
+ "id": "1aad9b8ce0d5c7aa",
+ "tipo": "tarea.bloqueada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T00:08:40.459467Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1482"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1482:S-1482-note-2:0:tarea.bloqueada",
+ "datos": {
+  "motivo": "tablero: curso -> info (claude)"
+ }
+}
