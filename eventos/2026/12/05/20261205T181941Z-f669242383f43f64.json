@@ -1,0 +1,25 @@
+{
+ "id": "f669242383f43f64",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T18:19:41.840570Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1487"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1487:n2-ba20f57f9bc1521a",
+ "datos": {
+  "estado": "curso",
+  "revision": 4,
+  "creada": "2026-12-05T12:29:47Z",
+  "actualizada": "2026-12-05T17:21:43Z",
+  "huella_texto": "00166801010295a0",
+  "notas": 7,
+  "app": "Clever Cat"
+ }
+}

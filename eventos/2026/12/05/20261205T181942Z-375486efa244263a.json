@@ -1,0 +1,36 @@
+{
+ "id": "375486efa244263a",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T18:19:42.106565Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-05-01"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-05-01:n1-45e931f5a1935fc6",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-05T15:00:18Z",
+  "actualizada": "2026-12-05T17:19:11Z",
+  "tarjeta": "S-1491",
+  "repo": "2606-mighty-bison",
+  "tamano": "S",
+  "modelo": "claude-opus-5-5",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 139,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 5
+  },
+  "commits": 1,
+  "rama": "lion/a03104dd",
+  "subida": true,
+  "con_informe": true
+ }
+}
