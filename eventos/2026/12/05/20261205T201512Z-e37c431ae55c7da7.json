@@ -1,0 +1,25 @@
+{
+ "id": "e37c431ae55c7da7",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T20:15:12.892673Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1495"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1495:n1-5cdd7ae42a2c1a56",
+ "datos": {
+  "estado": "curso",
+  "revision": 4,
+  "creada": "2026-12-05T18:13:59Z",
+  "actualizada": "2026-12-05T19:52:20Z",
+  "huella_texto": "e92d3645ca5382ef",
+  "notas": 7,
+  "app": "Measuring Marmot"
+ }
+}

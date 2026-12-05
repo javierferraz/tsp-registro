@@ -1,0 +1,26 @@
+{
+ "id": "f36a3aa9425555f8",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T20:15:12.881260Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1480"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1480:n3-f97b165ae7589908",
+ "datos": {
+  "estado": "curso",
+  "revision": 4,
+  "creada": "2026-12-04T13:28:51Z",
+  "actualizada": "2026-12-05T19:37:23Z",
+  "huella_texto": "35009b0a492b28a9",
+  "notas": 7,
+  "app": "Tiny Chicken",
+  "prioridad": "media"
+ }
+}

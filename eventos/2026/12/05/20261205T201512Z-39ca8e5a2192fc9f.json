@@ -1,0 +1,25 @@
+{
+ "id": "39ca8e5a2192fc9f",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T20:15:12.907417Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1498"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1498",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-12-05T20:03:14Z",
+  "actualizada": "2026-12-05T20:03:14Z",
+  "huella_texto": "3346dc9db451d4ec",
+  "notas": 1,
+  "app": "Measuring Marmot"
+ }
+}
