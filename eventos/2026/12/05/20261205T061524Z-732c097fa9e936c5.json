@@ -1,0 +1,22 @@
+{
+ "id": "732c097fa9e936c5",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T06:15:24.537503Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-vigia-contenidos"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:tsp-vigia-contenidos:47366538317",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-12-04T15:35:39.000000Z",
+  "origen": "github",
+  "detalle": "run 47366538317: success"
+ }
+}

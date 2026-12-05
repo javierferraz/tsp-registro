@@ -1,0 +1,35 @@
+{
+ "id": "af4c7d6bdc5d49b9",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T06:15:11.838107Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1044"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1044:n4-6eb05213e9a565b0",
+ "datos": {
+  "estado": "validar",
+  "revision": 11,
+  "creada": "2026-10-28T21:53:28Z",
+  "actualizada": "2026-12-05T02:02:30Z",
+  "huella_texto": "cfc66c43b435efca",
+  "notas": 18,
+  "app": "Smart Greenjay",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "ea3214edb570",
+   "88277fb17cd0",
+   "7b4014b8cba9"
+  ]
+ }
+}

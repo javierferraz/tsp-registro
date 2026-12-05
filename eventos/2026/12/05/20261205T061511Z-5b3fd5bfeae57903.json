@@ -1,0 +1,29 @@
+{
+ "id": "5b3fd5bfeae57903",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-05T06:15:11.830451Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-804"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-804:n1-f6928bef7ad13d7c",
+ "datos": {
+  "estado": "adelante",
+  "revision": 5,
+  "creada": "2026-10-18T07:00:11Z",
+  "actualizada": "2026-12-05T02:03:54Z",
+  "huella_texto": "6705843c79a72745",
+  "notas": 7,
+  "app": "Roaring Lion",
+  "etiquetas": [
+   "app"
+  ],
+  "prioridad": "media"
+ }
+}
