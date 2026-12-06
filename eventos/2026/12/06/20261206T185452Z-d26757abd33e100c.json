@@ -1,0 +1,22 @@
+{
+ "id": "d26757abd33e100c",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-06T18:54:52.475327Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1506"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1506:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1506 a Por validar",
+  "commits": [
+   "61de36e7eae5"
+  ]
+ }
+}
