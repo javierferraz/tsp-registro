@@ -1,0 +1,57 @@
+{
+ "id": "f1270acd18919f11",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-06T21:47:25.452647Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1508"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1508",
+ "datos": {
+  "estado": "validar",
+  "revision": 6,
+  "creada": "2026-12-06T19:24:49Z",
+  "actualizada": "2026-12-06T20:13:05Z",
+  "huella_texto": "09bfd236f58262b4",
+  "notas": 11,
+  "check": "decision",
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-06T19:27:48Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-06T20:01:02Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-06T20:06:57Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-06T20:10:27Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-06T20:13:05Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
