@@ -1,0 +1,41 @@
+{
+ "id": "e9cf914a70371bb3",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-06T06:15:11.663244Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1441"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1441:n2-c8991d20575b3bc6",
+ "datos": {
+  "estado": "hecha",
+  "revision": 5,
+  "creada": "2026-12-01T22:52:35Z",
+  "actualizada": "2026-12-06T02:13:26Z",
+  "huella_texto": "cbdfd3ffa5f9671c",
+  "notas": 6,
+  "app": "Proud Peacock",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "2203dd5e0f51",
+   "dfd9bac4326f"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-06T02:13:26Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

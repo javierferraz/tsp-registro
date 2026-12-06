@@ -1,0 +1,41 @@
+{
+ "id": "f171b378ad4c9658",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-06T06:15:11.718833Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1496"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1496:n2-d5da0d4d2eeab559",
+ "datos": {
+  "estado": "hecha",
+  "revision": 4,
+  "creada": "2026-12-05T18:14:25Z",
+  "actualizada": "2026-12-06T02:13:26Z",
+  "huella_texto": "b872bc8fdc7cdc16",
+  "notas": 5,
+  "app": "Mighty Bison",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "4347f81fd7e8",
+   "0138984751e0"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-06T02:13:26Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

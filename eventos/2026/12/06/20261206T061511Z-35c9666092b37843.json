@@ -1,0 +1,39 @@
+{
+ "id": "35c9666092b37843",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-06T06:15:11.755240Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1504"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1504",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-05T23:26:56Z",
+  "actualizada": "2026-12-06T02:10:17Z",
+  "huella_texto": "de740acba5f414e5",
+  "notas": 4,
+  "app": "Tiny Chicken",
+  "check": "ojos",
+  "commits": [
+   "0ec1a2136061",
+   "c34d2fe64bf4",
+   "a7a2e47a96e3"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-06T00:10:20Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
