@@ -1,0 +1,25 @@
+{
+ "id": "5807304a888494d0",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T09:58:43.998006Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1515"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1515",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-12-07T09:55:22Z",
+  "actualizada": "2026-12-07T09:55:22Z",
+  "huella_texto": "ec5fd8d3d46544f4",
+  "notas": 1,
+  "app": "Shifty Chameleon"
+ }
+}

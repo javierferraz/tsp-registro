@@ -1,0 +1,29 @@
+{
+ "id": "e886a1cc917af531",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T09:58:43.804766Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-662"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-662:n1-eca317106cd7acc8",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 12,
+  "creada": "2026-10-14T21:16:02Z",
+  "actualizada": "2026-12-07T09:34:41Z",
+  "huella_texto": "897a685f444ebe12",
+  "notas": 19,
+  "app": "Tappy Woodpecker",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "baja"
+ }
+}

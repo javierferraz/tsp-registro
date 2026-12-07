@@ -1,0 +1,26 @@
+{
+ "id": "03e01f8ffdda61e3",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T09:58:43.819440Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-825"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-825:n2-2c1b5e70d2c810d0",
+ "datos": {
+  "estado": "adelante",
+  "revision": 10,
+  "creada": "2026-10-18T21:15:58Z",
+  "actualizada": "2026-12-07T02:02:57Z",
+  "huella_texto": "05fc90014dd876e7",
+  "notas": 16,
+  "app": "Keen Eagle",
+  "prioridad": "media"
+ }
+}

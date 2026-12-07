@@ -1,0 +1,26 @@
+{
+ "id": "ea995401b4e5c48f",
+ "tipo": "informe.importado",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T09:58:44.019568Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "informe",
+  "id": "releases-2026-12-07"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "informe.importado:releases-2026-12-07",
+ "datos": {
+  "vigia": "releases",
+  "fecha": "2026-12-07",
+  "ruta": "docs/distribucion/tandas/2026-12-07.json",
+  "sha256": "16d2cdaba7f99b3cf007c32c2e2e671253be908e0ac680b3220c6ee390e959cd",
+  "cifras": {
+   "apps": 1,
+   "estado": "propuesta"
+  }
+ }
+}
