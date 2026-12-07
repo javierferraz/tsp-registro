@@ -1,0 +1,22 @@
+{
+ "id": "a67455ac8fe0c51e",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T06:15:14.239215Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "registro-diario"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:registro-diario:20261207T061514239215",
+ "datos": {
+  "resultado": "falla",
+  "ejecutado": "2026-12-07T06:15:14.239215Z",
+  "origen": "propio",
+  "detalle": "OSError: git fetch -q origin: fatal: unable to access 'https://github.com/javierferraz/2606-thestromboliproject.git/': Could not resolve host: github.com"
+ }
+}
