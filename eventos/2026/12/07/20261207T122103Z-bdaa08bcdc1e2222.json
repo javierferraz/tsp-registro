@@ -1,0 +1,22 @@
+{
+ "id": "bdaa08bcdc1e2222",
+ "tipo": "proceso.alerta",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T12:21:03.161992Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "vigilante-github"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "registro-diario"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "alerta:registro-diario:falla:2026-12-07T06:15:14.239215Z",
+ "datos": {
+  "clase": "falla",
+  "esperado_horas": 74,
+  "vigilante": "vigilante-github",
+  "ultimo": "2026-12-07T06:15:14.239215Z"
+ }
+}
