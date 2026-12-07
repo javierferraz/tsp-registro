@@ -1,0 +1,36 @@
+{
+ "id": "e6710081ee02c031",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T12:37:40.626963Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-684"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-684:S-684-note-6:0:tarea.entregada",
+ "datos": {
+  "resumen": "S-684 a Por validar",
+  "commits": [
+   "00692c2efee2",
+   "1e1ef224cd8e",
+   "3273d83ebeae",
+   "f0c378204408",
+   "16df9f918f6b",
+   "3df6a243f34a",
+   "2be67a824d3a",
+   "455dd50d9c43",
+   "abbcf05520b4",
+   "d6322477c017",
+   "0527bd9d242a",
+   "a38091aebceb",
+   "a52564fbeeb4",
+   "e7f44825157f",
+   "779a9e21cede"
+  ]
+ }
+}
