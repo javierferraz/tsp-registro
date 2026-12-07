@@ -1,0 +1,42 @@
+{
+ "id": "2ec63c09561e9d38",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.064729Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1179"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1179:n1-eb7b92d6caaad0b7",
+ "datos": {
+  "estado": "validar",
+  "revision": 2,
+  "creada": "2026-11-11T16:28:24Z",
+  "actualizada": "2026-12-07T10:22:54Z",
+  "huella_texto": "445cc4a1a0fae398",
+  "notas": 3,
+  "app": "Bright Cardinal",
+  "etiquetas": [
+   "fallo"
+  ],
+  "prioridad": "alta",
+  "check": "ojos",
+  "commits": [
+   "19e6a2dd76f0",
+   "235783e105ff"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "validar",
+    "fecha": "2026-12-07T10:22:54Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

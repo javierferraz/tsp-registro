@@ -1,0 +1,39 @@
+{
+ "id": "0d3bd426dc7c3ca6",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.059286Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1137"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1137:n3-656e362c10d422fc",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 14,
+  "creada": "2026-11-05T06:30:12Z",
+  "actualizada": "2026-12-07T09:58:31Z",
+  "huella_texto": "669211e166403d54",
+  "notas": 22,
+  "app": "Roaring Lion",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "3d14b7794d74",
+   "28b783100052",
+   "28190a025f4e",
+   "ea898d066cae",
+   "39324c531b70",
+   "a7cc994636f5",
+   "7510df895f95",
+   "c4252af1b750"
+  ]
+ }
+}

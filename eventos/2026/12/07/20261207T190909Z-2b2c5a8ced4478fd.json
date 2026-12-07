@@ -1,0 +1,82 @@
+{
+ "id": "2b2c5a8ced4478fd",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.149737Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1515"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1515:n1-1fec5f8fa40fd655",
+ "datos": {
+  "estado": "curso",
+  "revision": 9,
+  "creada": "2026-12-07T09:55:22Z",
+  "actualizada": "2026-12-07T19:03:05Z",
+  "huella_texto": "ec5fd8d3d46544f4",
+  "notas": 17,
+  "app": "Shifty Chameleon",
+  "commits": [
+   "ef63fd5bb2ca",
+   "2c86083f7876",
+   "8679771225cf",
+   "1926fbd4d17d",
+   "07a8ab28480f"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-07T10:40:22Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-07T12:06:10Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-07T12:33:56Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-07T15:07:23Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-07T15:20:24Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-07T18:50:51Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-07T18:57:24Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-07T19:03:05Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

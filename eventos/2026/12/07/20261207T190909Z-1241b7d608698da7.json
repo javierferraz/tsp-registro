@@ -1,0 +1,29 @@
+{
+ "id": "1241b7d608698da7",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.185843Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1524"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1524",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-07T15:47:04Z",
+  "actualizada": "2026-12-07T15:47:04Z",
+  "huella_texto": "3ab4db29442b332d",
+  "notas": 1,
+  "app": "Diligent Beaver",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

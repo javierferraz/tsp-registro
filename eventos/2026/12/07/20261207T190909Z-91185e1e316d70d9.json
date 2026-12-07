@@ -1,0 +1,33 @@
+{
+ "id": "91185e1e316d70d9",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.180618Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1522"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1522",
+ "datos": {
+  "estado": "curso",
+  "revision": 2,
+  "creada": "2026-12-07T12:22:14Z",
+  "actualizada": "2026-12-07T12:25:21Z",
+  "huella_texto": "64a99dcbc07c3aca",
+  "notas": 3,
+  "app": "Clever Cat",
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-07T12:25:21Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

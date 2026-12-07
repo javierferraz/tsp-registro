@@ -1,0 +1,29 @@
+{
+ "id": "b737b3182e502dc9",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.090858Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1254"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1254:n2-0a631c8f5c51db07",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 4,
+  "creada": "2026-11-22T10:54:28Z",
+  "actualizada": "2026-12-07T12:42:19Z",
+  "huella_texto": "2351009f938f191c",
+  "notas": 7,
+  "app": "Rousing Rooster",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

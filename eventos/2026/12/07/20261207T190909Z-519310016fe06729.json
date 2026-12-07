@@ -1,0 +1,29 @@
+{
+ "id": "519310016fe06729",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.076055Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1248"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1248:n1-223fd1364152e519",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 3,
+  "creada": "2026-11-22T10:53:39Z",
+  "actualizada": "2026-12-07T12:07:55Z",
+  "huella_texto": "7e15ff0a7d9cdd51",
+  "notas": 5,
+  "app": "Keen Eagle",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

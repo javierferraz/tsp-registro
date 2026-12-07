@@ -1,0 +1,39 @@
+{
+ "id": "d573344e59930828",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.048773Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-690"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-690:n3-ac602842f9049098",
+ "datos": {
+  "estado": "validar",
+  "revision": 10,
+  "creada": "2026-10-15T17:12:50Z",
+  "actualizada": "2026-12-07T12:18:47Z",
+  "huella_texto": "9ef589879a15f414",
+  "notas": 17,
+  "app": "Orderly Owl",
+  "etiquetas": [
+   "Orderly Owl",
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "c070b54016e2",
+   "e331bc8cc1c5",
+   "92a4be316d14",
+   "8f7de9b51464",
+   "eb986a430549",
+   "044e00b0aae6"
+  ]
+ }
+}

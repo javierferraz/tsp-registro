@@ -1,0 +1,26 @@
+{
+ "id": "d39adad2568c5f3f",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.159658Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1517"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1517",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-07T09:58:42Z",
+  "actualizada": "2026-12-07T09:58:42Z",
+  "huella_texto": "0d9ecfdddc7cf97c",
+  "notas": 1,
+  "app": "Suite",
+  "prioridad": "baja"
+ }
+}

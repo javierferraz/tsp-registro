@@ -1,0 +1,26 @@
+{
+ "id": "ce6165d2ba7f062e",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T19:09:09.163756Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1518"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1518",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 3,
+  "creada": "2026-12-07T10:40:31Z",
+  "actualizada": "2026-12-07T18:57:31Z",
+  "huella_texto": "37d0cb2cd2c4d39e",
+  "notas": 5,
+  "app": "Shifty Chameleon",
+  "prioridad": "media"
+ }
+}
