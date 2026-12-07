@@ -1,0 +1,19 @@
+{
+ "id": "12f8b15dbf271d7e",
+ "tipo": "tarea.bloqueada",
+ "version_esquema": 1,
+ "fecha": "2026-12-07T12:39:21.101726Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1492"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1492:validador:7f0802f1ba28:0:bloqueada",
+ "datos": {
+  "motivo": "con commits de otro repo y sin acceso a tablero/board.json para ver quién la cerró"
+ }
+}
