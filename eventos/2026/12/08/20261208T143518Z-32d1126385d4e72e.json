@@ -1,0 +1,21 @@
+{
+ "id": "32d1126385d4e72e",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-08T14:35:18.890164Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1526"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1526:alta",
+ "datos": {
+  "titulo": "S-1526",
+  "repo": "2606-clever-cat",
+  "tipo_trabajo": "tablero"
+ }
+}
