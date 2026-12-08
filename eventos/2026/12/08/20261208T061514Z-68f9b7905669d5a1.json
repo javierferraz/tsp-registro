@@ -1,0 +1,29 @@
+{
+ "id": "68f9b7905669d5a1",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-08T06:15:14.122448Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1326"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1326:n5-40a3e23171d38f46",
+ "datos": {
+  "estado": "adelante",
+  "revision": 14,
+  "creada": "2026-11-26T06:54:01Z",
+  "actualizada": "2026-12-08T02:05:24Z",
+  "huella_texto": "026b8092b7c98f34",
+  "notas": 19,
+  "app": "License Server",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "media"
+ }
+}

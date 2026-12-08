@@ -1,0 +1,44 @@
+{
+ "id": "11de38c0ac075551",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-08T06:15:14.073331Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-684"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-684:n3-5f3b728df87f44b5",
+ "datos": {
+  "estado": "validar",
+  "revision": 6,
+  "creada": "2026-10-15T13:56:57Z",
+  "actualizada": "2026-12-08T02:04:34Z",
+  "huella_texto": "ba9e22ddf86a8fc7",
+  "notas": 8,
+  "app": "Suite",
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "00692c2efee2",
+   "1e1ef224cd8e",
+   "3273d83ebeae",
+   "f0c378204408",
+   "16df9f918f6b",
+   "3df6a243f34a",
+   "2be67a824d3a",
+   "455dd50d9c43",
+   "abbcf05520b4",
+   "d6322477c017",
+   "0527bd9d242a",
+   "a38091aebceb",
+   "a52564fbeeb4",
+   "e7f44825157f",
+   "779a9e21cede"
+  ]
+ }
+}

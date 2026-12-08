@@ -1,0 +1,47 @@
+{
+ "id": "3059a2bbb14c653e",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-08T06:15:14.069008Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-666"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-666:n11-ff1dd00c175234f7",
+ "datos": {
+  "estado": "validar",
+  "revision": 23,
+  "creada": "2026-10-14T21:22:22Z",
+  "actualizada": "2026-12-08T02:04:34Z",
+  "huella_texto": "e09b9d8e540b78e6",
+  "notas": 41,
+  "app": "Clear Parrot",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "baja",
+  "check": "ojos",
+  "commits": [
+   "494d3c7b89e9",
+   "52b4687621b8",
+   "a55b1c66e313",
+   "f100cf247710",
+   "a6b04c66cdd3",
+   "72a880c922e8",
+   "09ff9e782fb0",
+   "56ecd05bedf7",
+   "ffd244325fbf",
+   "6ca588377bf5",
+   "510a405faf84",
+   "b3c20215d1b6",
+   "778f5cbf4639",
+   "b96a1623dc94",
+   "8d1fd36413b1"
+  ]
+ }
+}
