@@ -1,0 +1,22 @@
+{
+ "id": "e1ee90f923b3fcd1",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-09T13:18:04.706438Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1539"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1539:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1539 a Por validar",
+  "commits": [
+   "784f9f7ee623"
+  ]
+ }
+}
