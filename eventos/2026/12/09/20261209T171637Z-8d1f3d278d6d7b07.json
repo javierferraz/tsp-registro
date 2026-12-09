@@ -1,0 +1,19 @@
+{
+ "id": "8d1f3d278d6d7b07",
+ "tipo": "tarea.aprobada",
+ "version_esquema": 1,
+ "fecha": "2026-12-09T17:16:37.116468Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1543"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1543:S-1543-note-4:0:tarea.aprobada",
+ "datos": {
+  "motivo": "tablero: curso -> validar (claude)"
+ }
+}
