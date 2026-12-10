@@ -1,0 +1,22 @@
+{
+ "id": "a532925779ef90df",
+ "tipo": "incidencia.abierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T03:21:03.673057Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "incidencia",
+  "id": "latido-planificador-d252f302"
+ },
+ "correlacion": "d252f30240c2a7c5",
+ "clave_idempotencia": "motor:latido-perdido:d252f30240c2a7c5:0",
+ "datos": {
+  "origen": "latido",
+  "gravedad": "media",
+  "descripcion": "El proceso planificador no da señales (último latido: 2026-12-07T20:03:18.000000Z; se espera cada 48 h).",
+  "huella": "proceso:planificador:falta"
+ }
+}

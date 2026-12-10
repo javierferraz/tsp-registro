@@ -1,0 +1,28 @@
+{
+ "id": "d55c1fbf12c32342",
+ "tipo": "regla.disparada",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T03:21:03.673060Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "regla",
+  "id": "latido-perdido"
+ },
+ "correlacion": "d252f30240c2a7c5",
+ "clave_idempotencia": "motor:latido-perdido:d252f30240c2a7c5",
+ "datos": {
+  "version": 1,
+  "evento": "d252f30240c2a7c5",
+  "sobre": "incidencia:latido-planificador-d252f302",
+  "eslabon": 2,
+  "acciones": [
+   {
+    "tipo": "incidencia.abierta",
+    "entidad": "incidencia:latido-planificador-d252f302"
+   }
+  ]
+ }
+}

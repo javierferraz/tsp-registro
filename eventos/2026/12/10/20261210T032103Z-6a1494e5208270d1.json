@@ -1,0 +1,28 @@
+{
+ "id": "6a1494e5208270d1",
+ "tipo": "regla.disparada",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T03:21:03.673061Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "regla",
+  "id": "latido-perdido"
+ },
+ "correlacion": "e2c152fa9db7198d",
+ "clave_idempotencia": "motor:latido-perdido:e2c152fa9db7198d",
+ "datos": {
+  "version": 1,
+  "evento": "e2c152fa9db7198d",
+  "sobre": "incidencia:latido-tsp-descargas-e2c152fa",
+  "eslabon": 2,
+  "acciones": [
+   {
+    "tipo": "incidencia.abierta",
+    "entidad": "incidencia:latido-tsp-descargas-e2c152fa"
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "42d7ddef0372f38f",
+ "tipo": "incidencia.abierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T03:21:03.673057Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "incidencia",
+  "id": "latido-tsp-parte-diario-b1c8d593"
+ },
+ "correlacion": "b1c8d5937ced1e07",
+ "clave_idempotencia": "motor:latido-perdido:b1c8d5937ced1e07:0",
+ "datos": {
+  "origen": "latido",
+  "gravedad": "media",
+  "descripcion": "El proceso tsp-parte-diario no da señales (último latido: 2026-12-07T21:55:49.000000Z; se espera cada 48 h).",
+  "huella": "proceso:tsp-parte-diario:falta"
+ }
+}

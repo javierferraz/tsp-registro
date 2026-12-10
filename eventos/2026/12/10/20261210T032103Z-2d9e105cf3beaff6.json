@@ -1,0 +1,22 @@
+{
+ "id": "2d9e105cf3beaff6",
+ "tipo": "incidencia.abierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T03:21:03.673057Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "incidencia",
+  "id": "latido-tsp-vigilante-ensayo-231a72ee"
+ },
+ "correlacion": "231a72ee593544c7",
+ "clave_idempotencia": "motor:latido-perdido:231a72ee593544c7:0",
+ "datos": {
+  "origen": "latido",
+  "gravedad": "media",
+  "descripcion": "El proceso tsp-vigilante-ensayo no da señales (último latido: 2026-12-07T20:15:25.000000Z; se espera cada 48 h).",
+  "huella": "proceso:tsp-vigilante-ensayo:falta"
+ }
+}
