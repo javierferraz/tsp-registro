@@ -1,0 +1,52 @@
+{
+ "id": "7e27f1bd4eba2448",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T06:15:16.935736Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1530"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1530",
+ "datos": {
+  "estado": "hecha",
+  "revision": 5,
+  "creada": "2026-12-08T15:51:40Z",
+  "actualizada": "2026-12-10T02:15:39Z",
+  "huella_texto": "442e15e9c36cb668",
+  "notas": 7,
+  "app": "Roaring Lion",
+  "prioridad": "alta",
+  "commits": [
+   "bd1164485d71",
+   "43729e0df1e8",
+   "41fcca39ed2f",
+   "ed856df691b2"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-12-08T16:17:26Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-08T17:05:26Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-10T02:15:39Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

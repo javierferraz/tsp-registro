@@ -1,0 +1,42 @@
+{
+ "id": "df652c7c6f5431fa",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T06:15:16.972930Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1539"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1539",
+ "datos": {
+  "estado": "hecha",
+  "revision": 4,
+  "creada": "2026-12-09T13:10:19Z",
+  "actualizada": "2026-12-10T02:15:39Z",
+  "huella_texto": "0f1f05e519c6161e",
+  "notas": 6,
+  "app": "Site",
+  "commits": [
+   "784f9f7ee623"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-09T13:11:06Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-10T02:15:39Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

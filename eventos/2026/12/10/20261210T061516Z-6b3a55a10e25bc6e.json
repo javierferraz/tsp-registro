@@ -1,0 +1,37 @@
+{
+ "id": "6b3a55a10e25bc6e",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T06:15:16.991382Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1544"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1544",
+ "datos": {
+  "estado": "adelante",
+  "revision": 3,
+  "creada": "2026-12-09T20:52:14Z",
+  "actualizada": "2026-12-10T02:16:47Z",
+  "huella_texto": "3067259f87c9e948",
+  "notas": 4,
+  "app": "Shifty Chameleon",
+  "etiquetas": [
+   "linux"
+  ],
+  "prioridad": "media",
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "adelante",
+    "fecha": "2026-12-09T20:53:22Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "edd7e5c7055be99d",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T06:15:17.002356Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1547"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1547",
+ "datos": {
+  "estado": "validar",
+  "revision": 5,
+  "creada": "2026-12-09T21:17:25Z",
+  "actualizada": "2026-12-10T02:14:59Z",
+  "huella_texto": "5b7059f30c29e059",
+  "notas": 8,
+  "check": "ojos",
+  "commits": [
+   "8dde8da0ae42",
+   "4977b8ddc2ce"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-09T22:33:05Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

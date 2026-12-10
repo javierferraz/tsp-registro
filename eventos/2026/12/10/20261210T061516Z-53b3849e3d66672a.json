@@ -1,0 +1,70 @@
+{
+ "id": "53b3849e3d66672a",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T06:15:16.932035Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1529"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1529",
+ "datos": {
+  "estado": "validar",
+  "revision": 16,
+  "creada": "2026-12-08T15:12:25Z",
+  "actualizada": "2026-12-10T02:14:59Z",
+  "huella_texto": "00732e9dcea66f00",
+  "notas": 31,
+  "app": "Shifty Chameleon",
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "9e71dd4179eb",
+   "a5098dd57135",
+   "3b9b85574017",
+   "9f6c3a12925d",
+   "b8499c397520",
+   "35b5bc0c711f",
+   "2c561505f882",
+   "e57b85febced",
+   "773868ce7e12",
+   "08c937550f84",
+   "6ecccc53ac28",
+   "b7b37bd01dc5",
+   "b578331dff30",
+   "0b2d0b0f140c",
+   "e03bdff75b57",
+   "a3afa3c8c5dc",
+   "3b80908f72f5",
+   "f58e2c792481",
+   "3994f228706c",
+   "c6ce7d32ae69",
+   "3269d64ee743"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "adelante",
+    "fecha": "2026-12-09T12:50:22Z",
+    "por": "claude"
+   },
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-09T14:46:47Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-09T23:17:18Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
