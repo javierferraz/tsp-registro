@@ -1,0 +1,22 @@
+{
+ "id": "e2c152fa9db7198d",
+ "tipo": "proceso.alerta",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T00:21:05.670672Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "vigilante-github"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-descargas"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "alerta:tsp-descargas:falta:2026-12-07T19:59:29.000000Z",
+ "datos": {
+  "clase": "falta",
+  "esperado_horas": 48,
+  "vigilante": "vigilante-github",
+  "ultimo": "2026-12-07T19:59:29.000000Z"
+ }
+}

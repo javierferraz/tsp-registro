@@ -1,0 +1,22 @@
+{
+ "id": "d252f30240c2a7c5",
+ "tipo": "proceso.alerta",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T00:21:05.670672Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "vigilante-github"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "planificador"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "alerta:planificador:falta:2026-12-07T20:03:18.000000Z",
+ "datos": {
+  "clase": "falta",
+  "esperado_horas": 48,
+  "vigilante": "vigilante-github",
+  "ultimo": "2026-12-07T20:03:18.000000Z"
+ }
+}

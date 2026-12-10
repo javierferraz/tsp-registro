@@ -1,0 +1,22 @@
+{
+ "id": "438b81b17be23795",
+ "tipo": "proceso.alerta",
+ "version_esquema": 1,
+ "fecha": "2026-12-10T00:21:05.670672Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "vigilante-github"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-vigia-soporte"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "alerta:tsp-vigia-soporte:falta:2026-12-07T21:01:07.000000Z",
+ "datos": {
+  "clase": "falta",
+  "esperado_horas": 48,
+  "vigilante": "vigilante-github",
+  "ultimo": "2026-12-07T21:01:07.000000Z"
+ }
+}
