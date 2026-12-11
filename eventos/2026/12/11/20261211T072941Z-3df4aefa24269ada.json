@@ -1,0 +1,19 @@
+{
+ "id": "3df4aefa24269ada",
+ "tipo": "tarea.aprobada",
+ "version_esquema": 1,
+ "fecha": "2026-12-11T07:29:41.453424Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1561"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1561:sync1:0:tarea.aprobada",
+ "datos": {
+  "motivo": "tablero: propuesta -> adelante (claude)"
+ }
+}
