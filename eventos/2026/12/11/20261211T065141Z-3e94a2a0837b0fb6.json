@@ -1,0 +1,23 @@
+{
+ "id": "3e94a2a0837b0fb6",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-11T06:51:41.425564Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1560"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1560:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1560 a Por validar",
+  "commits": [
+   "e15980f3ae3d",
+   "bf2744c72c16"
+  ]
+ }
+}
