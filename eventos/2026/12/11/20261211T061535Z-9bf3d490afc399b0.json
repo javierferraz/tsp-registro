@@ -1,0 +1,22 @@
+{
+ "id": "9bf3d490afc399b0",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-11T06:15:35.920461Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-descargas"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:tsp-descargas:48670587743",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-12-10T23:15:29.000000Z",
+  "origen": "github",
+  "detalle": "run 48670587743: success"
+ }
+}

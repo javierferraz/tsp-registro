@@ -1,0 +1,28 @@
+{
+ "id": "488486e4548e17b7",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-11T06:15:21.199798Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1551"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1551:n1-3964d601523cf163",
+ "datos": {
+  "estado": "hecha",
+  "revision": 5,
+  "creada": "2026-12-09T22:06:03Z",
+  "actualizada": "2026-12-10T23:30:21Z",
+  "huella_texto": "63fa5ef0f44a542e",
+  "notas": 6,
+  "app": "Site",
+  "commits": [
+   "656ee79197d8"
+  ]
+ }
+}
