@@ -1,0 +1,26 @@
+{
+ "id": "63d50a3653a7e40e",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T14:49:25.962378Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1573"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1573:S-1573-note-8:0:tarea.entregada",
+ "datos": {
+  "resumen": "S-1573 a Por validar",
+  "commits": [
+   "ea9e5642c981",
+   "983ddf407198",
+   "bc7d704ba009",
+   "0524ae982372",
+   "6fe4e4f4ef98"
+  ]
+ }
+}
