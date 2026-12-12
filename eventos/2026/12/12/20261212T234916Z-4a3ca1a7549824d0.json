@@ -1,0 +1,19 @@
+{
+ "id": "4a3ca1a7549824d0",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.366932Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-814"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-814:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-814 a Por validar"
+ }
+}

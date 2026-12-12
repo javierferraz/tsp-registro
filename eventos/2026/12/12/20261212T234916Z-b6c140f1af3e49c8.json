@@ -1,0 +1,21 @@
+{
+ "id": "b6c140f1af3e49c8",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.168759Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-041"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-041:alta",
+ "datos": {
+  "titulo": "S-041",
+  "repo": "app:Crafty Fox",
+  "tipo_trabajo": "tablero"
+ }
+}

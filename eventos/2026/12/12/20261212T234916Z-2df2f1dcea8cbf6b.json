@@ -1,0 +1,21 @@
+{
+ "id": "2df2f1dcea8cbf6b",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.835844Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1253"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1253:alta",
+ "datos": {
+  "titulo": "S-1253",
+  "repo": "app:Watchful Elephant",
+  "tipo_trabajo": "tablero"
+ }
+}

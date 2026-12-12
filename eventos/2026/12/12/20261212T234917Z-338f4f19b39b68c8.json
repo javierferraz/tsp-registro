@@ -1,0 +1,19 @@
+{
+ "id": "338f4f19b39b68c8",
+ "tipo": "tarea.reabierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.559630Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1533"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1533:sync7:0:tarea.reabierta",
+ "datos": {
+  "motivo": "tablero: descartada -> info (claude)"
+ }
+}

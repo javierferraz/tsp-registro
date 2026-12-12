@@ -1,0 +1,29 @@
+{
+ "id": "051b36694c022f0b",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.082960Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1364"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1364:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1364 a Por validar",
+  "commits": [
+   "2ff109b78307",
+   "73a76ddc496b",
+   "02e88ed6212d",
+   "9c82727a9418",
+   "fc7b89cc8b08",
+   "23b355a99cba",
+   "6ccbec3f1a8b",
+   "18b1c7e7f573"
+  ]
+ }
+}

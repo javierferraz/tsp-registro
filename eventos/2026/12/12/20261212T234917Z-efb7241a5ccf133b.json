@@ -1,0 +1,19 @@
+{
+ "id": "efb7241a5ccf133b",
+ "tipo": "tarea.asignada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.512754Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1522"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1522:sync7:3:tarea.asignada",
+ "datos": {
+  "ejecutor": "claude"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "e5d0b29c23cc0f5a",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.218257Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-548"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-548:alta",
+ "datos": {
+  "titulo": "S-548",
+  "repo": "app:Tappy Woodpecker",
+  "tipo_trabajo": "tablero"
+ }
+}

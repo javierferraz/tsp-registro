@@ -1,0 +1,21 @@
+{
+ "id": "63322511110fcd1a",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.458443Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1503"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1503:alta",
+ "datos": {
+  "titulo": "S-1503",
+  "repo": "app:Measuring Marmot",
+  "tipo_trabajo": "tablero"
+ }
+}

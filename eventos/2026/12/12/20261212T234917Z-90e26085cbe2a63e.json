@@ -1,0 +1,21 @@
+{
+ "id": "90e26085cbe2a63e",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.606179Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1589"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1589:alta",
+ "datos": {
+  "titulo": "S-1589",
+  "repo": "app:Bright Cardinal",
+  "tipo_trabajo": "tablero"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "e34744c3563ba3d7",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.221516Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-653"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-653:alta",
+ "datos": {
+  "titulo": "S-653",
+  "repo": "app:Mighty Bison",
+  "tipo_trabajo": "tablero"
+ }
+}

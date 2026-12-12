@@ -1,0 +1,21 @@
+{
+ "id": "f01a05b9d6962a10",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.505660Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1055"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1055:alta",
+ "datos": {
+  "titulo": "S-1055",
+  "repo": "app:Fearless Tiger",
+  "tipo_trabajo": "tablero"
+ }
+}

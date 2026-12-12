@@ -1,0 +1,21 @@
+{
+ "id": "1696a8109c5c14ae",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.461656Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1504"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1504:alta",
+ "datos": {
+  "titulo": "S-1504",
+  "repo": "app:Tiny Chicken",
+  "tipo_trabajo": "tablero"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "99b841545eb62410",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.825505Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1251"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1251:alta",
+ "datos": {
+  "titulo": "S-1251",
+  "repo": "app:Trusty Pigeon",
+  "tipo_trabajo": "tablero"
+ }
+}

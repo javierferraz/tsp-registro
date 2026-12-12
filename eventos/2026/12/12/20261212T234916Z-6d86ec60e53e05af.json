@@ -1,0 +1,21 @@
+{
+ "id": "6d86ec60e53e05af",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.426112Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1000"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1000:alta",
+ "datos": {
+  "titulo": "S-1000",
+  "repo": "app:Neat Bluejay",
+  "tipo_trabajo": "tablero"
+ }
+}

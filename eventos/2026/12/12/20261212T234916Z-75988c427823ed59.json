@@ -1,0 +1,21 @@
+{
+ "id": "75988c427823ed59",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.376860Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-825"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-825:alta",
+ "datos": {
+  "titulo": "S-825",
+  "repo": "app:Keen Eagle",
+  "tipo_trabajo": "tablero"
+ }
+}

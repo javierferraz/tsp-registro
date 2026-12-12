@@ -1,0 +1,21 @@
+{
+ "id": "aef1e236e0399a25",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.323587Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1470"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1470:alta",
+ "datos": {
+  "titulo": "S-1470",
+  "repo": "app:Roaring Lion",
+  "tipo_trabajo": "tablero"
+ }
+}

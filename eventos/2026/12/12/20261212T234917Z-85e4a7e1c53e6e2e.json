@@ -1,0 +1,19 @@
+{
+ "id": "85e4a7e1c53e6e2e",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.207875Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1398"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1398:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1398 a Por validar"
+ }
+}

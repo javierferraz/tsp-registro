@@ -1,0 +1,23 @@
+{
+ "id": "6c0a2cc6413d73bb",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.776980Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1213"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1213:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1213 a Por validar",
+  "commits": [
+   "12cce32148ce",
+   "818d92dea05f"
+  ]
+ }
+}

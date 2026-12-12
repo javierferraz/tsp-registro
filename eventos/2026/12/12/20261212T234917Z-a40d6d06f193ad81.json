@@ -1,0 +1,19 @@
+{
+ "id": "a40d6d06f193ad81",
+ "tipo": "tarea.lista",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.502749Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1520"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1520:alta:1:tarea.lista",
+ "datos": {
+  "motivo": "tablero: propuesta -> validar (claude)"
+ }
+}

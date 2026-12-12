@@ -1,0 +1,19 @@
+{
+ "id": "267267686f0b1e16",
+ "tipo": "tarea.aprobada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.413637Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-957"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-957:sync2:1:tarea.aprobada",
+ "datos": {
+  "motivo": "tablero: descartada -> info (claude)"
+ }
+}

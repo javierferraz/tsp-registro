@@ -1,0 +1,19 @@
+{
+ "id": "cd7b0e9718fc8131",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.494108Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1046"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1046:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1046 a Por validar"
+ }
+}

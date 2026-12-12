@@ -1,0 +1,25 @@
+{
+ "id": "5435ba5f555d0a32",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.955496Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1337"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1337:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1337 a Por validar",
+  "commits": [
+   "f99cc4e2985a",
+   "e70ecf2e14cf",
+   "e15b16df3908",
+   "379b40a704cc"
+  ]
+ }
+}

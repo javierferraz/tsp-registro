@@ -1,0 +1,21 @@
+{
+ "id": "b1feea68755c6780",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.523056Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1066"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1066:alta",
+ "datos": {
+  "titulo": "S-1066",
+  "repo": "app:Palantir",
+  "tipo_trabajo": "tablero"
+ }
+}

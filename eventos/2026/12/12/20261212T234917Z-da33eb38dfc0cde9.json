@@ -1,0 +1,21 @@
+{
+ "id": "da33eb38dfc0cde9",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.523840Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1524"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1524:alta",
+ "datos": {
+  "titulo": "S-1524",
+  "repo": "app:Diligent Beaver",
+  "tipo_trabajo": "tablero"
+ }
+}

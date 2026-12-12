@@ -1,0 +1,21 @@
+{
+ "id": "43d90cc0ce4d6af5",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.409922Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-954"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-954:alta",
+ "datos": {
+  "titulo": "S-954",
+  "repo": "app:Helios",
+  "tipo_trabajo": "tablero"
+ }
+}

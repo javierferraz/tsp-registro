@@ -1,0 +1,27 @@
+{
+ "id": "eff097fb4272a10e",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.728833Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1187"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1187:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1187 a Por validar",
+  "commits": [
+   "b4a58170bd94",
+   "f4d7280595eb",
+   "ada1b6e8681c",
+   "7a2592a56c83",
+   "da65d60de606",
+   "c64553637820"
+  ]
+ }
+}

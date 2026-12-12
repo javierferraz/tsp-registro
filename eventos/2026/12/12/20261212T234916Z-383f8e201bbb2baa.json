@@ -1,0 +1,21 @@
+{
+ "id": "383f8e201bbb2baa",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.697299Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1153"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1153:alta",
+ "datos": {
+  "titulo": "S-1153",
+  "repo": "app:Diligent Beaver",
+  "tipo_trabajo": "tablero"
+ }
+}

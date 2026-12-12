@@ -1,0 +1,21 @@
+{
+ "id": "650d627074d9dd8b",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.290770Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-768"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-768:alta",
+ "datos": {
+  "titulo": "S-768",
+  "repo": "app:Handy Raccoon",
+  "tipo_trabajo": "tablero"
+ }
+}

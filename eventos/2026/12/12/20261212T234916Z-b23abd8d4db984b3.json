@@ -1,0 +1,21 @@
+{
+ "id": "b23abd8d4db984b3",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.460159Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1041"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1041:alta",
+ "datos": {
+  "titulo": "S-1041",
+  "repo": "app:Roaring Lion",
+  "tipo_trabajo": "tablero"
+ }
+}

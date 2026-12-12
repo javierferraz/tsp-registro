@@ -1,0 +1,21 @@
+{
+ "id": "c6cd30e154847f66",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.411166Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-955"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-955:alta",
+ "datos": {
+  "titulo": "S-955",
+  "repo": "app:Tiny Chicken",
+  "tipo_trabajo": "tablero"
+ }
+}

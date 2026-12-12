@@ -1,0 +1,21 @@
+{
+ "id": "4f1aeedbf6e3d572",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.916859Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1329"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1329:alta",
+ "datos": {
+  "titulo": "S-1329",
+  "repo": "app:Sharp Crab",
+  "tipo_trabajo": "tablero"
+ }
+}

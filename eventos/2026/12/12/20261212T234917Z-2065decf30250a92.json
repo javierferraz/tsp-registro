@@ -1,0 +1,21 @@
+{
+ "id": "2065decf30250a92",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.140852Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1379"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1379:alta",
+ "datos": {
+  "titulo": "S-1379",
+  "repo": "app:Proud Peacock",
+  "tipo_trabajo": "tablero"
+ }
+}

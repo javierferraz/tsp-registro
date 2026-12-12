@@ -1,0 +1,21 @@
+{
+ "id": "606bf10432d5d9e4",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.489281Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1514"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1514:alta",
+ "datos": {
+  "titulo": "S-1514",
+  "repo": "app:Proud Peacock",
+  "tipo_trabajo": "tablero"
+ }
+}

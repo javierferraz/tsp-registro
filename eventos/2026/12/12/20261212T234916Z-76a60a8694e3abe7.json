@@ -1,0 +1,21 @@
+{
+ "id": "76a60a8694e3abe7",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.429066Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-996"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-996:alta",
+ "datos": {
+  "titulo": "S-996",
+  "repo": "app:Agile Ant",
+  "tipo_trabajo": "tablero"
+ }
+}

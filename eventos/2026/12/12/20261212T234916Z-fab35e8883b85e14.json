@@ -1,0 +1,21 @@
+{
+ "id": "fab35e8883b85e14",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.292550Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-774"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-774:alta",
+ "datos": {
+  "titulo": "S-774",
+  "repo": "app:Roaring Lion",
+  "tipo_trabajo": "tablero"
+ }
+}

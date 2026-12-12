@@ -1,0 +1,19 @@
+{
+ "id": "3f97c4951785c9f6",
+ "tipo": "tarea.lista",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.534710Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1525"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1525:sync7:2:tarea.lista",
+ "datos": {
+  "motivo": "tablero: descartada -> info (claude)"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "a61b7969f6844b5e",
+ "tipo": "tarea.bloqueada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.407811Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1488"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1488:sync7:4:tarea.bloqueada",
+ "datos": {
+  "motivo": "tablero: descartada -> info (claude)"
+ }
+}

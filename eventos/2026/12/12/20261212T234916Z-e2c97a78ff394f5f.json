@@ -1,0 +1,42 @@
+{
+ "id": "e2c97a78ff394f5f",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.933905Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1330"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1330:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1330 a Por validar",
+  "commits": [
+   "996e7bede4e5",
+   "ac81dac093e8",
+   "1e39ed384b18",
+   "b15c595f31a1",
+   "23477c648add",
+   "8a48e96d15b8",
+   "c75e02b68e6e",
+   "103e472ed3ca",
+   "2a095d07f684",
+   "667fb711d9ca",
+   "840083c3af18",
+   "193c0d187b6c",
+   "2a603fc65b68",
+   "af58cba29d6c",
+   "9e3ce792e235",
+   "de233e512557",
+   "a52be796d289",
+   "05c63f93d789",
+   "743ff2e456e2",
+   "db06345d6019",
+   "dcdc16ed5250"
+  ]
+ }
+}

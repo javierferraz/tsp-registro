@@ -1,0 +1,19 @@
+{
+ "id": "9ba984d770946da9",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.593694Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1113"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1113:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1113 a Por validar"
+ }
+}

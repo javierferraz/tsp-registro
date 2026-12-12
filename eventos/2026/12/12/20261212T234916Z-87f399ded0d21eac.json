@@ -1,0 +1,21 @@
+{
+ "id": "87f399ded0d21eac",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.765676Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1209"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1209:alta",
+ "datos": {
+  "titulo": "S-1209",
+  "repo": "app:Smart Greenjay",
+  "tipo_trabajo": "tablero"
+ }
+}

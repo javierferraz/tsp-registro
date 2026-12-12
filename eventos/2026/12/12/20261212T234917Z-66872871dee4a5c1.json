@@ -1,0 +1,21 @@
+{
+ "id": "66872871dee4a5c1",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.306529Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1447"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1447:alta",
+ "datos": {
+  "titulo": "S-1447",
+  "repo": "app:Humble Hedgehog",
+  "tipo_trabajo": "tablero"
+ }
+}

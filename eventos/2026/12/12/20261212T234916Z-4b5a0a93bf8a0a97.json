@@ -1,0 +1,19 @@
+{
+ "id": "4b5a0a93bf8a0a97",
+ "tipo": "tarea.reabierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.839617Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1281"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1281:sync2:0:tarea.reabierta",
+ "datos": {
+  "motivo": "tablero: descartada -> propuesta (tablero)"
+ }
+}

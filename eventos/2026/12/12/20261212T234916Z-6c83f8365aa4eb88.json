@@ -1,0 +1,21 @@
+{
+ "id": "6c83f8365aa4eb88",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.405920Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-919"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-919:alta",
+ "datos": {
+  "titulo": "S-919",
+  "repo": "app:Orderly Owl",
+  "tipo_trabajo": "tablero"
+ }
+}

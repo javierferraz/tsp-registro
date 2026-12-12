@@ -1,0 +1,21 @@
+{
+ "id": "77a8de75881f2c1a",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.180397Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-047"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-047:alta",
+ "datos": {
+  "titulo": "S-047",
+  "repo": "app:Quiet Panda",
+  "tipo_trabajo": "tablero"
+ }
+}

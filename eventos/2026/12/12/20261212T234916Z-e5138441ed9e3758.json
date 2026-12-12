@@ -1,0 +1,21 @@
+{
+ "id": "e5138441ed9e3758",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.837464Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1254"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1254:alta",
+ "datos": {
+  "titulo": "S-1254",
+  "repo": "app:Rousing Rooster",
+  "tipo_trabajo": "tablero"
+ }
+}

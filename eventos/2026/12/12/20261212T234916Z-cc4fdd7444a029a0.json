@@ -1,0 +1,21 @@
+{
+ "id": "cc4fdd7444a029a0",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.570767Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1087"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1087:alta",
+ "datos": {
+  "titulo": "S-1087",
+  "repo": "app:Sneaky Spider",
+  "tipo_trabajo": "tablero"
+ }
+}

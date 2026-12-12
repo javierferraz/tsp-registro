@@ -1,0 +1,21 @@
+{
+ "id": "3d9daaa0481e881e",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.515716Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1523"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1523:alta",
+ "datos": {
+  "titulo": "S-1523",
+  "repo": "app:Agile Ant",
+  "tipo_trabajo": "tablero"
+ }
+}

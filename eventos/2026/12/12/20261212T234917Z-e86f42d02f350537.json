@@ -1,0 +1,21 @@
+{
+ "id": "e86f42d02f350537",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:17.603667Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1588"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1588:alta",
+ "datos": {
+  "titulo": "S-1588",
+  "repo": "app:Tidy Koala",
+  "tipo_trabajo": "tablero"
+ }
+}

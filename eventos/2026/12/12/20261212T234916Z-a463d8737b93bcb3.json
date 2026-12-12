@@ -1,0 +1,21 @@
+{
+ "id": "a463d8737b93bcb3",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.270572Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-689"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-689:alta",
+ "datos": {
+  "titulo": "S-689",
+  "repo": "app:Snappy Wasp",
+  "tipo_trabajo": "tablero"
+ }
+}

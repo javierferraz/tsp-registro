@@ -1,0 +1,21 @@
+{
+ "id": "0476e1c3cc2ddd4d",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:49:16.407315Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-927"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-927:alta",
+ "datos": {
+  "titulo": "S-927",
+  "repo": "app:Clear Parrot",
+  "tipo_trabajo": "tablero"
+ }
+}
