@@ -1,0 +1,19 @@
+{
+ "id": "2df840b3e80d8381",
+ "tipo": "tarea.retirada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:37:08.701852Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-957"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-957:retirada:app:Silent Frog",
+ "datos": {
+  "motivo": "la tarjeta pasó al repo app:Silent Frog, que el registro no gestiona (antes 2606-silent-frog)"
+ }
+}

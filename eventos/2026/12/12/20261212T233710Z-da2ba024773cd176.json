@@ -1,0 +1,26 @@
+{
+ "id": "da2ba024773cd176",
+ "tipo": "migracion.superada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:37:10.189010Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "migracion",
+  "id": "tablero-2"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:superada:tablero-2",
+ "datos": {
+  "escritores": [
+   "linux",
+   "navegador",
+   "rosetta",
+   "vigia-contenidos",
+   "vigia-fichas"
+  ],
+  "ciclo_desde": "2026-11-24T21:23:58.534471Z"
+ }
+}

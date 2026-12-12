@@ -1,0 +1,19 @@
+{
+ "id": "5b527279c563a2cb",
+ "tipo": "tarea.retirada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:37:08.766962Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1479"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1479:retirada:app:Clever Cat",
+ "datos": {
+  "motivo": "la tarjeta pasó al repo app:Clever Cat, que el registro no gestiona (antes 2606-clever-cat)"
+ }
+}

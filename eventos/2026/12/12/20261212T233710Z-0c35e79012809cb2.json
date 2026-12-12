@@ -1,0 +1,22 @@
+{
+ "id": "0c35e79012809cb2",
+ "tipo": "migracion.iniciada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:37:10.847902Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "migracion",
+  "id": "tablero-3"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:iniciada:tablero-3",
+ "datos": {
+  "etapa": 3,
+  "repos": [
+   "*"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "16250f9df07a5c5a",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:37:08.667468Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-216"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-216:S-216-note-7:0:tarea.entregada",
+ "datos": {
+  "resumen": "S-216 a Por validar",
+  "commits": [
+   "06bb7985a1c0"
+  ]
+ }
+}

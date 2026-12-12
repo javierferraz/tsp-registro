@@ -1,0 +1,19 @@
+{
+ "id": "60d0ae3cbf5c9869",
+ "tipo": "tarea.bloqueada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:37:08.830326Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1565"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1565:S-1565-note-10:0:tarea.bloqueada",
+ "datos": {
+  "motivo": "tablero: validar -> curso (claude)"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "74d39b79b9e64ed6",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T23:37:08.865975Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1584"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1584:alta",
+ "datos": {
+  "titulo": "S-1584",
+  "repo": "2606-thestromboliproject",
+  "tipo_trabajo": "tablero"
+ }
+}
