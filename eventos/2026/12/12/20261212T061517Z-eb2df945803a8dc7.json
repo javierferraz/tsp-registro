@@ -1,0 +1,56 @@
+{
+ "id": "eb2df945803a8dc7",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.447601Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1544"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1544:n1-1db61017fea85b21",
+ "datos": {
+  "estado": "hecha",
+  "revision": 8,
+  "creada": "2026-12-09T20:52:14Z",
+  "actualizada": "2026-12-11T23:57:00Z",
+  "huella_texto": "3067259f87c9e948",
+  "notas": 14,
+  "app": "Shifty Chameleon",
+  "etiquetas": [
+   "linux"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "bb7d68329ed7",
+   "9ef7b7ea2749",
+   "418cd72b8b0d",
+   "d6ccb125cc7b",
+   "2b57e153d91b"
+  ],
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-11T22:46:54Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-11T22:47:53Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-11T23:57:00Z",
+    "por": "javier"
+   }
+  ]
+ }
+}

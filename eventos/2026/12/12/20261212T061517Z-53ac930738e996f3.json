@@ -1,0 +1,27 @@
+{
+ "id": "53ac930738e996f3",
+ "tipo": "informe.importado",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.540940Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "informe",
+  "id": "soporte-2026-12-12"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "informe.importado:soporte-2026-12-12",
+ "datos": {
+  "vigia": "soporte",
+  "fecha": "2026-12-12",
+  "ruta": "docs/soporte/ultimo.json",
+  "sha256": "ac9378bdca184db0cd977d4b44b2f1374d8363902c8d9666deb5a2d3ba3a2402",
+  "cifras": {
+   "correos": 0,
+   "aplazados": 0,
+   "con_error": false
+  }
+ }
+}

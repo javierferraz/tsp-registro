@@ -1,0 +1,71 @@
+{
+ "id": "8ecdae0707b294ca",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.438305Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1541"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1541:n2-057fc78981b8cb74",
+ "datos": {
+  "estado": "validar",
+  "revision": 14,
+  "creada": "2026-12-09T14:46:13Z",
+  "actualizada": "2026-12-12T00:00:13Z",
+  "huella_texto": "6dd2e7f4178ef23f",
+  "notas": 27,
+  "app": "Shifty Chameleon",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "4ab994e6ac40",
+   "3b9b85574017",
+   "2c561505f882",
+   "773868ce7e12",
+   "9e71dd4179eb",
+   "169da6737cc5",
+   "a4f282677e8e",
+   "83d1d64dd8a1",
+   "5e01576d9941",
+   "d65fe9e6ff31",
+   "c99cb575700a",
+   "ea73674ded46",
+   "d6ccb125cc7b",
+   "2b57e153d91b",
+   "14e1e37d72b0",
+   "ffb2f5a1652a",
+   "a8f762539ed3",
+   "a67e2f3aa382",
+   "40831fa96fcc"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "adelante",
+    "fecha": "2026-12-11T07:05:50Z",
+    "por": "claude"
+   },
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-11T08:53:18Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-11T20:43:04Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

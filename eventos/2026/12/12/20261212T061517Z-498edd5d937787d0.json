@@ -1,0 +1,59 @@
+{
+ "id": "498edd5d937787d0",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.444081Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1542"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1542:n1-3c799b61b93f0e79",
+ "datos": {
+  "estado": "hecha",
+  "revision": 5,
+  "creada": "2026-12-09T15:19:39Z",
+  "actualizada": "2026-12-11T08:51:54Z",
+  "huella_texto": "6ac159908014c294",
+  "notas": 8,
+  "app": "Shifty Chameleon",
+  "prioridad": "baja",
+  "commits": [
+   "169da6737cc5",
+   "a4f282677e8e",
+   "83d1d64dd8a1",
+   "5e01576d9941",
+   "d65fe9e6ff31"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "adelante",
+    "fecha": "2026-12-11T07:05:47Z",
+    "por": "claude"
+   },
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-11T07:06:33Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-11T07:24:05Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-11T08:51:54Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

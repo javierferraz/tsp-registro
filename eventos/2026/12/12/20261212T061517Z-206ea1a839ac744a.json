@@ -1,0 +1,29 @@
+{
+ "id": "206ea1a839ac744a",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.482464Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1565"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1565",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-11T20:28:28Z",
+  "actualizada": "2026-12-11T20:28:28Z",
+  "huella_texto": "633dd5cd026a7535",
+  "notas": 1,
+  "etiquetas": [
+   "app",
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}

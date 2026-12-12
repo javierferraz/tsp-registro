@@ -1,0 +1,37 @@
+{
+ "id": "f6963e6b8876fb58",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.506926Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1571"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1571",
+ "datos": {
+  "estado": "validar",
+  "revision": 2,
+  "creada": "2026-12-12T00:03:05Z",
+  "actualizada": "2026-12-12T00:08:03Z",
+  "huella_texto": "23cdbdc4301d19b6",
+  "notas": 3,
+  "app": "Sharp Crab",
+  "check": "maquina",
+  "commits": [
+   "7b7436ad96f3"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-12T00:08:03Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

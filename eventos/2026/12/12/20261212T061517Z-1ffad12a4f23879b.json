@@ -1,0 +1,25 @@
+{
+ "id": "1ffad12a4f23879b",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.423010Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1527"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1527:n1-a2d39decdc7109d6",
+ "datos": {
+  "estado": "curso",
+  "revision": 15,
+  "creada": "2026-12-08T14:35:50Z",
+  "actualizada": "2026-12-11T06:47:50Z",
+  "huella_texto": "9f8a3df7a3a1657a",
+  "notas": 29,
+  "app": "Shifty Chameleon"
+ }
+}

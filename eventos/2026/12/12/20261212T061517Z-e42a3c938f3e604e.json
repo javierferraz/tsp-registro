@@ -1,0 +1,37 @@
+{
+ "id": "e42a3c938f3e604e",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.455907Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1559"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1559:n1-2dc8e1d5c06f6a2c",
+ "datos": {
+  "estado": "hecha",
+  "revision": 5,
+  "creada": "2026-12-10T23:44:29Z",
+  "actualizada": "2026-12-11T06:51:09Z",
+  "huella_texto": "2da0fc1c0d373b5f",
+  "notas": 9,
+  "app": "Shifty Chameleon",
+  "commits": [
+   "c99cb575700a",
+   "ea73674ded46"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-11T06:51:09Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

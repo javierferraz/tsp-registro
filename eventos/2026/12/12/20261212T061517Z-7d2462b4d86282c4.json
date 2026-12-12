@@ -1,0 +1,27 @@
+{
+ "id": "7d2462b4d86282c4",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.398124Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1045"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1045:n1-fdace5ddcc7cdc93",
+ "datos": {
+  "estado": "validar",
+  "revision": 14,
+  "creada": "2026-10-29T07:13:28Z",
+  "actualizada": "2026-12-12T00:22:29Z",
+  "huella_texto": "d97ad80125e3d15f",
+  "notas": 23,
+  "app": "Bright Cardinal",
+  "prioridad": "media",
+  "check": "ojos"
+ }
+}

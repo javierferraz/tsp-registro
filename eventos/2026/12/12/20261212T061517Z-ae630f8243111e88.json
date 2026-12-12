@@ -1,0 +1,29 @@
+{
+ "id": "ae630f8243111e88",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:15:17.411533Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1218"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1218:n1-5740626a3f89893c",
+ "datos": {
+  "estado": "validar",
+  "revision": 5,
+  "creada": "2026-11-16T22:20:58Z",
+  "actualizada": "2026-12-11T06:16:20Z",
+  "huella_texto": "7f2796dc15454c4b",
+  "notas": 7,
+  "app": "Bright Cardinal",
+  "check": "ojos",
+  "commits": [
+   "413a93120b3a"
+  ]
+ }
+}
