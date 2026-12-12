@@ -1,0 +1,22 @@
+{
+ "id": "08529f1d2dbf2378",
+ "tipo": "proceso.alerta",
+ "version_esquema": 1,
+ "fecha": "2026-12-12T06:21:01.559970Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "vigilante-github"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "cerrador-nocturno"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "alerta:cerrador-nocturno:falla:2026-12-12T02:00:01.000000Z",
+ "datos": {
+  "clase": "falla",
+  "esperado_horas": 74,
+  "vigilante": "vigilante-github",
+  "ultimo": "2026-12-12T02:00:01.000000Z"
+ }
+}
