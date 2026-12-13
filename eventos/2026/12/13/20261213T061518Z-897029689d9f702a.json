@@ -1,0 +1,29 @@
+{
+ "id": "897029689d9f702a",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:18.083651Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1511"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1511:n2-1076e96f1645638e",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 4,
+  "creada": "2026-12-07T09:32:37Z",
+  "actualizada": "2026-12-12T23:16:13Z",
+  "huella_texto": "ad21beb453244a04",
+  "notas": 7,
+  "app": "Funky Monkey",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

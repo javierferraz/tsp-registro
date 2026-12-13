@@ -1,0 +1,34 @@
+{
+ "id": "296c5030188f7a9f",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:18.070162Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1442"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1442:n1-3709440bf6426d5b",
+ "datos": {
+  "estado": "adelante",
+  "revision": 2,
+  "creada": "2026-12-01T23:14:05Z",
+  "actualizada": "2026-12-12T19:31:30Z",
+  "huella_texto": "64231bba76060abe",
+  "notas": 3,
+  "app": "Quick Mouse",
+  "prioridad": "baja",
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "adelante",
+    "fecha": "2026-12-12T19:31:30Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

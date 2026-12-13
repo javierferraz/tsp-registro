@@ -1,0 +1,22 @@
+{
+ "id": "2e53759b1cf4f128",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:33.123061Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "cerrador-nocturno"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:cerrador-nocturno:2026-12-13T02:00:01.0000000Z",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-12-13T02:00:01.000000Z",
+  "origen": "programador",
+  "detalle": "resultado 0"
+ }
+}

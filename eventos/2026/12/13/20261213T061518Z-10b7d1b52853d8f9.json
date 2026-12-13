@@ -1,0 +1,33 @@
+{
+ "id": "10b7d1b52853d8f9",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:18.105088Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1523"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1523:n2-5bb8b6eb70620489",
+ "datos": {
+  "estado": "validar",
+  "revision": 5,
+  "creada": "2026-12-07T12:42:24Z",
+  "actualizada": "2026-12-13T02:08:22Z",
+  "huella_texto": "362134cfa864b5c0",
+  "notas": 8,
+  "app": "Agile Ant",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "09078cebe8bc"
+  ]
+ }
+}

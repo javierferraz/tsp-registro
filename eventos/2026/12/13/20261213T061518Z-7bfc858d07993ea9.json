@@ -1,0 +1,29 @@
+{
+ "id": "7bfc858d07993ea9",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:18.126086Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1556"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1556:n1-3751a36ac5bd93c9",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 4,
+  "creada": "2026-12-10T23:40:31Z",
+  "actualizada": "2026-12-12T23:16:21Z",
+  "huella_texto": "7647af3e490ea200",
+  "notas": 7,
+  "app": "Quick Mouse",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

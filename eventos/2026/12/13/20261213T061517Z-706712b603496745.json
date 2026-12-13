@@ -1,0 +1,30 @@
+{
+ "id": "706712b603496745",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:17.878462Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-657"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-657:n7-fa8817ec9821dff5",
+ "datos": {
+  "estado": "validar",
+  "revision": 21,
+  "creada": "2026-10-14T21:15:58Z",
+  "actualizada": "2026-12-13T02:08:22Z",
+  "huella_texto": "d8f705a46f87dd67",
+  "notas": 33,
+  "app": "Silent Frog",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "baja",
+  "check": "decision"
+ }
+}

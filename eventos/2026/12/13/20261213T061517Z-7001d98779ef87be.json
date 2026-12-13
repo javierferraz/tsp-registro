@@ -1,0 +1,50 @@
+{
+ "id": "7001d98779ef87be",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:17.934060Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1072"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1072:n1-6285e7df4511037a",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-11-02T07:24:21Z",
+  "actualizada": "2026-12-13T02:12:44Z",
+  "huella_texto": "23b67bd234ac125f",
+  "notas": 7,
+  "app": "Snappy Wasp",
+  "prioridad": "baja",
+  "check": "maquina",
+  "commits": [
+   "d951d2819843"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "adelante",
+    "fecha": "2026-12-12T19:31:32Z",
+    "por": "claude"
+   },
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-13T02:11:46Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-13T02:12:44Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

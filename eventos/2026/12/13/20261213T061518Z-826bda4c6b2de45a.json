@@ -1,0 +1,63 @@
+{
+ "id": "826bda4c6b2de45a",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:18.147757Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1565"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1565:n1-728faeab685e302a",
+ "datos": {
+  "estado": "validar",
+  "revision": 8,
+  "creada": "2026-12-11T20:28:28Z",
+  "actualizada": "2026-12-13T02:08:22Z",
+  "huella_texto": "633dd5cd026a7535",
+  "notas": 14,
+  "etiquetas": [
+   "app",
+   "desarrollo"
+  ],
+  "prioridad": "baja",
+  "check": "ojos",
+  "commits": [
+   "a8f762539ed3",
+   "a4bd99a94b1b",
+   "85ae6b735358",
+   "6179f68f4f73",
+   "f5c3c8e451c2"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-12-12T22:01:52Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-12T22:24:46Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-12T22:41:06Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-12T23:24:36Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

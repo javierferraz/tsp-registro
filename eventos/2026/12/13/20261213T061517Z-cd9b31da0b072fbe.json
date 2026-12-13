@@ -1,0 +1,37 @@
+{
+ "id": "cd9b31da0b072fbe",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:17.956378Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1159"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1159:n1-02217e3c03cada07",
+ "datos": {
+  "estado": "descartada",
+  "revision": 2,
+  "creada": "2026-11-08T15:19:50Z",
+  "actualizada": "2026-12-12T21:55:16Z",
+  "huella_texto": "1559cb70e6b50515",
+  "notas": 3,
+  "app": "Mighty Bison",
+  "etiquetas": [
+   "site"
+  ],
+  "prioridad": "media",
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "descartada",
+    "fecha": "2026-12-12T21:55:16Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

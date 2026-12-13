@@ -1,0 +1,35 @@
+{
+ "id": "0e3720e1d7144f2c",
+ "tipo": "ejecucion.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:18.240548Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-12-04"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.importada:T-2026-12-12-04",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-12T14:15:34Z",
+  "actualizada": "2026-12-12T14:23:51Z",
+  "repo": "2610-keen-eagle",
+  "tamano": "S",
+  "modelo": "claude-opus-5-5",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 8,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 6
+  },
+  "commits": 5,
+  "rama": "docs/plan-vigilante-github",
+  "subida": true,
+  "con_informe": true
+ }
+}

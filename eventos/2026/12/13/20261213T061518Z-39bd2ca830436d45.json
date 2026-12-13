@@ -1,0 +1,45 @@
+{
+ "id": "39bd2ca830436d45",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:18.078548Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1447"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1447:n1-9851d99d67be500d",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 4,
+  "creada": "2026-12-02T09:12:46Z",
+  "actualizada": "2026-12-12T23:16:22Z",
+  "huella_texto": "b15c58554d01fa22",
+  "notas": 8,
+  "app": "Humble Hedgehog",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "8642ec146010",
+   "9bcebf66b65a",
+   "af84a7d1d373",
+   "5a6c1fa49bfa",
+   "c9b15205d463",
+   "c162b3686bcc",
+   "e4e2af66b8cf",
+   "83ef215dc7b7",
+   "f2726eb0756c",
+   "0f18fbc6a927",
+   "80d6d6c8f045",
+   "420d23ca51ae",
+   "c8abb5754fca",
+   "293d0f744ad0"
+  ]
+ }
+}

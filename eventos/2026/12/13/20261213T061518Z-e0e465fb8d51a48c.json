@@ -1,0 +1,36 @@
+{
+ "id": "e0e465fb8d51a48c",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:18.004704Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1252"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1252:n7-5c0abfce12031c4c",
+ "datos": {
+  "estado": "validar",
+  "revision": 11,
+  "creada": "2026-11-22T10:54:18Z",
+  "actualizada": "2026-12-13T02:08:22Z",
+  "huella_texto": "793715fd04c82419",
+  "notas": 19,
+  "app": "Vivid Butterfly",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "224a9bb9cdaa",
+   "f5c7ade4aa65",
+   "f99cc4e2985a",
+   "371b7f691f10"
+  ]
+ }
+}

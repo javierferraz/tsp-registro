@@ -1,0 +1,49 @@
+{
+ "id": "c9171db68ac6970c",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-13T06:15:18.203767Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1583"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1583",
+ "datos": {
+  "estado": "hecha",
+  "revision": 4,
+  "creada": "2026-12-12T22:19:36Z",
+  "actualizada": "2026-12-12T22:36:45Z",
+  "huella_texto": "e67f3a2ea07e97fb",
+  "notas": 7,
+  "app": "Proud Peacock",
+  "prioridad": "baja",
+  "commits": [
+   "25165658bfd3"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-12-12T22:31:59Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-12T22:34:19Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-12T22:36:45Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
