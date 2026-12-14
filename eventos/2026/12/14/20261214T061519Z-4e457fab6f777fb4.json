@@ -1,0 +1,33 @@
+{
+ "id": "4e457fab6f777fb4",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-14T06:15:19.798245Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1520"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1520:n3-6e8c51374f51575f",
+ "datos": {
+  "estado": "validar",
+  "revision": 9,
+  "creada": "2026-12-07T12:08:23Z",
+  "actualizada": "2026-12-14T02:02:01Z",
+  "huella_texto": "b0d076262383b625",
+  "notas": 14,
+  "app": "Handy Raccoon",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "baja",
+  "check": "ojos",
+  "commits": [
+   "a52564fbeeb4"
+  ]
+ }
+}

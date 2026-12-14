@@ -1,0 +1,29 @@
+{
+ "id": "4be2f890cf08026d",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-14T06:15:19.777248Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1190"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1190:n7-a53c39a75ca36cdd",
+ "datos": {
+  "estado": "adelante",
+  "revision": 8,
+  "creada": "2026-11-13T13:15:55Z",
+  "actualizada": "2026-12-14T02:06:10Z",
+  "huella_texto": "13ac552673621929",
+  "notas": 15,
+  "app": "Site",
+  "etiquetas": [
+   "site"
+  ],
+  "prioridad": "media"
+ }
+}

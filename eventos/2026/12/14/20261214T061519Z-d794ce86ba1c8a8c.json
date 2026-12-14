@@ -1,0 +1,44 @@
+{
+ "id": "d794ce86ba1c8a8c",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-14T06:15:19.793577Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1332"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1332:n2-139aaf48c2d0b69d",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-11-27T11:37:31Z",
+  "actualizada": "2026-12-14T02:05:55Z",
+  "huella_texto": "df642521273f2541",
+  "notas": 7,
+  "app": "Clever Cat",
+  "prioridad": "media",
+  "check": "maquina",
+  "commits": [
+   "3070faaaf38d"
+  ],
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-14T02:02:51Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-14T02:05:55Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
