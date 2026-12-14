@@ -1,0 +1,28 @@
+{
+ "id": "fe26c1a416b3d7fe",
+ "tipo": "regla.disparada",
+ "version_esquema": 1,
+ "fecha": "2026-12-14T06:21:02.536978Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "regla",
+  "id": "latido-perdido"
+ },
+ "correlacion": "d45f5074929f994e",
+ "clave_idempotencia": "motor:latido-perdido:d45f5074929f994e",
+ "datos": {
+  "version": 1,
+  "evento": "d45f5074929f994e",
+  "sobre": "incidencia:latido-vigilante-github-d45f5074",
+  "eslabon": 2,
+  "acciones": [
+   {
+    "tipo": "incidencia.abierta",
+    "entidad": "incidencia:latido-vigilante-github-d45f5074"
+   }
+  ]
+ }
+}

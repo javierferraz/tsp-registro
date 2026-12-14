@@ -1,0 +1,22 @@
+{
+ "id": "ac8917a1c3fe9bfc",
+ "tipo": "incidencia.abierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-14T06:21:02.536978Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "incidencia",
+  "id": "latido-vigilante-github-d45f5074"
+ },
+ "correlacion": "d45f5074929f994e",
+ "clave_idempotencia": "motor:latido-perdido:d45f5074929f994e:0",
+ "datos": {
+  "origen": "latido",
+  "gravedad": "media",
+  "descripcion": "El proceso vigilante-github no da señales (último latido: 2026-12-13T06:21:43.001521Z; se espera cada 18 h).",
+  "huella": "proceso:vigilante-github:falta"
+ }
+}
