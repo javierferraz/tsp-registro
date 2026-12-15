@@ -1,0 +1,22 @@
+{
+ "id": "a4282926a412be40",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-15T06:15:49.641137Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-vigilante-ensayo"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:tsp-vigilante-ensayo:49449962735",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-12-15T02:49:33.000000Z",
+  "origen": "github",
+  "detalle": "run 49449962735: success"
+ }
+}

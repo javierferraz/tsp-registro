@@ -1,0 +1,22 @@
+{
+ "id": "9f727d72d3bbf271",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-15T06:15:30.473129Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "centinela-gemini"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:centinela-gemini:2026-12-14T08:00:00.0000000Z",
+ "datos": {
+  "resultado": "falla",
+  "ejecutado": "2026-12-14T08:00:00.000000Z",
+  "origen": "programador",
+  "detalle": "resultado 1"
+ }
+}
