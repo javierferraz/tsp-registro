@@ -1,0 +1,28 @@
+{
+ "id": "c90bbb6762fb529a",
+ "tipo": "regla.disparada",
+ "version_esquema": 1,
+ "fecha": "2026-12-15T12:20:56.956711Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "regla",
+  "id": "latido-perdido"
+ },
+ "correlacion": "9464bcbab55b026e",
+ "clave_idempotencia": "motor:latido-perdido:9464bcbab55b026e",
+ "datos": {
+  "version": 1,
+  "evento": "9464bcbab55b026e",
+  "sobre": "incidencia:latido-centinela-gemini-9464bcba",
+  "eslabon": 2,
+  "acciones": [
+   {
+    "tipo": "incidencia.abierta",
+    "entidad": "incidencia:latido-centinela-gemini-9464bcba"
+   }
+  ]
+ }
+}

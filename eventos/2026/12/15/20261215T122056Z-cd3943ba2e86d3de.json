@@ -1,0 +1,22 @@
+{
+ "id": "cd3943ba2e86d3de",
+ "tipo": "incidencia.abierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-15T12:20:56.956711Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "incidencia",
+  "id": "latido-cerrador-nocturno-cc0d2215"
+ },
+ "correlacion": "cc0d2215324fcc16",
+ "clave_idempotencia": "motor:latido-perdido:cc0d2215324fcc16:0",
+ "datos": {
+  "origen": "latido",
+  "gravedad": "media",
+  "descripcion": "El proceso cerrador-nocturno ha fallado (último latido: 2026-12-15T02:00:01.000000Z; se espera cada 74 h).",
+  "huella": "proceso:cerrador-nocturno:falla"
+ }
+}

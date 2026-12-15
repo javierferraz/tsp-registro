@@ -1,0 +1,22 @@
+{
+ "id": "6d2d9bb507e5c0f5",
+ "tipo": "incidencia.abierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-15T12:20:56.956711Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "incidencia",
+  "id": "latido-centinela-gemini-9464bcba"
+ },
+ "correlacion": "9464bcbab55b026e",
+ "clave_idempotencia": "motor:latido-perdido:9464bcbab55b026e:0",
+ "datos": {
+  "origen": "latido",
+  "gravedad": "media",
+  "descripcion": "El proceso centinela-gemini ha fallado (último latido: 2026-12-14T08:00:00.000000Z; se espera cada 218 h).",
+  "huella": "proceso:centinela-gemini:falla"
+ }
+}
