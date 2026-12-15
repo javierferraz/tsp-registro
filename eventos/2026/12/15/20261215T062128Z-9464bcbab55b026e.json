@@ -1,0 +1,22 @@
+{
+ "id": "9464bcbab55b026e",
+ "tipo": "proceso.alerta",
+ "version_esquema": 1,
+ "fecha": "2026-12-15T06:21:28.651548Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "vigilante-github"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "centinela-gemini"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "alerta:centinela-gemini:falla:2026-12-14T08:00:00.000000Z",
+ "datos": {
+  "clase": "falla",
+  "esperado_horas": 218,
+  "vigilante": "vigilante-github",
+  "ultimo": "2026-12-14T08:00:00.000000Z"
+ }
+}
