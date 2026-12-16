@@ -116,6 +116,24 @@ def _fecha(texto: str | None) -> datetime | None:
     return None
 
 
+# S-1552: el cerrador del PAA (M5, `tablero/prevalidar.py cerrar`) pasa a Terminada lo que comprobó
+# un verificador de solo lectura, con una nota que empieza así. Desde Por validar el puente ya lanza
+# el validador; este acepta ese cierre solo cuando no tiene nada que comprobar, como no verificado.
+# Es un freno, no una firma: un agente podría copiar la nota entera (como puede escribir
+# «--by javier»); por eso el validador lo deja como no verificado.
+NOTA_M5 = "Movida de «Por validar» a «Terminada». Orden de Javier"
+ORDEN_M5 = "PAA M5 · Javier, 2026-11-10: «Los agentes TIENEN que poder pasar tarjetas a terminadas»"
+MARCA_M5 = "Cerrada por un agente (PAA M5)"
+INICIO_M5 = f"{NOTA_M5}: «{ORDEN_M5}»\n\n{MARCA_M5}"
+
+
+def es_cierre_m5(nota: dict) -> bool:
+    a = nota.get("actor") or {}
+    return (nota.get("from") == "validar" and nota.get("to") == "hecha"
+            and a.get("kind") == "agent" and a.get("id") == "claude"
+            and str(nota.get("text") or "").startswith(INICIO_M5))
+
+
 def _actor(nota: dict) -> str:
     a = nota.get("actor") or {}
     if a.get("kind") == "human":
@@ -235,7 +253,7 @@ def planear(reg, tablero: dict, repo_de, gestionados: set[str], *, exportar=Fals
     `repo_de(card)` → nombre del repo de la tarjeta. `exportar=True` es la vuelta atrás: el
     registro manda sin mirar los movimientos del tablero (solo proyección)."""
     eventos, proyecciones, discrepancias, despachos, creadas = [], [], [], [], []
-    retiradas = []
+    retiradas, reubicadas = [], []
     for card in tablero.get("cards", []):
         cid = card.get("id")
         if not isinstance(cid, str) or not cid.startswith("S-"):
@@ -255,6 +273,17 @@ def planear(reg, tablero: dict, repo_de, gestionados: set[str], *, exportar=Fals
             continue
         col = card.get("col") or ""
         t = reg.ver("tarea", cid)
+        if (t and not exportar and t.get("tipo_trabajo") == "tablero" and t.get("repo") != repo
+                and not repo.startswith("app:") and t["estado"] in TIPOS["tarea.reubicada"].desde):
+            # S-1552: pasó a otro repo gestionado (p. ej. la app «Clever Cat Lab»): sigue viva
+            # y cambia de repo, para que el validador copie el bueno.
+            eventos.append({"tipo": "tarea.reubicada", "entidad": ("tarea", cid),
+                            "papel": "planificador",
+                            # con la fecha: una tarjeta que vuelve a un repo anterior no repite clave
+                            "clave": f"puente:{cid}:reubicada:{repo}:{t.get('actualizada')}",
+                            "datos": {"repo": repo, "motivo": f"la tarjeta pasó al repo {repo} "
+                                                              f"(antes {t.get('repo')})"}})
+            reubicadas.append(cid)
         movs = transiciones(card)
         if t is None:
             if exportar or col in (TERMINADA, "descartada"):
@@ -337,7 +366,8 @@ def planear(reg, tablero: dict, repo_de, gestionados: set[str], *, exportar=Fals
                 nota = _nota_registro(t, estado)
             proyecciones.append({"tarjeta": cid, "de": col, "a": a, "nota": nota})
     return {"eventos": eventos, "proyecciones": proyecciones, "discrepancias": discrepancias,
-            "despachos": despachos, "creadas": creadas, "retiradas": retiradas}
+            "despachos": despachos, "creadas": creadas, "retiradas": retiradas,
+            "reubicadas": reubicadas}
 
 
 def _nota_registro(t: dict | None, estado: str) -> str:

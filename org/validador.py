@@ -50,6 +50,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .esquemas import Rechazo
+from .puente import es_cierre_m5
 
 POLITICA_VERSION = 1
 MAX_DEVOLUCIONES = 3          # 02 §9 ter: devoluciones antes de bloquear
@@ -246,7 +247,8 @@ def _juzgar_tablero(t: dict, copia: Path, res: dict, j: _Juicio, central: Path |
     """Modo tablero (P4-3, S-1271): la tarea es una tarjeta y su trabajo ya se fusionó (en el repo
     central se fusiona antes de Por validar, PAA M8). Con commits: cada uno existe y está en la
     rama principal; las pruebas pasaron al fusionar y no se repiten. Sin commits (decisiones,
-    gestiones): solo vale que Javier la haya pasado a Terminada en el navegador (sin firma).
+    gestiones): solo vale que Javier la haya pasado a Terminada en el navegador (sin firma) o,
+    desde S-1552, que la cerrara el cerrador del PAA (M5): eso queda como no verificado.
     Un commit que no está en el repo es de otro (la tarjeta no lleva su app y el registro no
     cambia el repo de una tarea): no se puede comprobar, así que cuenta como sin commits y vale el
     cierre de Javier. En un repo con releases (tags v*) lo terminado espera en su rama subida
@@ -307,7 +309,8 @@ def _juzgar_tablero(t: dict, copia: Path, res: dict, j: _Juicio, central: Path |
                                          if h.get("tipo") == "tarea.reabierta"]
                 + [(t.get("veredicto") or {}).get("fecha", "")])
     hito = datetime.strptime(desde, "%Y-%m-%dT%H:%M:%S.%fZ").replace(tzinfo=timezone.utc)
-    for e in reversed(json.loads(texto.stdout).get("events") or []):
+    tablero = json.loads(texto.stdout)
+    for e in reversed(tablero.get("events") or []):
         if (e.get("cardId") == t["id"] and e.get("type") == "card.transition"
                 and str(e.get("summary", "")).endswith("-> hecha")
                 and (e.get("actor") or {}).get("kind") == "human"):
@@ -320,6 +323,21 @@ def _juzgar_tablero(t: dict, copia: Path, res: dict, j: _Juicio, central: Path |
                 j.ok("cierre", f"{sin}: Javier la pasó a Terminada en el navegador "
                                f"({e['at']}, sin firma)")
                 return res
+    # S-1552: el cierre del cerrador M5 vale solo aquí, cuando no hay nada que comprobar, y no
+    # cuenta como comprobado (se ve en el veredicto). Se lee de la nota de la tarjeta: los
+    # eventos del tablero se recortan a 500 y no distinguen al cerrador de otro agente.
+    tarjeta = next((c for c in tablero.get("cards") or [] if c.get("id") == t["id"]), {})
+    for n in reversed(tarjeta.get("notes") or []):
+        if not es_cierre_m5(n):
+            continue
+        try:
+            cuando = datetime.strptime(n["at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        except (KeyError, ValueError):
+            continue
+        if cuando >= hito:
+            j.sin_verificar("cierre", f"{sin}: la cerró un agente con la orden permanente M5 "
+                                      f"({n['at']}); el validador no lo ha comprobado")
+            return res
     res["bloqueo"] = (f"{sin}: no hay nada que pueda comprobar; la cierra Javier desde el "
                       "navegador (o con su firma)")
     return res
