@@ -49,7 +49,7 @@ def nota(cid, n, de, a, quien="claude", segundos=5):
 def nota_m5(cid, n, de="validar", segundos=5):
     """La nota que deja `tablero/prevalidar.py cerrar` (PAA M5) al pasar una tarjeta a Terminada."""
     return {**nota(cid, n, de, "hecha", "claude", segundos),
-            "text": f"{pt.NOTA_M5}: «PAA M5 · …»\n\n{pt.MARCA_M5}: la comprobó un verificador…"}
+            "text": f"{pt.INICIO_M5}: la comprobó un verificador de solo lectura…"}
 
 
 def tarjeta(cid, col, app="", notas=(), commits=()):
@@ -188,9 +188,30 @@ class Traduccion(Base):
         t = self.reg.ver("tarea", "S-20")
         self.assertEqual((t["repo"], t["estado"]), ("2612-clever-cat-lab", "en_curso"))
         self.assertEqual(pasada(tarjeta("S-20", "curso", app="Clever Cat Lab"))["eventos"], [])
-        # una app sin repo resuelto («app:X») no se lleva la tarea a un repo de relleno
-        self.assertEqual(pasada(tarjeta("S-20", "curso", app="Otra"))["reubicadas"], [])
-        self.assertEqual(self.reg.ver("tarea", "S-20")["repo"], "2612-clever-cat-lab")
+        # ida y vuelta: cada cambio se escribe (la clave no se repite)
+        lab["Clever Cat"] = "2606-clever-cat"
+        gest = {CENTRAL, "2612-clever-cat-lab", "2606-clever-cat"}
+        for app, repo in [("Clever Cat", "2606-clever-cat"), ("Clever Cat Lab", "2612-clever-cat-lab"),
+                          ("Clever Cat", "2606-clever-cat"), ("Clever Cat Lab", "2612-clever-cat-lab")]:
+            plan = pt.planear(self.reg, {"cards": [tarjeta("S-20", "curso", app=app)]},
+                              lambda c: lab.get(c.get("app"), "app:X"), gest)
+            self.assertEqual(pt.aplicar(self.reg, plan, None)["rechazados"], [])
+            self.assertEqual(self.reg.ver("tarea", "S-20")["repo"], repo)
+
+    def test_no_se_reubica_a_un_repo_de_relleno_ni_con_el_validador_lanzado(self):
+        def pasada(card, todo={"*"}, exportar=False):
+            plan = pt.planear(self.reg, {"cards": [card]},
+                              lambda c: {"": CENTRAL, "Lab": "lab"}.get(c.get("app"), "app:X"),
+                              todo, exportar=exportar)
+            self.assertEqual(pt.aplicar(self.reg, plan, None)["rechazados"], [])
+            return plan
+        pasada(tarjeta("S-21", "curso"))
+        self.assertEqual(pasada(tarjeta("S-21", "curso", app="Otra"))["reubicadas"], [])
+        self.assertEqual(pasada(tarjeta("S-21", "curso", app="Lab"), exportar=True)["eventos"], [])
+        self.assertEqual(self.reg.ver("tarea", "S-21")["repo"], CENTRAL)
+        pasada(tarjeta("S-21", "validar", commits=["abc"]))            # entregada
+        self.assertEqual(pasada(tarjeta("S-21", "validar", app="Lab", commits=["abc"]))["reubicadas"], [])
+        self.assertEqual(self.reg.ver("tarea", "S-21")["repo"], CENTRAL)
 
     def test_retirar_no_toca_ni_una_tarea_ya_cerrada_ni_la_vuelta_atras(self):
         self.pasada(tarjeta("S-10", "curso"))
@@ -498,12 +519,30 @@ class ValidadorTablero(unittest.TestCase):
         nv = " ".join(self.reg.ver("tarea", "S-50")["veredicto"]["no_verificado"])
         self.assertIn("orden permanente M5", nv)
 
-    def test_la_marca_m5_fuera_de_por_validar_no_vale(self):
-        self.entregar()
+    def test_commit_de_otro_repo_vale_el_cierre_m5_sin_verificar(self):
+        self.entregar(["3d14b7794d74"])
         self.app.poner({"tablero/board.json": json.dumps({
-            "cards": [{"id": "S-50", "notes": [nota_m5("S-50", 1, de="curso")]}]})})
+            "cards": [{"id": "S-50", "notes": [nota_m5("S-50", 1)]}]})})
         self.app.commit("tablero")
-        self.assertEqual(self.validar()["veredicto"], "bloqueada")
+        r = self.validar()
+        self.assertEqual(r["veredicto"], "verificada", r)
+        nv = " ".join(self.reg.ver("tarea", "S-50")["veredicto"]["no_verificado"])
+        self.assertIn("otro repo", nv)
+        self.assertIn("orden permanente M5", nv)
+
+    def test_cierre_m5_que_no_vale(self):
+        falsa = {**nota_m5("S-50", 1), "text": f"{pt.NOTA_M5}: «x»\n\n{pt.MARCA_M5}"}
+        for n in (nota_m5("S-50", 1, de="curso"),         # no sale de Por validar
+                  nota_m5("S-50", 1, segundos=-3600),     # anterior a la entrega
+                  falsa):                                  # sin la orden literal del cerrador
+            with self.subTest(n=n["text"][:40]):
+                self.tearDown()
+                self.setUp()
+                self.entregar()
+                self.app.poner({"tablero/board.json": json.dumps({
+                    "cards": [{"id": "S-50", "notes": [n]}]})})
+                self.app.commit("tablero")
+                self.assertEqual(self.validar()["veredicto"], "bloqueada")
 
     def test_commit_que_no_esta_en_el_repo_no_lo_tapa_el_cierre_m5(self):
         # Con commits propios sin fusionar, el cierre M5 no cuenta: es un fallo comprobable.
