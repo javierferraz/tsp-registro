@@ -1,0 +1,20 @@
+{
+ "id": "04f075db79351efa",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.065990Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-427"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-427:reubicada:2606-neat-bluejay:2026-12-12T23:49:16.205547Z",
+ "datos": {
+  "repo": "2606-neat-bluejay",
+  "motivo": "la tarjeta pasó al repo 2606-neat-bluejay (antes app:Neat Bluejay)"
+ }
+}

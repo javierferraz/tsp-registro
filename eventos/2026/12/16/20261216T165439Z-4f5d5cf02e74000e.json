@@ -1,0 +1,20 @@
+{
+ "id": "4f5d5cf02e74000e",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.041154Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-047"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-047:reubicada:2606-quiet-panda:2026-12-12T23:49:16.180397Z",
+ "datos": {
+  "repo": "2606-quiet-panda",
+  "motivo": "la tarjeta pasó al repo 2606-quiet-panda (antes app:Quiet Panda)"
+ }
+}

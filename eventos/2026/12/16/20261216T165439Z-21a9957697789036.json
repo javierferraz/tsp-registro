@@ -1,0 +1,20 @@
+{
+ "id": "21a9957697789036",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.345300Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1248"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1248:reubicada:2610-keen-eagle:2026-12-12T23:49:16.815364Z",
+ "datos": {
+  "repo": "2610-keen-eagle",
+  "motivo": "la tarjeta pasó al repo 2610-keen-eagle (antes app:Keen Eagle)"
+ }
+}

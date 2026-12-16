@@ -1,0 +1,20 @@
+{
+ "id": "04036c02f2782f89",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.356984Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1254"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1254:reubicada:2607-rousing-rooster:2026-12-12T23:49:16.837464Z",
+ "datos": {
+  "repo": "2607-rousing-rooster",
+  "motivo": "la tarjeta pasó al repo 2607-rousing-rooster (antes app:Rousing Rooster)"
+ }
+}

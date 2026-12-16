@@ -1,0 +1,20 @@
+{
+ "id": "cfa9eb76e54be2bd",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.392007Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1313"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1313:reubicada:tsp-license-server:2026-12-12T23:49:16.860654Z",
+ "datos": {
+  "repo": "tsp-license-server",
+  "motivo": "la tarjeta pasó al repo tsp-license-server (antes app:License Server)"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "id": "bf2309c6578cb05d",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.585584Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1533"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1533:reubicada:2612-clever-cat-lab:2026-12-12T23:49:17.566592Z",
+ "datos": {
+  "repo": "2612-clever-cat-lab",
+  "motivo": "la tarjeta pasó al repo 2612-clever-cat-lab (antes 2606-clever-cat)"
+ }
+}

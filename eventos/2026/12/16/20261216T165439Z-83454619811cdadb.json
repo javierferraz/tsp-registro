@@ -1,0 +1,20 @@
+{
+ "id": "83454619811cdadb",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.548536Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1505"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1505:reubicada:2611-measuring-marmot:2026-12-12T23:49:17.470856Z",
+ "datos": {
+  "repo": "2611-measuring-marmot",
+  "motivo": "la tarjeta pasó al repo 2611-measuring-marmot (antes app:Measuring Marmot)"
+ }
+}

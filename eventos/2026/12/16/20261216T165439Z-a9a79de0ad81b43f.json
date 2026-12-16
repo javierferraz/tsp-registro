@@ -1,0 +1,20 @@
+{
+ "id": "a9a79de0ad81b43f",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.225578Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1087"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1087:reubicada:2606-sneaky-spider:2026-12-12T23:49:16.570767Z",
+ "datos": {
+  "repo": "2606-sneaky-spider",
+  "motivo": "la tarjeta pasó al repo 2606-sneaky-spider (antes app:Sneaky Spider)"
+ }
+}

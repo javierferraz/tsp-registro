@@ -1,0 +1,20 @@
+{
+ "id": "c11469bdf2ff6725",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.663238Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1587"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1587:reubicada:2606-crafty-fox:2026-12-12T23:49:17.601487Z",
+ "datos": {
+  "repo": "2606-crafty-fox",
+  "motivo": "la tarjeta pasó al repo 2606-crafty-fox (antes app:Crafty Fox)"
+ }
+}

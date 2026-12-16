@@ -1,0 +1,22 @@
+{
+ "id": "5cc7ee9318684fc4",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.418902Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1332"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1332:S-1332-note-6:0:tarea.entregada",
+ "datos": {
+  "resumen": "S-1332 a Por validar",
+  "commits": [
+   "3070faaaf38d"
+  ]
+ }
+}

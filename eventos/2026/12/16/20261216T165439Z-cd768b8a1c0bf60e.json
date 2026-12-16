@@ -1,0 +1,20 @@
+{
+ "id": "cd768b8a1c0bf60e",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.396007Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1315"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1315:reubicada:2610-roaring-lion:2026-12-12T23:49:16.862856Z",
+ "datos": {
+  "repo": "2610-roaring-lion",
+  "motivo": "la tarjeta pasó al repo 2610-roaring-lion (antes app:Roaring Lion)"
+ }
+}

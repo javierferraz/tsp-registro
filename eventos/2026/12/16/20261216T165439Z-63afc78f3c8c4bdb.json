@@ -1,0 +1,20 @@
+{
+ "id": "63afc78f3c8c4bdb",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.479159Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1447"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1447:reubicada:2612-humble-hedgehog:2026-12-12T23:49:17.306529Z",
+ "datos": {
+  "repo": "2612-humble-hedgehog",
+  "motivo": "la tarjeta pasó al repo 2612-humble-hedgehog (antes app:Humble Hedgehog)"
+ }
+}

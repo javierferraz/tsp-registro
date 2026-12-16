@@ -1,0 +1,20 @@
+{
+ "id": "9518056608926771",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.097678Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-548"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-548:reubicada:2607-tappy-woodpecker:2026-12-12T23:49:16.218257Z",
+ "datos": {
+  "repo": "2607-tappy-woodpecker",
+  "motivo": "la tarjeta pasó al repo 2607-tappy-woodpecker (antes app:Tappy Woodpecker)"
+ }
+}

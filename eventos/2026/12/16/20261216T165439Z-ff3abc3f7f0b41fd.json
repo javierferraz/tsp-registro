@@ -1,0 +1,20 @@
+{
+ "id": "ff3abc3f7f0b41fd",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.473854Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1442"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1442:reubicada:2611-quick-mouse:2026-12-12T23:49:17.303210Z",
+ "datos": {
+  "repo": "2611-quick-mouse",
+  "motivo": "la tarjeta pasó al repo 2611-quick-mouse (antes app:Quick Mouse)"
+ }
+}

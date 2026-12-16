@@ -1,0 +1,20 @@
+{
+ "id": "3b6f7b83c946e640",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T16:54:39.264441Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1140"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1140:reubicada:2606-clear-parrot:2026-12-12T23:49:16.659959Z",
+ "datos": {
+  "repo": "2606-clear-parrot",
+  "motivo": "la tarjeta pasó al repo 2606-clear-parrot (antes app:Clear Parrot)"
+ }
+}
