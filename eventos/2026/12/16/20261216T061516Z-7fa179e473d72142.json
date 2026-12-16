@@ -1,0 +1,35 @@
+{
+ "id": "7fa179e473d72142",
+ "tipo": "ejecucion.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T06:15:16.545610Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-15-01"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.importada:T-2026-12-15-01",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-15T09:12:09Z",
+  "actualizada": "2026-12-15T10:24:49Z",
+  "repo": "0_ventas-negocio",
+  "tamano": "M",
+  "modelo": "claude-fable-5-2",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 73,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 7
+  },
+  "commits": 2,
+  "rama": "main",
+  "subida": true,
+  "con_informe": true
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "3b2b73676ec176d8",
+ "tipo": "proceso.alerta",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T06:15:47.481863Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "centinela-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "vigilante-github"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "alerta:vigilante-github:falta:2026-12-15T00:21:44.766893Z",
+ "datos": {
+  "clase": "falta",
+  "esperado_horas": 18,
+  "vigilante": "centinela-pc",
+  "ultimo": "2026-12-15T00:21:44.766893Z"
+ }
+}
