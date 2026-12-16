@@ -94,6 +94,14 @@ def _ancestro(cwd, a, b) -> bool:
     return _git(cwd, "merge-base", "--is-ancestor", a, b, check=False).returncode == 0
 
 
+def repo_de_copia(t: dict) -> str:
+    """El repo que se copia para juzgar la tarea. «app:<Nombre>» es una tarjeta cuyo repo el
+    puente no supo resolver (antes de S-1552 no resolvía ninguna app): se juzga contra el central,
+    donde vive su tablero, y sus commits que no estén allí cuentan como de otro repo."""
+    repo = t.get("repo") or ""
+    return CENTRAL if repo.startswith("app:") else repo
+
+
 def fuente_de(repo: str, fuente: str | None) -> str:
     if fuente:
         return fuente
@@ -251,11 +259,21 @@ def _juzgar_tablero(t: dict, copia: Path, res: dict, j: _Juicio, central: Path |
     commits = (t.get("entrega") or {}).get("commits") or []
     if commits:
         con_releases = bool(_git(copia, "tag", "-l", "v*", check=False).stdout.strip())
-        ajenos, en_rama = [], []
+        # S-1552: una tarjeta con app puede llevar commits del central (p. ej. un arreglo de su
+        # guía en la web). Ahí se fusiona antes de Por validar (M8): vale si está en su main.
+        base_c = (_ref(central, "main") or _ref(central, "master")) if central else None
+        ajenos, en_rama, en_central = [], [], []
         for c in commits:
             sha = _rev(copia, c)
             if not sha:
-                ajenos.append(c)
+                sha_c = _rev(central, c) if base_c else None
+                if not sha_c:
+                    ajenos.append(c)
+                elif _ancestro(central, sha_c, base_c):
+                    en_central.append(c)
+                else:
+                    j.falla("commits", f"{c} no está en la rama principal del repo central: "
+                                       "falta fusionarlo")
             elif not _ancestro(copia, sha, base):
                 if con_releases:
                     en_rama.append(c)
@@ -263,8 +281,11 @@ def _juzgar_tablero(t: dict, copia: Path, res: dict, j: _Juicio, central: Path |
                     j.falla("commits", f"{c} no está en la rama principal: falta fusionarlo")
         propios = len(commits) - len(ajenos)
         if propios and not j.fallos:
-            j.ok("commits", f"{propios - len(en_rama)} commit(s) ya en la rama principal "
-                            f"{base[:12]}" + (f"; {len(en_rama)} en su rama subida" if en_rama else ""))
+            en_main = propios - len(en_rama) - len(en_central)
+            j.ok("commits", f"{en_main} commit(s) ya en la rama principal {base[:12]}"
+                            + (f"; {len(en_rama)} en su rama subida" if en_rama else "")
+                            + (f"; {len(en_central)} en la rama principal del repo central "
+                               f"{base_c[:12]}" if en_central else ""))
         if en_rama:
             j.sin_verificar("release", f"{', '.join(en_rama)} en su rama: repo con releases, "
                                        "entra en la próxima (ramas-a-release)")
@@ -488,16 +509,19 @@ def _entregada(reg, tarea_id: str, identidad: str) -> dict:
 
 
 def validar(reg, tarea_id: str, identidad: str, *, fuente: str | None = None,
-            evidencias: Path | None = None, ensayo=False, subir=True, abrir=_abrir_url) -> dict:
+            evidencias: Path | None = None, ensayo=False, subir=True, abrir=_abrir_url,
+            fuente_central: str | None = None) -> dict:
     """Valida la entrega y, salvo en ensayo, escribe evidencia y veredicto con papel validador."""
-    d = decidir(reg, tarea_id, identidad, fuente=fuente, evidencias=evidencias, abrir=abrir)
+    d = decidir(reg, tarea_id, identidad, fuente=fuente, evidencias=evidencias, abrir=abrir,
+                fuente_central=fuente_central)
     if ensayo:
         return d
     return registrar(reg, d, identidad, subir=subir)
 
 
 def decidir(reg, tarea_id: str, identidad: str, *, fuente: str | None = None,
-            evidencias: Path | None = None, abrir=_abrir_url) -> dict:
+            evidencias: Path | None = None, abrir=_abrir_url,
+            fuente_central: str | None = None) -> dict:
     """El juicio, sin escribir nada. En GitHub corre en un job sin secretos: el código entregado
     se ejecuta aquí y no puede ver la clave del sello (la usa `registrar`, en otro job)."""
     t0 = time.monotonic()
@@ -507,12 +531,17 @@ def decidir(reg, tarea_id: str, identidad: str, *, fuente: str | None = None,
     try:
         copia = tmp / "repo"
         try:
-            copia_limpia(fuente_de(t["repo"], fuente), copia)
+            repo = repo_de_copia(t)
+            copia_limpia(fuente_de(repo, fuente), copia)
             central = None
-            if (t.get("tipo_trabajo") == "tablero" and t["repo"] != CENTRAL
-                    and not (t.get("entrega") or {}).get("commits")):
-                central = tmp / "central"  # quién la cerró está en el tablero del central
-                copia_limpia(fuente_de(CENTRAL, None), central)
+            if t.get("tipo_trabajo") == "tablero" and repo != CENTRAL:
+                # El central tiene el tablero (quién la cerró) y puede tener commits de la tarjeta
+                # (S-1552). Si no se puede copiar, se juzga sin él, como antes.
+                central = tmp / "central"
+                try:
+                    copia_limpia(fuente_de(CENTRAL, fuente_central), central)
+                except Rechazo:
+                    central = None
             res = juzgar(t, copia, carpeta, abrir, central)
         except Rechazo as e:
             res = {"politica": politica(t)["nombre"], "juicio": _Juicio(), "cabeza": "",

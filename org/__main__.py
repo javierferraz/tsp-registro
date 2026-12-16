@@ -171,7 +171,7 @@ def _validador(reg: Registro, a) -> int:
     else:
         r = val.validar(reg, a.tarea, a.identidad, fuente=a.fuente,
                         evidencias=Path(a.evidencias) if a.evidencias else None,
-                        ensayo=a.ensayo, subir=not a.sin_subir)
+                        ensayo=a.ensayo, subir=not a.sin_subir, fuente_central=a.central)
     if a.salida:
         Path(a.salida).write_text(json.dumps(r, ensure_ascii=False, indent=1),
                                   encoding="utf-8")
@@ -213,7 +213,7 @@ def _puente(reg: Registro, a) -> int:
     actividad = json.loads(Path(a.actividad).read_text(encoding="utf-8")) if a.actividad else {}
     manifest = Path(a.config).resolve().parents[1] / "updates" / "manifest.json"
     repo_de = pt.resolver(conf.get("apps", {}), json.loads(manifest.read_text(encoding="utf-8"))
-                          if manifest.is_file() else None)
+                          if manifest.is_file() else None, raiz=Path(a.config).resolve().parents[2])
     escritores = list(conf.get("escritores", {}))
     out = {}
     if not a.ensayo and not pt.etapas(reg):
@@ -398,6 +398,8 @@ def main(argv=None) -> int:
     s.add_argument("--fuente", help="carpeta o URL del repo de la tarea (por defecto, "
                                     "C:/xampp/htdocs/<repo> o su remoto en GitHub)")
     s.add_argument("--evidencias", help="carpeta para la salida de las pruebas")
+    s.add_argument("--central", help="carpeta o URL del repo central (tablero y commits de la "
+                                     "web; por defecto, como --fuente)")
     s.add_argument("--ensayo", action="store_true", help="decide sin escribir nada")
     s.add_argument("--autoprueba", action="store_true",
                    help="valida el último commit de este repo en un registro temporal (medir)")

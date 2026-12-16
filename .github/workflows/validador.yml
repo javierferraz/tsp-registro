@@ -58,7 +58,8 @@ jobs:
           TAREA: ${{ inputs.tarea }}
           LECTOR: ${{ secrets.ORG_LECTOR_REPOS }}
         run: |
-          REPO=$(python -c "import os; from org import Registro; t = Registro('.').ver('tarea', os.environ['TAREA']); print((t or {}).get('repo', ''))")
+          # repo_de_copia: «app:<Nombre>» (tarjeta sin repo resuelto) se juzga contra el central (S-1552).
+          REPO=$(python -c "import os; from org import Registro; from org.validador import repo_de_copia; t = Registro('.').ver('tarea', os.environ['TAREA']); print(repo_de_copia(t or {}))")
           if ! [[ "$REPO" =~ ^[A-Za-z0-9._-]+$ ]]; then echo "tarea sin repo válido: '$REPO'"; exit 1; fi
           AUTH=()
           if [ -n "$LECTOR" ]; then
@@ -66,6 +67,13 @@ jobs:
           fi
           # -c antes de clone: la cabecera no se guarda en la copia.
           git "${AUTH[@]}" clone --quiet --no-checkout "https://github.com/javierferraz/$REPO.git" "$RUNNER_TEMP/fuente"
+          # El central (privado) también, para su tablero y los commits de la web (S-1552). Si no
+          # se puede, el validador juzga sin él.
+          CENTRAL=$(python -c "from org.validador import CENTRAL; print(CENTRAL)")
+          if [ "$REPO" != "$CENTRAL" ]; then
+            git "${AUTH[@]}" clone --quiet --no-checkout "https://github.com/javierferraz/$CENTRAL.git" "$RUNNER_TEMP/central" \
+              || echo "::warning::sin copia del repo central"
+          fi
       - name: Juzgar
         env:
           TAREA: ${{ inputs.tarea }}
@@ -77,7 +85,9 @@ jobs:
           if [ -z "$TAREA" ]; then
             python -m org validar --autoprueba --salida "$RUNNER_TEMP/validacion/decision.json"
           else
-            python -m org validar "$TAREA" --ensayo --fuente "$RUNNER_TEMP/fuente" \
+            CENTRAL_ARG=()
+            if [ -d "$RUNNER_TEMP/central" ]; then CENTRAL_ARG=(--central "$RUNNER_TEMP/central"); fi
+            python -m org validar "$TAREA" --ensayo --fuente "$RUNNER_TEMP/fuente" "${CENTRAL_ARG[@]}" \
               --evidencias "$RUNNER_TEMP/validacion" --salida "$RUNNER_TEMP/validacion/decision.json"
           fi
           echo "salida: $?"

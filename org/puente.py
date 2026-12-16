@@ -28,8 +28,10 @@ Este módulo no toca board.json: devuelve lo que hay que mover y el lado del tab
 """
 from __future__ import annotations
 
+import re
 from collections import deque
 from datetime import datetime, timezone
+from pathlib import Path
 
 from .comparar import COLUMNA_A_ESTADO
 from .esquemas import TIPOS
@@ -152,9 +154,25 @@ def transiciones(card: dict) -> list[dict]:
     return sorted(out, key=lambda m: m["fecha"])
 
 
-def resolver(apps: dict[str, str], manifest: dict | None = None):
+def _carpeta(raiz: Path | None, app: str) -> str | None:
+    """La carpeta del repo de una app junto al central: «AAMM-<slug>» o «tsp-<slug>» con .git
+    (S-1552: el manifest ya no da el repo de ninguna). Las copias de trabajo llevan sufijo
+    («2606-sharp-crab-s1565») y no casan. Si casa más de una, no se adivina."""
+    if raiz is None:
+        return None
+    slug = re.sub(r"[^a-z0-9]+", "-", app.lower()).strip("-")
+    patron = re.compile(rf"^(\d{{4}}|tsp)-{re.escape(slug)}$")
+    try:
+        hallados = [p.name for p in raiz.iterdir() if patron.match(p.name) and (p / ".git").exists()]
+    except OSError:
+        return None
+    return hallados[0] if len(hallados) == 1 else None
+
+
+def resolver(apps: dict[str, str], manifest: dict | None = None, raiz: Path | None = None):
     """repo_de(card): el repo de una tarjeta. Sin app → repo central; con app → `apps` de la
-    configuración o, si no, el repo que dice el manifest (cartera); si no, «app:<nombre>»."""
+    configuración, el repo que dice el manifest (cartera) o su carpeta en `raiz` (la carpeta de
+    los repos); si no, «app:<nombre>»."""
     mapa = dict(apps)
     if manifest:
         from .cartera import generar
@@ -164,7 +182,11 @@ def resolver(apps: dict[str, str], manifest: dict | None = None):
 
     def repo_de(card: dict) -> str:
         app = (card.get("app") or "").strip()
-        return mapa.get(app) or (f"app:{app}" if app else CENTRAL)
+        if not app:
+            return mapa.get(app) or CENTRAL
+        if app not in mapa:
+            mapa[app] = _carpeta(raiz, app)
+        return mapa[app] or f"app:{app}"
     return repo_de
 
 

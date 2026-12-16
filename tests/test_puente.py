@@ -309,6 +309,27 @@ class Orden(unittest.TestCase):
             self.assertEqual(Registro(d / "registro").ver("tarea", "S-40")["estado"], "en_curso")
 
 
+class Resolver(unittest.TestCase):
+    def test_app_sin_repo_en_el_manifest_usa_su_carpeta(self):
+        # S-1552: el manifest ya no da el repo de ninguna app (notes_url apunta a la web).
+        with tempfile.TemporaryDirectory() as d:
+            raiz = Path(d)
+            for n in ("2606-sharp-crab", "2606-sharp-crab-s1565", "tsp-license-server",
+                      "2606-clever-cat", "2612-clever-cat-lab", "2606-dos", "2607-dos"):
+                (raiz / n / ".git").mkdir(parents=True)
+            (raiz / "2611-sin-git").mkdir()
+            manifest = {"tools": [{"tool": "sharp-crab", "display_name": "Sharp Crab JSON Viewer",
+                                   "notes_url": "https://thestromboliproject.com/guides/sharp-crab/"}]}
+            repo_de = pt.resolver({"": CENTRAL, "Site": CENTRAL}, manifest, raiz=raiz)
+            casos = {"Sharp Crab": "2606-sharp-crab", "License Server": "tsp-license-server",
+                     "Clever Cat": "2606-clever-cat", "Site": CENTRAL, "": CENTRAL,
+                     "Palantir": "app:Palantir", "Dos": "app:Dos", "Sin Git": "app:Sin Git"}
+            for app, repo in casos.items():
+                self.assertEqual(repo_de({"app": app}), repo, app)
+            self.assertEqual(repo_de({}), CENTRAL)
+            self.assertEqual(pt.resolver({})({"app": "Sharp Crab"}), "app:Sharp Crab")  # sin raíz
+
+
 class ValidadorTablero(unittest.TestCase):
     def setUp(self):
         self._tmp = tempfile.TemporaryDirectory()
@@ -320,11 +341,11 @@ class ValidadorTablero(unittest.TestCase):
     def tearDown(self):
         self._tmp.cleanup()
 
-    def entregar(self, commits=()):
+    def entregar(self, commits=(), repo=CENTRAL):
         T = ("tarea", "S-50")
         for tipo, papel, datos in [
                 ("tarea.propuesta", "direccion",
-                 {"titulo": "S-50", "repo": CENTRAL, "tipo_trabajo": "tablero"}),
+                 {"titulo": "S-50", "repo": repo, "tipo_trabajo": "tablero"}),
                 ("tarea.aprobada", "planificador", {}), ("tarea.lista", "planificador", {}),
                 ("tarea.asignada", "planificador", {"ejecutor": "claude"}),
                 ("tarea.entregada", "trabajador",
@@ -332,9 +353,42 @@ class ValidadorTablero(unittest.TestCase):
                   **({"commits": list(commits)} if commits else {})})]:
             self.reg.escribir(tipo, T, papel, pt.IDENTIDAD, f"S-50:{tipo}", datos)
 
-    def validar(self):
-        return val.validar(self.reg, "S-50", "validador-prueba", fuente=str(self.app.dir),
-                           evidencias=self.tmp / "ev", subir=False)
+    def validar(self, **kw):
+        kw.setdefault("fuente", str(self.app.dir))
+        return val.validar(self.reg, "S-50", "validador-prueba",
+                           evidencias=self.tmp / "ev", subir=False, **kw)
+
+    def test_tarjeta_de_app_con_commit_en_el_central_se_verifica(self):
+        # S-1571: guía de Sharp Crab en la web; el commit está en el central, no en la app.
+        crab = App(self.tmp / "crab")
+        git(crab.dir, "checkout", "-q", "main")
+        self.app.poner({"site/guides/crab.html": "linux\n"})
+        c = self.app.commit("guía")
+        self.entregar([c[:12]], repo="2606-sharp-crab")
+        r = self.validar(fuente=str(crab.dir), fuente_central=str(self.app.dir))
+        self.assertEqual(r["veredicto"], "verificada", r)
+        self.assertIn("repo central", " ".join(x.get("detalle") or "" for x in r["comprobaciones"]))
+
+    def test_commit_del_central_sin_fusionar_se_devuelve(self):
+        crab = App(self.tmp / "crab")
+        git(crab.dir, "checkout", "-q", "main")
+        git(self.app.dir, "checkout", "-q", "trabajo")
+        self.app.poner({"site/guides/crab.html": "a medias\n"})
+        c = self.app.commit("sin fusionar")
+        git(self.app.dir, "checkout", "-q", "main")
+        self.entregar([c], repo="2606-sharp-crab")
+        r = self.validar(fuente=str(crab.dir), fuente_central=str(self.app.dir))
+        self.assertEqual(r["veredicto"], "devuelta", r)
+        self.assertIn("repo central", r["motivo"])
+
+    def test_repo_de_relleno_app_se_juzga_contra_el_central(self):
+        # «app:<Nombre>»: tareas creadas antes de que el puente resolviera las apps.
+        self.app.poner({"doc.md": "hecho\n"})
+        c = self.app.commit("trabajo fusionado")
+        self.entregar([c[:12]], repo="app:Sharp Crab")
+        self.assertEqual(val.repo_de_copia(self.reg.ver("tarea", "S-50")), CENTRAL)
+        r = self.validar()
+        self.assertEqual(r["veredicto"], "verificada", r)
 
     def test_commits_ya_en_main_se_verifican_integran_y_cierran(self):
         self.app.poner({"doc.md": "hecho\n"})
