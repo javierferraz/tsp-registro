@@ -1,0 +1,28 @@
+{
+ "id": "0ab93e0cd7439f6d",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-16T20:15:14.925375Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1476"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1476:n7-bc7fdbc5719308a3",
+ "datos": {
+  "estado": "info",
+  "revision": 9,
+  "creada": "2026-12-04T06:07:51Z",
+  "actualizada": "2026-12-16T16:46:32Z",
+  "huella_texto": "a21373595c4fc8b1",
+  "notas": 14,
+  "app": "Clever Cat Lab",
+  "commits": [
+   "fab009d5942e"
+  ]
+ }
+}
