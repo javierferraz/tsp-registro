@@ -381,6 +381,18 @@ class ValidadorTablero(unittest.TestCase):
         self.assertEqual(r["veredicto"], "devuelta", r)
         self.assertIn("repo central", r["motivo"])
 
+    def test_sin_copia_del_central_se_juzga_sin_el_y_queda_dicho(self):
+        crab = App(self.tmp / "crab")
+        git(crab.dir, "checkout", "-q", "main")
+        crab.poner({"doc.md": "hecho\n"})
+        c = crab.commit("trabajo fusionado")
+        self.entregar([c[:12]], repo="2606-sharp-crab")
+        r = self.validar(fuente=str(crab.dir), fuente_central=str(self.tmp / "no-existe"))
+        self.assertEqual(r["veredicto"], "verificada", r)
+        self.assertIn("no pude copiar el repo central", " ".join(r["no_verificado"]))
+        self.assertEqual(val.repo_de_copia({}), "")
+        self.assertEqual(val.repo_de_copia({"repo": None}), "")
+
     def test_repo_de_relleno_app_se_juzga_contra_el_central(self):
         # «app:<Nombre>»: tareas creadas antes de que el puente resolviera las apps.
         self.app.poner({"doc.md": "hecho\n"})

@@ -59,7 +59,7 @@ jobs:
           LECTOR: ${{ secrets.ORG_LECTOR_REPOS }}
         run: |
           # repo_de_copia: «app:<Nombre>» (tarjeta sin repo resuelto) se juzga contra el central (S-1552).
-          REPO=$(python -c "import os; from org import Registro; from org.validador import repo_de_copia; t = Registro('.').ver('tarea', os.environ['TAREA']); print(repo_de_copia(t or {}))")
+          read -r REPO TIPO < <(python -c "import os; from org import Registro; from org.validador import repo_de_copia; t = Registro('.').ver('tarea', os.environ['TAREA']) or {}; print(repo_de_copia(t) or '?',t.get('tipo_trabajo') or 'codigo')")
           if ! [[ "$REPO" =~ ^[A-Za-z0-9._-]+$ ]]; then echo "tarea sin repo válido: '$REPO'"; exit 1; fi
           AUTH=()
           if [ -n "$LECTOR" ]; then
@@ -67,10 +67,11 @@ jobs:
           fi
           # -c antes de clone: la cabecera no se guarda en la copia.
           git "${AUTH[@]}" clone --quiet --no-checkout "https://github.com/javierferraz/$REPO.git" "$RUNNER_TEMP/fuente"
-          # El central (privado) también, para su tablero y los commits de la web (S-1552). Si no
-          # se puede, el validador juzga sin él.
+          # El central (privado) también, para su tablero y los commits de la web (S-1552), solo en
+          # modo tablero: en los demás se ejecuta el código entregado y no tiene que poder leerlo.
+          # Si no se puede, el validador juzga sin él.
           CENTRAL=$(python -c "from org.validador import CENTRAL; print(CENTRAL)")
-          if [ "$REPO" != "$CENTRAL" ]; then
+          if [ "$TIPO" = "tablero" ] && [ "$REPO" != "$CENTRAL" ]; then
             git "${AUTH[@]}" clone --quiet --no-checkout "https://github.com/javierferraz/$CENTRAL.git" "$RUNNER_TEMP/central" \
               || echo "::warning::sin copia del repo central"
           fi

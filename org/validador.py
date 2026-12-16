@@ -533,16 +533,19 @@ def decidir(reg, tarea_id: str, identidad: str, *, fuente: str | None = None,
         try:
             repo = repo_de_copia(t)
             copia_limpia(fuente_de(repo, fuente), copia)
-            central = None
+            central, sin_central = None, None
             if t.get("tipo_trabajo") == "tablero" and repo != CENTRAL:
                 # El central tiene el tablero (quién la cerró) y puede tener commits de la tarjeta
-                # (S-1552). Si no se puede copiar, se juzga sin él, como antes.
+                # (S-1552). Si no se puede copiar, se juzga sin él y queda dicho.
                 central = tmp / "central"
                 try:
                     copia_limpia(fuente_de(CENTRAL, fuente_central), central)
-                except Rechazo:
-                    central = None
+                except Rechazo as e:
+                    central, sin_central = None, str(e)[:300]
             res = juzgar(t, copia, carpeta, abrir, central)
+            if sin_central:
+                res["juicio"].sin_verificar("central", f"no pude copiar el repo central: "
+                                                       f"{sin_central}")
         except Rechazo as e:
             res = {"politica": politica(t)["nombre"], "juicio": _Juicio(), "cabeza": "",
                    "log": None, "bloqueo": f"no pude preparar la copia del repo: {e}"}
