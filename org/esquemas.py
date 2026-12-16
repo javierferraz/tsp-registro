@@ -230,6 +230,12 @@ TIPOS: dict[str, Tipo] = {
     "tarea.retirada": _t("tarea", {"planificador"},
                          set(ESTADOS_TAREA) - {"cerrada", "descartada"}, "descartada",
                          {1: _MOTIVO}),
+    # S-1552: la tarjeta pasó a otro repo que el registro sí gestiona (p. ej. se le puso la app
+    # «Clever Cat Lab» a una tarea del laboratorio que nació con la de Clever Cat): la tarea sigue
+    # viva y cambia su repo, para que el validador copie el bueno. No cambia el estado.
+    "tarea.reubicada": _t("tarea", {"planificador"},
+                          set(ESTADOS_TAREA) - {"cerrada", "descartada"}, None,
+                          {1: Version(obligatorios={"repo": str, "motivo": str})}),
 
     # --- Registros sobre una tarea que no cambian su estado ---------------------------
     "tarea.latido": _t("tarea", {"trabajador"}, {"en_curso"}, None,

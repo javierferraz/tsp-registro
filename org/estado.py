@@ -62,6 +62,8 @@ def aplicar(actual: dict | None, ev: dict, tipo: Tipo) -> dict:
         nuevo["ultimo_latido"] = ev["fecha"]
     elif t == "tarea.latido":
         nuevo["ultimo_latido"] = ev["fecha"]
+    elif t == "tarea.reubicada":
+        nuevo["repo"] = d["repo"]
     elif t == "tarea.punto_control":
         nuevo["punto_control"] = {"fecha": ev["fecha"], "autor": ev["autor"]["identidad"], **d}
         nuevo["ultimo_latido"] = ev["fecha"]

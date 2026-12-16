@@ -260,7 +260,9 @@ estado de cada tarjeta lo mande el registro. El tablero sigue siendo la pantalla
   entregada, hasta el veredicto (si la devuelve o la bloquea, vuelve a su columna).
   En modo tablero (`validador/tablero@1`) el validador comprueba que los commits están en la rama
   principal (no repite las pruebas: pasaron al fusionar) o, sin commits, que Javier la pasó a
-  Terminada en el navegador; si verifica, escribe también integrada y cerrada.
+  Terminada en el navegador; si verifica, escribe también integrada y cerrada. S-1552: sin nada
+  que comprobar también vale el cierre del cerrador M5 (`prevalidar.py cerrar`, por su nota), pero
+  queda como no verificado en el veredicto.
 - **Registro → tablero.** Si el registro va por delante (cerrada, devuelta, bloqueada), la
   tarjeta se mueve a su columna con una nota. `--exportar` aplica solo esa proyección a todo: es
   la vuelta atrás, y vale mientras dure la migración y dos semanas después de la última etapa.
@@ -271,6 +273,10 @@ estado de cada tarjeta lo mande el registro. El tablero sigue siendo la pantalla
   se le pone la app de otro repo) y su tarea sigue abierta en el antiguo, el puente la retira con
   `tarea.retirada` (papel planificador, motivo escrito): queda `descartada` y no se vuelve a tocar.
   No sale de los caminos del puente; con `--exportar` no se escribe. Caso S-1267 (2026-11-24).
+  Si pasa a otro repo que sí gestiona (p. ej. se le pone «Clever Cat Lab» a una tarea del
+  laboratorio que nació con «Clever Cat»), la tarea sigue viva y cambia de repo con
+  `tarea.reubicada` (papel planificador, sin cambio de estado), salvo a un «app:<Nombre>» sin
+  repo resuelto. S-1552 (2026-12-16).
 - **Etapas** (`migracion:tablero-N`, config en `tablero/migracion.json` del central): 1 repo
   central, 2 Clever Cat y Silent Frog, 3 el resto. Una etapa se supera (`migracion.superada`)
   con un ciclo limpio: todos los escritores de la config han escrito desde su inicio o desde la
