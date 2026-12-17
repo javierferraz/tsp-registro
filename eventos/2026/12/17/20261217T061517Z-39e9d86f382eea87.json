@@ -1,0 +1,34 @@
+{
+ "id": "39e9d86f382eea87",
+ "tipo": "ejecucion.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-17T06:15:17.778764Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-16-03"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.importada:T-2026-12-16-03",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-16T22:46:36Z",
+  "actualizada": "2026-12-16T22:49:46Z",
+  "repo": "0_General",
+  "tamano": "S",
+  "modelo": "claude-opus-5-5",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 3,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 5
+  },
+  "commits": 0,
+  "subida": false,
+  "con_informe": true
+ }
+}
