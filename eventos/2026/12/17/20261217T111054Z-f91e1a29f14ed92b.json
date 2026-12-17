@@ -1,0 +1,40 @@
+{
+ "id": "f91e1a29f14ed92b",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-17T11:10:54.480731Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1284"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1284:validador:ac3f130b09a3:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "ac3f130b09a31ab6970cc1ba3b3b710e96960363",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "ok",
+    "detalle": "1 commit(s) ya en la rama principal ac3f130b09a3"
+   },
+   {
+    "nombre": "pruebas",
+    "resultado": "no_verificado",
+    "detalle": "modo tablero: pasaron al fusionar en la rama principal; el validador no las repite"
+   }
+  ],
+  "coste": {
+   "segundos": 27,
+   "runner": "Linux",
+   "run": "50038878201"
+  },
+  "no_verificado": [
+   "pruebas: modo tablero: pasaron al fusionar en la rama principal; el validador no las repite"
+  ]
+ }
+}
