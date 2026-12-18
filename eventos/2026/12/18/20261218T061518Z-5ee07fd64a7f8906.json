@@ -1,0 +1,25 @@
+{
+ "id": "5ee07fd64a7f8906",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-18T06:15:18.555788Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1598"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1598",
+ "datos": {
+  "estado": "adelante",
+  "revision": 2,
+  "creada": "2026-12-17T11:55:24Z",
+  "actualizada": "2026-12-18T02:04:54Z",
+  "huella_texto": "4f4b335f25768842",
+  "notas": 3,
+  "app": "Mighty Bison"
+ }
+}
