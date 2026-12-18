@@ -1,0 +1,24 @@
+{
+ "id": "1123c362fc5123b4",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-18T12:59:34.214020Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1600"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1600:S-1600-note-4:0:tarea.entregada",
+ "datos": {
+  "resumen": "S-1600 a Por validar",
+  "commits": [
+   "e3cf7f94233b",
+   "bc276a9af3e9",
+   "cc6ab51942b0"
+  ]
+ }
+}
