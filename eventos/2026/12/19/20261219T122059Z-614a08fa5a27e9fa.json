@@ -1,0 +1,28 @@
+{
+ "id": "614a08fa5a27e9fa",
+ "tipo": "regla.disparada",
+ "version_esquema": 1,
+ "fecha": "2026-12-19T12:20:59.467981Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "regla",
+  "id": "latido-perdido"
+ },
+ "correlacion": "716e65f0fdacc46b",
+ "clave_idempotencia": "motor:latido-perdido:716e65f0fdacc46b",
+ "datos": {
+  "version": 1,
+  "evento": "716e65f0fdacc46b",
+  "sobre": "incidencia:latido-cerrador-nocturno-716e65f0",
+  "eslabon": 2,
+  "acciones": [
+   {
+    "tipo": "incidencia.abierta",
+    "entidad": "incidencia:latido-cerrador-nocturno-716e65f0"
+   }
+  ]
+ }
+}
