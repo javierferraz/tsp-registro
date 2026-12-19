@@ -1,0 +1,21 @@
+{
+ "id": "ef34003aaa75d29d",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-19T23:57:54.644884Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1619"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1619:alta",
+ "datos": {
+  "titulo": "S-1619",
+  "repo": "2612-shifty-chameleon",
+  "tipo_trabajo": "tablero"
+ }
+}
