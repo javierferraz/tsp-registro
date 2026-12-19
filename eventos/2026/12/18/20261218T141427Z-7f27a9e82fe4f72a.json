@@ -1,0 +1,23 @@
+{
+ "id": "7f27a9e82fe4f72a",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-18T14:14:27.563905Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1598"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1598:sync4:0:tarea.entregada",
+ "datos": {
+  "resumen": "S-1598 a Por validar",
+  "commits": [
+   "060f9c6ebbc6",
+   "f0442d6ea8dd"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "8c7e9609ef86d2bf",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-19T06:15:18.011223Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1612"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1612",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-18T22:18:31Z",
+  "actualizada": "2026-12-18T22:33:08Z",
+  "huella_texto": "029128b612a3b836",
+  "notas": 5,
+  "app": "Mighty Bison",
+  "check": "ojos",
+  "commits": [
+   "350b987eabc8"
+  ],
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-18T22:19:10Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-18T22:33:08Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

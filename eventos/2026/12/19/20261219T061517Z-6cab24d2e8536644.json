@@ -1,0 +1,60 @@
+{
+ "id": "6cab24d2e8536644",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-19T06:15:17.951097Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1599"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1599:n1-2726d2db6815d530",
+ "datos": {
+  "estado": "hecha",
+  "revision": 8,
+  "creada": "2026-12-17T11:56:00Z",
+  "actualizada": "2026-12-18T14:27:36Z",
+  "huella_texto": "7cf52634186581aa",
+  "notas": 14,
+  "app": "Mighty Bison",
+  "commits": [
+   "f8351ce08174"
+  ],
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-18T12:38:34Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-18T12:46:51Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-18T13:17:42Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-18T13:18:22Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-18T14:27:36Z",
+    "por": "javier"
+   }
+  ]
+ }
+}

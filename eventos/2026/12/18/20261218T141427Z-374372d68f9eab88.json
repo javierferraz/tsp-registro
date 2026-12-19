@@ -1,0 +1,19 @@
+{
+ "id": "374372d68f9eab88",
+ "tipo": "tarea.lista",
+ "version_esquema": 1,
+ "fecha": "2026-12-18T14:14:27.566951Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1599"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1599:S-1599-note-8:1:tarea.lista",
+ "datos": {
+  "motivo": "tablero: validar -> curso (claude)"
+ }
+}
