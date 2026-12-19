@@ -1,0 +1,20 @@
+{
+ "id": "5857f50b6c009756",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-19T23:43:48.622683Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1541"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1541:reubicada:2612-shifty-chameleon:2026-12-18T14:14:27.562003Z",
+ "datos": {
+  "repo": "2612-shifty-chameleon",
+  "motivo": "la tarjeta pasó al repo 2612-shifty-chameleon (antes app:Shifty Chameleon)"
+ }
+}

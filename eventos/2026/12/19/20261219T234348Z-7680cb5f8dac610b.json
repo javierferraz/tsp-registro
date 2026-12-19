@@ -1,0 +1,21 @@
+{
+ "id": "7680cb5f8dac610b",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-19T23:43:48.707981Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1609"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1609:alta",
+ "datos": {
+  "titulo": "S-1609",
+  "repo": "2606-mighty-bison",
+  "tipo_trabajo": "tablero"
+ }
+}

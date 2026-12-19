@@ -1,0 +1,21 @@
+{
+ "id": "7acaa66321f254bd",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-19T23:43:48.694479Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1608"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1608:alta",
+ "datos": {
+  "titulo": "S-1608",
+  "repo": "2610-roaring-lion",
+  "tipo_trabajo": "tablero"
+ }
+}
