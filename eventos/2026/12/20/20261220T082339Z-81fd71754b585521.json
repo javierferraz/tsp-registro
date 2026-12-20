@@ -1,0 +1,46 @@
+{
+ "id": "81fd71754b585521",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-20T08:23:39.162097Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1511"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1511:validador:fb43e90b2937:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "fb43e90b2937eef8727c7de2f76d57c4a6b5cba1",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "ok",
+    "detalle": "2 commit(s) ya en la rama principal fb43e90b2937; 1 en su rama subida"
+   },
+   {
+    "nombre": "release",
+    "resultado": "no_verificado",
+    "detalle": "9bbed8ed571c en su rama: repo con releases, entra en la próxima (ramas-a-release)"
+   },
+   {
+    "nombre": "pruebas",
+    "resultado": "no_verificado",
+    "detalle": "modo tablero: pasaron al fusionar en la rama principal; el validador no las repite"
+   }
+  ],
+  "coste": {
+   "segundos": 32,
+   "runner": "Linux",
+   "run": "50601320221"
+  },
+  "no_verificado": [
+   "release: 9bbed8ed571c en su rama: repo con releases, entra en la próxima (ramas-a-release)",
+   "pruebas: modo tablero: pasaron al fusionar en la rama principal; el validador no las repite"
+  ]
+ }
+}
