@@ -1,0 +1,63 @@
+{
+ "id": "7f1cae1707bd3473",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-20T06:15:17.289632Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1541"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1541:n6-5300adf5104bb999",
+ "datos": {
+  "estado": "hecha",
+  "revision": 24,
+  "creada": "2026-12-09T14:46:13Z",
+  "actualizada": "2026-12-20T00:01:59Z",
+  "huella_texto": "6dd2e7f4178ef23f",
+  "notas": 45,
+  "app": "Shifty Chameleon",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "4ab994e6ac40",
+   "3b9b85574017",
+   "2c561505f882",
+   "773868ce7e12",
+   "9e71dd4179eb",
+   "169da6737cc5",
+   "a4f282677e8e",
+   "83d1d64dd8a1",
+   "5e01576d9941",
+   "d65fe9e6ff31",
+   "c99cb575700a",
+   "ea73674ded46",
+   "d6ccb125cc7b",
+   "2b57e153d91b",
+   "14e1e37d72b0",
+   "ffb2f5a1652a",
+   "a8f762539ed3",
+   "a67e2f3aa382",
+   "40831fa96fcc",
+   "63345c4ee1d5",
+   "30b66b89aa16",
+   "675af39fcb48",
+   "0261c016106c",
+   "672089cb3b37"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-20T00:01:59Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

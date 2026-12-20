@@ -1,0 +1,35 @@
+{
+ "id": "95926ab15d48e9f4",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-20T06:15:17.264939Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1116"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1116:n2-c2fa321e27ddf012",
+ "datos": {
+  "estado": "hecha",
+  "revision": 9,
+  "creada": "2026-10-28T23:25:45Z",
+  "actualizada": "2026-12-20T02:09:29Z",
+  "huella_texto": "b432232bbb31291b",
+  "notas": 14,
+  "commits": [
+   "3cc4a972ceda"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-20T02:09:29Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
