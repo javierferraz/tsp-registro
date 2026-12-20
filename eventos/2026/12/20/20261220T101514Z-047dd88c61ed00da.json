@@ -1,0 +1,43 @@
+{
+ "id": "047dd88c61ed00da",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-20T10:15:14.765426Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1623"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1623",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-20T07:23:51Z",
+  "actualizada": "2026-12-20T07:42:31Z",
+  "huella_texto": "78c4a8b3eacb3697",
+  "notas": 5,
+  "app": "Watchful Elephant",
+  "check": "ojos",
+  "commits": [
+   "b5de0cf415a0"
+  ],
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-20T07:25:51Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-20T07:42:31Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "8c5791c086b8c610",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-20T10:15:14.733524Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1600"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1600:n3-5fc86acf81edcdbb",
+ "datos": {
+  "estado": "hecha",
+  "revision": 9,
+  "creada": "2026-12-17T11:56:10Z",
+  "actualizada": "2026-12-20T07:21:30Z",
+  "huella_texto": "29f6e578379c576e",
+  "notas": 13,
+  "app": "Watchful Elephant",
+  "commits": [
+   "e3cf7f94233b",
+   "bc276a9af3e9",
+   "cc6ab51942b0"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-20T07:21:30Z",
+    "por": "javier"
+   }
+  ]
+ }
+}
