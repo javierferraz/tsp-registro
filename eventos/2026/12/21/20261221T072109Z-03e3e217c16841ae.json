@@ -1,0 +1,21 @@
+{
+ "id": "03e3e217c16841ae",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-21T07:21:09.655481Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1630"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1630:alta",
+ "datos": {
+  "titulo": "S-1630",
+  "repo": "2610-bright-cardinal",
+  "tipo_trabajo": "tablero"
+ }
+}
