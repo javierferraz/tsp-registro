@@ -1,0 +1,28 @@
+{
+ "id": "1d33ebe4c811103e",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-21T08:15:13.341045Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1633"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1633",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-21T08:00:22Z",
+  "actualizada": "2026-12-21T08:00:22Z",
+  "huella_texto": "d51ff5966a731206",
+  "notas": 0,
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "media"
+ }
+}
