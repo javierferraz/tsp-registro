@@ -1,0 +1,22 @@
+{
+ "id": "36c6c035aed8ab4d",
+ "tipo": "incidencia.abierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-21T12:20:59.953022Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "motor-github"
+ },
+ "entidad": {
+  "tipo": "incidencia",
+  "id": "latido-registro-diario-d8ccc6d5"
+ },
+ "correlacion": "d8ccc6d5c0daf6c8",
+ "clave_idempotencia": "motor:latido-perdido:d8ccc6d5c0daf6c8:0",
+ "datos": {
+  "origen": "latido",
+  "gravedad": "media",
+  "descripcion": "El proceso registro-diario ha fallado (último latido: 2026-12-21T06:17:58.189625Z; se espera cada 74 h).",
+  "huella": "proceso:registro-diario:falla"
+ }
+}
