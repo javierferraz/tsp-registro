@@ -1,0 +1,26 @@
+{
+ "id": "956f9751fc1b9ab5",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-21T06:15:20.094608Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1581"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1581:n1-c9afb8ad50095d47",
+ "datos": {
+  "estado": "curso",
+  "revision": 6,
+  "creada": "2026-12-12T19:44:17Z",
+  "actualizada": "2026-12-20T23:25:47Z",
+  "huella_texto": "6c4ca2bd997696f1",
+  "notas": 11,
+  "app": "Site",
+  "prioridad": "media"
+ }
+}

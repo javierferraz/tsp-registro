@@ -1,0 +1,27 @@
+{
+ "id": "d58365c0b5b74b74",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-21T06:15:20.146259Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1631"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1631",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-12-21T06:13:12Z",
+  "actualizada": "2026-12-21T06:13:12Z",
+  "huella_texto": "eeb352b6c57d3b89",
+  "notas": 1,
+  "etiquetas": [
+   "site"
+  ]
+ }
+}

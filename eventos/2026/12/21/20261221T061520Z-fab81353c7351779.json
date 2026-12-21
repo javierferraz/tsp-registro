@@ -1,0 +1,30 @@
+{
+ "id": "fab81353c7351779",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-21T06:15:20.098599Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1608"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1608:n3-e0b1b0a3147e6a2f",
+ "datos": {
+  "estado": "validar",
+  "revision": 9,
+  "creada": "2026-12-18T18:50:37Z",
+  "actualizada": "2026-12-21T02:01:16Z",
+  "huella_texto": "02b2ae4aad9ca0e3",
+  "notas": 13,
+  "app": "Roaring Lion",
+  "check": "ojos",
+  "commits": [
+   "025b54b536e4",
+   "78d8af8fde67"
+  ]
+ }
+}

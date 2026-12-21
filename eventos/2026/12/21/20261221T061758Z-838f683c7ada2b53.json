@@ -1,0 +1,22 @@
+{
+ "id": "838f683c7ada2b53",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-21T06:17:58.189625Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "registro-diario"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:registro-diario:20261221T061758189625",
+ "datos": {
+  "resultado": "falla",
+  "ejecutado": "2026-12-21T06:17:58.189625Z",
+  "origen": "propio",
+  "detalle": "OperationalError: database is locked"
+ }
+}
