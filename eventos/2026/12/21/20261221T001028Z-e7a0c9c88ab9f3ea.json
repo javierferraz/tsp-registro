@@ -1,0 +1,22 @@
+{
+ "id": "e7a0c9c88ab9f3ea",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-21T00:10:28.924331Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1626"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1626:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1626 a Por validar",
+  "commits": [
+   "f2e80e4a06d4"
+  ]
+ }
+}
