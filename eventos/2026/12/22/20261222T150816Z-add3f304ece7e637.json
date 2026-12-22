@@ -1,0 +1,35 @@
+{
+ "id": "add3f304ece7e637",
+ "tipo": "ejecucion.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-22T15:08:16.035155Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-22-05"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.importada:T-2026-12-22-05",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-22T14:56:57Z",
+  "actualizada": "2026-12-22T14:58:21Z",
+  "repo": "2606-blogs",
+  "tamano": "S",
+  "modelo": "sonnet",
+  "esfuerzo": "medium",
+  "intentos": 1,
+  "minutos": 1,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 5
+  },
+  "commits": 0,
+  "rama": "master",
+  "subida": false,
+  "con_informe": true
+ }
+}
