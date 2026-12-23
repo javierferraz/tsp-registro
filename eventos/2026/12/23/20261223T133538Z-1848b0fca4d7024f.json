@@ -1,0 +1,28 @@
+{
+ "id": "1848b0fca4d7024f",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-23T13:35:38.998152Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1647"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1647",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-23T09:32:21Z",
+  "actualizada": "2026-12-23T09:32:21Z",
+  "huella_texto": "ced7aa8d8b4aad04",
+  "notas": 0,
+  "etiquetas": [
+   "app"
+  ],
+  "prioridad": "media"
+ }
+}
