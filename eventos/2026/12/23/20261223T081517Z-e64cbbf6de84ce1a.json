@@ -1,0 +1,31 @@
+{
+ "id": "e64cbbf6de84ce1a",
+ "tipo": "informe.importado",
+ "version_esquema": 1,
+ "fecha": "2026-12-23T08:15:17.777987Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "informe",
+  "id": "tablero-2026-12-23"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "informe.importado:tablero-2026-12-23",
+ "datos": {
+  "vigia": "tablero",
+  "fecha": "2026-12-23",
+  "ruta": "tablero/vigilante/ultimo.json",
+  "sha256": "c75737ee07f7a3a897724c49f2c70b520ef9af09982bc269a7bb99e5231b4599",
+  "cifras": {
+   "nivel": 0,
+   "tarjetas": 1642,
+   "duplicados": 118,
+   "estancadas": 307,
+   "sin_evidencia": 5,
+   "problemas_integridad": 0,
+   "excesos_wip": 3
+  }
+ }
+}
