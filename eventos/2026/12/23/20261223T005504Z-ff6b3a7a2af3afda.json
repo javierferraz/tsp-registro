@@ -1,0 +1,23 @@
+{
+ "id": "ff6b3a7a2af3afda",
+ "tipo": "migracion.discrepancia",
+ "version_esquema": 1,
+ "fecha": "2026-12-23T00:55:04.872090Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "migracion",
+  "id": "tablero-3"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:discrepancia:S-1525:info:hecha:61",
+ "datos": {
+  "tarjeta": "S-1525",
+  "de": "info",
+  "a": "hecha",
+  "clase": "terminada sin pasar por Por validar",
+  "escritor": "claude"
+ }
+}

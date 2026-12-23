@@ -1,0 +1,19 @@
+{
+ "id": "9f0253e6474557f5",
+ "tipo": "tarea.lista",
+ "version_esquema": 1,
+ "fecha": "2026-12-23T00:55:04.844254Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1640"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1640:S-1640-note-7:1:tarea.lista",
+ "datos": {
+  "motivo": "tablero: validar -> curso (claude)"
+ }
+}

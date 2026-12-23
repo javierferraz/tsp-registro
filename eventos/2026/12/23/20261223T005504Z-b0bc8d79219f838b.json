@@ -1,0 +1,19 @@
+{
+ "id": "b0bc8d79219f838b",
+ "tipo": "tarea.aprobada",
+ "version_esquema": 1,
+ "fecha": "2026-12-23T00:55:04.851689Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1642"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1642:alta:0:tarea.aprobada",
+ "datos": {
+  "motivo": "tablero: propuesta -> curso (claude)"
+ }
+}

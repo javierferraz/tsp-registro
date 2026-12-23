@@ -1,0 +1,19 @@
+{
+ "id": "9e24895a021335f1",
+ "tipo": "tarea.asignada",
+ "version_esquema": 1,
+ "fecha": "2026-12-23T00:55:04.827670Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-825"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-825:S-825-note-38:1:tarea.asignada",
+ "datos": {
+  "ejecutor": "claude"
+ }
+}
