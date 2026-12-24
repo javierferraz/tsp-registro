@@ -1,0 +1,33 @@
+{
+ "id": "842cb32c8e7ffaed",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.128599Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-774"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-774:n1-7ca1d5e633b4f815",
+ "datos": {
+  "estado": "hecha",
+  "revision": 13,
+  "creada": "2026-10-17T15:52:28Z",
+  "actualizada": "2026-12-24T14:47:49Z",
+  "huella_texto": "451b0782fb2ba0f3",
+  "notas": 20,
+  "app": "Roaring Lion",
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:47:49Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

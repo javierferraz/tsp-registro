@@ -1,0 +1,35 @@
+{
+ "id": "8959974aa94e995c",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.397480Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1590"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1590:n1-f928722b9a4ac572",
+ "datos": {
+  "estado": "hecha",
+  "revision": 4,
+  "creada": "2026-12-13T08:05:37Z",
+  "actualizada": "2026-12-24T14:53:11Z",
+  "huella_texto": "a83280c5458638ff",
+  "notas": 6,
+  "commits": [
+   "8a8348db91ec"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:53:11Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

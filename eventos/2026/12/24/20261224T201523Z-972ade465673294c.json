@@ -1,0 +1,40 @@
+{
+ "id": "972ade465673294c",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.524003Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1672"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1672",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-12-24T13:59:55Z",
+  "actualizada": "2026-12-24T18:32:40Z",
+  "huella_texto": "af8ecb4d46c19baf",
+  "notas": 5,
+  "app": "Clever Cat",
+  "check": "ojos",
+  "commits": [
+   "426262910c4e",
+   "422ae1607781",
+   "59d3028dcd07",
+   "0a2693bb6905"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-24T16:39:13Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

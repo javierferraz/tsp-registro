@@ -1,0 +1,34 @@
+{
+ "id": "66e3edd543f93c5a",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.266952Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1129"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1129:n1-7491d96c6bca24bd",
+ "datos": {
+  "estado": "hecha",
+  "revision": 10,
+  "creada": "2026-11-04T22:41:36Z",
+  "actualizada": "2026-12-24T14:48:52Z",
+  "huella_texto": "fdc5519c81ae8d2a",
+  "notas": 13,
+  "app": "Roaring Lion",
+  "prioridad": "alta",
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:48:52Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

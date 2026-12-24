@@ -1,0 +1,35 @@
+{
+ "id": "863ca06988ba5aad",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.070575Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-604"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-604:n1-6dfc788c16bb12c1",
+ "datos": {
+  "estado": "hecha",
+  "revision": 14,
+  "creada": "2026-10-13T10:40:35Z",
+  "actualizada": "2026-12-24T14:51:07Z",
+  "huella_texto": "3562fad5444e7099",
+  "notas": 15,
+  "etiquetas": [
+   "site"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:51:07Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

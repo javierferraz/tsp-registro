@@ -1,0 +1,40 @@
+{
+ "id": "f2d55d392ab4d1f3",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.339806Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1185"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1185:n2-05a52122b22df685",
+ "datos": {
+  "estado": "hecha",
+  "revision": 6,
+  "creada": "2026-11-12T12:39:44Z",
+  "actualizada": "2026-12-24T14:46:55Z",
+  "huella_texto": "8680c5d0354b2843",
+  "notas": 10,
+  "app": "Crafty Fox",
+  "etiquetas": [
+   "app"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "848c929401da"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:46:55Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

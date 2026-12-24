@@ -1,0 +1,29 @@
+{
+ "id": "949bd3d434dd6880",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.551199Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1253"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1253:n4-ae6f8353fadb458e",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 6,
+  "creada": "2026-11-22T10:54:24Z",
+  "actualizada": "2026-12-24T15:03:28Z",
+  "huella_texto": "6b34b60d315afd6f",
+  "notas": 11,
+  "app": "Watchful Elephant",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

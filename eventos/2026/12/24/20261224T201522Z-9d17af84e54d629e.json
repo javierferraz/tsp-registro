@@ -1,0 +1,52 @@
+{
+ "id": "9d17af84e54d629e",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.403714Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1198"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1198:n1-bcd18df4914aa6ae",
+ "datos": {
+  "estado": "pedida",
+  "revision": 10,
+  "creada": "2026-11-14T19:01:28Z",
+  "actualizada": "2026-12-24T14:53:54Z",
+  "huella_texto": "ef2c65cab203cb69",
+  "notas": 15,
+  "etiquetas": [
+   "site"
+  ],
+  "commits": [
+   "14e826e50329",
+   "5f425dd9e281",
+   "3d9bac42258e",
+   "1ab3a31eec3e",
+   "bca8dc19f34d",
+   "9203dc4927c6",
+   "fec1cdd84e71",
+   "77629dea4343",
+   "ba06f0737831"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "adelante",
+    "fecha": "2026-12-24T14:53:51Z",
+    "por": "claude"
+   },
+   {
+    "de": "adelante",
+    "a": "pedida",
+    "fecha": "2026-12-24T14:53:54Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

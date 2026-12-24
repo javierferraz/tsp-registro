@@ -1,0 +1,36 @@
+{
+ "id": "89f0265964460a84",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.998966Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1434"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1434:n2-da7899c135409beb",
+ "datos": {
+  "estado": "hecha",
+  "revision": 4,
+  "creada": "2026-12-01T08:38:22Z",
+  "actualizada": "2026-12-24T14:50:13Z",
+  "huella_texto": "b2f88cc26b7bb537",
+  "notas": 6,
+  "app": "Tidy Koala",
+  "commits": [
+   "515c5f4cb388"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:50:13Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "9537e16dbfec326a",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.225413Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1068"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1068:n4-33690fc5a596cb6d",
+ "datos": {
+  "estado": "hecha",
+  "revision": 12,
+  "creada": "2026-11-01T10:53:25Z",
+  "actualizada": "2026-12-24T14:51:10Z",
+  "huella_texto": "1bc83aa1d527a59f",
+  "notas": 12,
+  "etiquetas": [
+   "fallo",
+   "tablero"
+  ],
+  "modelo": "sonnet",
+  "commits": [
+   "365d3f8d872e"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:51:10Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

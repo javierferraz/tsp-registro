@@ -1,0 +1,49 @@
+{
+ "id": "90afc7d1f05b3d83",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.528482Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1673"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1673",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-12-24T14:09:15Z",
+  "actualizada": "2026-12-24T16:28:05Z",
+  "huella_texto": "e9c6375fa58fa1b2",
+  "notas": 5,
+  "app": "Fearless Tiger",
+  "etiquetas": [
+   "distribucion",
+   "fallo"
+  ],
+  "prioridad": "alta",
+  "check": "ojos",
+  "commits": [
+   "ac90007f5339",
+   "ce5daa293f6f"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-12-24T14:11:01Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-24T16:18:19Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

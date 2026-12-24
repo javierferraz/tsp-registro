@@ -1,0 +1,40 @@
+{
+ "id": "f345acdd0483def2",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.255954Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1524"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1524:n3-14a4abdb48f1ad48",
+ "datos": {
+  "estado": "hecha",
+  "revision": 6,
+  "creada": "2026-12-07T15:47:04Z",
+  "actualizada": "2026-12-24T14:46:59Z",
+  "huella_texto": "3ab4db29442b332d",
+  "notas": 10,
+  "app": "Diligent Beaver",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "048a0c385ac9"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:46:59Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

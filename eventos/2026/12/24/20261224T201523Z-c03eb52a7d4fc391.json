@@ -1,0 +1,29 @@
+{
+ "id": "c03eb52a7d4fc391",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.620073Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1692"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1692",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-24T15:03:11Z",
+  "actualizada": "2026-12-24T15:03:11Z",
+  "huella_texto": "106210a7abc2bab8",
+  "notas": 1,
+  "app": "Vivid Butterfly",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

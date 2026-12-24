@@ -1,0 +1,25 @@
+{
+ "id": "85b805961219fe4d",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.650137Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1699"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1699",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-24T19:49:59Z",
+  "actualizada": "2026-12-24T19:49:59Z",
+  "huella_texto": "77d6fd3a4ea76b22",
+  "notas": 2,
+  "prioridad": "media"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "738e100eeaa28e26",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.615405Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1691"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1691",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-24T15:03:08Z",
+  "actualizada": "2026-12-24T15:03:08Z",
+  "huella_texto": "99ad5d48035accf0",
+  "notas": 1,
+  "app": "Tiny Chicken",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

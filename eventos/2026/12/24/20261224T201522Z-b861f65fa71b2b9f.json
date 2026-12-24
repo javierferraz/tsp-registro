@@ -1,0 +1,32 @@
+{
+ "id": "b861f65fa71b2b9f",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.063819Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-539"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-539:n1-b28db931a586a67c",
+ "datos": {
+  "estado": "hecha",
+  "revision": 10,
+  "creada": "2026-10-03T11:59:11Z",
+  "actualizada": "2026-12-24T14:51:05Z",
+  "huella_texto": "5b697a605aa63cc1",
+  "notas": 13,
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:51:05Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

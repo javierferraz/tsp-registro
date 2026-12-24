@@ -1,0 +1,24 @@
+{
+ "id": "a33339337956f655",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.641798Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1697"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1697",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-12-24T15:54:57Z",
+  "actualizada": "2026-12-24T15:54:57Z",
+  "huella_texto": "6e1df4e8887945fc",
+  "notas": 1
+ }
+}

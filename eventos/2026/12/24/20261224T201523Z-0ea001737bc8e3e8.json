@@ -1,0 +1,34 @@
+{
+ "id": "0ea001737bc8e3e8",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.637626Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1696"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1696",
+ "datos": {
+  "estado": "descartada",
+  "revision": 2,
+  "creada": "2026-12-24T15:23:00Z",
+  "actualizada": "2026-12-24T19:54:08Z",
+  "huella_texto": "ec0a1f5d56de9cb8",
+  "notas": 3,
+  "app": "Snappy Wasp",
+  "prioridad": "media",
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "descartada",
+    "fecha": "2026-12-24T19:54:08Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

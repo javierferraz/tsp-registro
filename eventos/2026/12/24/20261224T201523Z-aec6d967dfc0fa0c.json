@@ -1,0 +1,52 @@
+{
+ "id": "aec6d967dfc0fa0c",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:23.331911Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1556"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1556:n3-ed7e102243031475",
+ "datos": {
+  "estado": "validar",
+  "revision": 7,
+  "creada": "2026-12-10T23:40:31Z",
+  "actualizada": "2026-12-24T19:49:14Z",
+  "huella_texto": "7647af3e490ea200",
+  "notas": 13,
+  "app": "Quick Mouse",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "2ed7355a5674",
+   "9d4193943264",
+   "a1d8fb08a655",
+   "2e7ab8f0a06c",
+   "34ab8d86a178",
+   "911bab0dea5b"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-12-24T14:15:03Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-24T19:49:14Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

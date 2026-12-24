@@ -1,0 +1,41 @@
+{
+ "id": "fe5f32e6e0761a4e",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.716354Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1344"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1344:n5-55b656651ac81804",
+ "datos": {
+  "estado": "hecha",
+  "revision": 7,
+  "creada": "2026-11-28T11:55:51Z",
+  "actualizada": "2026-12-24T14:46:28Z",
+  "huella_texto": "b5cafedde673566a",
+  "notas": 11,
+  "app": "Agile Ant",
+  "etiquetas": [
+   "site"
+  ],
+  "commits": [
+   "cf95d6fd76b2",
+   "e9332355e728",
+   "dc23ff884dfd"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:46:28Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

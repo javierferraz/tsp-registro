@@ -1,0 +1,33 @@
+{
+ "id": "035bdf9a303aeca6",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.308405Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1143"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1143:n1-3e64799a45678556",
+ "datos": {
+  "estado": "hecha",
+  "revision": 8,
+  "creada": "2026-11-05T18:46:53Z",
+  "actualizada": "2026-12-24T14:49:51Z",
+  "huella_texto": "ffaa87811079b093",
+  "notas": 11,
+  "app": "Snappy Wasp",
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:49:51Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

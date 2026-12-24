@@ -1,0 +1,37 @@
+{
+ "id": "d7359479791f85aa",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.440172Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1207"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1207:n1-171671cd4ae91c6b",
+ "datos": {
+  "estado": "hecha",
+  "revision": 8,
+  "creada": "2026-11-16T09:11:02Z",
+  "actualizada": "2026-12-24T14:50:21Z",
+  "huella_texto": "aa0c6d54fe13c70a",
+  "notas": 12,
+  "app": "Tiny Chicken",
+  "prioridad": "media",
+  "commits": [
+   "a2ce4328076b"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:50:21Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

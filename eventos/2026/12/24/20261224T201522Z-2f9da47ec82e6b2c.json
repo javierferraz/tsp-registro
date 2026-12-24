@@ -1,0 +1,44 @@
+{
+ "id": "2f9da47ec82e6b2c",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.434237Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1205"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1205:n1-7ad1e8cb7b7e6657",
+ "datos": {
+  "estado": "pedida",
+  "revision": 9,
+  "creada": "2026-11-16T07:19:00Z",
+  "actualizada": "2026-12-24T14:53:47Z",
+  "huella_texto": "53c090ab420a6b08",
+  "notas": 13,
+  "app": "Mighty Bison",
+  "prioridad": "alta",
+  "commits": [
+   "024ad7c239a8",
+   "59617c7e485b"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "adelante",
+    "fecha": "2026-12-24T14:53:41Z",
+    "por": "claude"
+   },
+   {
+    "de": "adelante",
+    "a": "pedida",
+    "fecha": "2026-12-24T14:53:47Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "62d1e3cd9964556a",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.117066Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-689"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-689:n5-8db7a396ff4794d5",
+ "datos": {
+  "estado": "hecha",
+  "revision": 18,
+  "creada": "2026-10-15T17:12:49Z",
+  "actualizada": "2026-12-24T14:49:45Z",
+  "huella_texto": "c62468b654e8900c",
+  "notas": 30,
+  "app": "Snappy Wasp",
+  "etiquetas": [
+   "Snappy Wasp",
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "880a8f801a43",
+   "56ae166779e1",
+   "1e8f9db5161b",
+   "1871cddf8394",
+   "0cda202a0ae3"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:49:45Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

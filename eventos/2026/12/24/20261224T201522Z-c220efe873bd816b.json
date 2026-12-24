@@ -1,0 +1,38 @@
+{
+ "id": "c220efe873bd816b",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.621704Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1317"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1317:n1-3bf42ebc413e2904",
+ "datos": {
+  "estado": "hecha",
+  "revision": 4,
+  "creada": "2026-11-24T23:01:16Z",
+  "actualizada": "2026-12-24T14:53:19Z",
+  "huella_texto": "c95a5f73ab93d0d1",
+  "notas": 6,
+  "app": "Neat Bluejay",
+  "commits": [
+   "a09c6a26222b",
+   "a5648b0d3075",
+   "1a77aa1667f7"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:53:19Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

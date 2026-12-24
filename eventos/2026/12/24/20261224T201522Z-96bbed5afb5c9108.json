@@ -1,0 +1,37 @@
+{
+ "id": "96bbed5afb5c9108",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.236457Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1076"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1076:n1-81e23251e2a5c3bf",
+ "datos": {
+  "estado": "hecha",
+  "revision": 10,
+  "creada": "2026-11-02T15:57:22Z",
+  "actualizada": "2026-12-24T14:46:58Z",
+  "huella_texto": "b59fa70ed12a9ba8",
+  "notas": 11,
+  "app": "Cronos",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja",
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:46:58Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

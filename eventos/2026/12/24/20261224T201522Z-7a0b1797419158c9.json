@@ -1,0 +1,33 @@
+{
+ "id": "7a0b1797419158c9",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:15:22.303375Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1142"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1142:n1-1a1557eb910dccf6",
+ "datos": {
+  "estado": "hecha",
+  "revision": 9,
+  "creada": "2026-11-05T18:24:24Z",
+  "actualizada": "2026-12-24T14:49:54Z",
+  "huella_texto": "8a6302176b1f72a0",
+  "notas": 12,
+  "app": "Sneaky Spider",
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-24T14:49:54Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
