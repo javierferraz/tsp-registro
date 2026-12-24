@@ -1,0 +1,19 @@
+{
+ "id": "ce1ffe5b66ea34ee",
+ "tipo": "tarea.lista",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:28:46.620353Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-783"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-783:reparacion-S-1698:0:tarea.lista",
+ "datos": {
+  "motivo": "S-1698: bloqueada por un cierre del triaje que el validador no reconocía; vuelve a validarse"
+ }
+}

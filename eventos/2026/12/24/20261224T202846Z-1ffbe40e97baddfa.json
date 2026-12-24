@@ -1,0 +1,30 @@
+{
+ "id": "1ffbe40e97baddfa",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:28:46.805141Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1044"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1044:reparacion-S-1698:2:tarea.entregada",
+ "datos": {
+  "resumen": "S-1044 a Por validar",
+  "commits": [
+   "ea3214edb570",
+   "88277fb17cd0",
+   "7b4014b8cba9",
+   "116ae0294a3d",
+   "10871f41cf92",
+   "365d3f8d872e",
+   "bc7d704ba009",
+   "f90e9fb42504",
+   "7731870a8459"
+  ]
+ }
+}

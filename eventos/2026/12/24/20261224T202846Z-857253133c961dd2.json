@@ -1,0 +1,19 @@
+{
+ "id": "857253133c961dd2",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:28:46.487234Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-604"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-604:reparacion-S-1698:2:tarea.entregada",
+ "datos": {
+  "resumen": "S-604 a Por validar"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "e6ccb8b2c662d5e4",
+ "tipo": "tarea.asignada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:28:47.146380Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1215"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1215:reparacion-S-1698:1:tarea.asignada",
+ "datos": {
+  "ejecutor": "claude"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "e5d4f83d35d554b9",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:28:46.853410Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1068"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1068:reparacion-S-1698:2:tarea.entregada",
+ "datos": {
+  "resumen": "S-1068 a Por validar",
+  "commits": [
+   "365d3f8d872e"
+  ]
+ }
+}

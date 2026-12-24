@@ -1,0 +1,29 @@
+{
+ "id": "ce6f8f899819e7a4",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:28:46.501365Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-653"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-653:reparacion-S-1698:2:tarea.entregada",
+ "datos": {
+  "resumen": "S-653 a Por validar",
+  "commits": [
+   "cf80b70a000b",
+   "8f1976d936e7",
+   "4310c00390d8",
+   "e352f60d8ad0",
+   "bd233ab7fac2",
+   "5bb7f30fcdec",
+   "403cf8b035d8",
+   "f715376ce865"
+  ]
+ }
+}

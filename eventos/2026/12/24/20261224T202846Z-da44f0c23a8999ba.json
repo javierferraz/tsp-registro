@@ -1,0 +1,19 @@
+{
+ "id": "da44f0c23a8999ba",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:28:46.899992Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1081"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1081:reparacion-S-1698:2:tarea.entregada",
+ "datos": {
+  "resumen": "S-1081 a Por validar"
+ }
+}

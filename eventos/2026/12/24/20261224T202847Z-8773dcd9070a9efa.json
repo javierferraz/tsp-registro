@@ -1,0 +1,24 @@
+{
+ "id": "8773dcd9070a9efa",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:28:47.274516Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1317"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1317:reparacion-S-1698:2:tarea.entregada",
+ "datos": {
+  "resumen": "S-1317 a Por validar",
+  "commits": [
+   "a09c6a26222b",
+   "a5648b0d3075",
+   "1a77aa1667f7"
+  ]
+ }
+}
