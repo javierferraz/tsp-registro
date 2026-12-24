@@ -1,0 +1,41 @@
+{
+ "id": "e83c9ae9c5206708",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:32:15.611773Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-689"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-689:validador:dff751f91139:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "dff751f91139eab49e7af319e664336263f1e005",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "880a8f801a43, 56ae166779e1, 1e8f9db5161b, 1871cddf8394, 0cda202a0ae3 no está en app:Snappy Wasp: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:45Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 31,
+   "runner": "Linux",
+   "run": "51661906347"
+  },
+  "no_verificado": [
+   "commits: 880a8f801a43, 56ae166779e1, 1e8f9db5161b, 1871cddf8394, 0cda202a0ae3 no está en app:Snappy Wasp: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:45Z); el validador no lo ha comprobado"
+  ]
+ }
+}
