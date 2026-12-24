@@ -1,0 +1,27 @@
+{
+ "id": "984cb6a94cb5c98b",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T01:47:50.765410Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1650"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1650:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1650 a Por validar",
+  "commits": [
+   "0c2c23b9bd32",
+   "cc13614212aa",
+   "ad72d18f263f",
+   "d213ae9251e4",
+   "54f1c808c458",
+   "5637ffc53d81"
+  ]
+ }
+}
