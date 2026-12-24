@@ -1,0 +1,19 @@
+{
+ "id": "db8d249db63f6aac",
+ "tipo": "tarea.bloqueada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T19:02:25.848843Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1178"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1178:validador:e0f2d5c7a190:1:bloqueada",
+ "datos": {
+  "motivo": "con commits de otro repo: no hay nada que pueda comprobar; la cierra Javier desde el navegador (o con su firma)"
+ }
+}
