@@ -125,13 +125,30 @@ NOTA_M5 = "Movida de «Por validar» a «Terminada». Orden de Javier"
 ORDEN_M5 = "PAA M5 · Javier, 2026-11-10: «Los agentes TIENEN que poder pasar tarjetas a terminadas»"
 MARCA_M5 = "Cerrada por un agente (PAA M5)"
 INICIO_M5 = f"{NOTA_M5}: «{ORDEN_M5}»\n\n{MARCA_M5}"
+# S-1678: el mismo cerrador en modo triaje (`prevalidar.py`, verificadores de solo lectura) cierra
+# con estas órdenes de Javier, literales. Sin ellas el validador bloqueaba cada cierre sin commits
+# y devolvía la tarjeta a Pendiente (T-2026-12-24-10: 69 bloqueos y un correo rojo por cada uno).
+# Solo estas: una orden cualquiera citada por un agente sigue sin valer.
+ORDENES_TRIAJE = (
+    # la semanal del cerrador nocturno (prevalidar.py, ORDEN_SEMANAL)
+    "Triaje semanal de Por validar · Javier, formulario del 2026-12-24: "
+    "«Semanal, actúa sola (Recomendado)»",
+    # la pasada a mano del 2026-12-24 (S-1678, 189 cierres)
+    "Formulario del triaje, 2026-12-24: cierres «Las 189 (Recomendado)»; licencia y "
+    "actualizador «Sí, si están comprobadas (Recomendado)»",
+)
+INICIOS_CERRADOR = {INICIO_M5: "la orden permanente M5",
+                    **{f"{NOTA_M5}: «{o}»": "el triaje de Por validar" for o in ORDENES_TRIAJE}}
 
 
-def es_cierre_m5(nota: dict) -> bool:
+def es_cierre_m5(nota: dict) -> str | None:
+    """Si la nota es un cierre del cerrador del PAA (M5 o su triaje), con qué orden; si no, None."""
     a = nota.get("actor") or {}
-    return (nota.get("from") == "validar" and nota.get("to") == "hecha"
-            and a.get("kind") == "agent" and a.get("id") == "claude"
-            and str(nota.get("text") or "").startswith(INICIO_M5))
+    if not (nota.get("from") == "validar" and nota.get("to") == "hecha"
+            and a.get("kind") == "agent" and a.get("id") == "claude"):
+        return None
+    texto = str(nota.get("text") or "")
+    return next((q for inicio, q in INICIOS_CERRADOR.items() if texto.startswith(inicio)), None)
 
 
 def _actor(nota: dict) -> str:

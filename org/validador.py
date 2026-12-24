@@ -328,14 +328,15 @@ def _juzgar_tablero(t: dict, copia: Path, res: dict, j: _Juicio, central: Path |
     # eventos del tablero se recortan a 500 y no distinguen al cerrador de otro agente.
     tarjeta = next((c for c in tablero.get("cards") or [] if c.get("id") == t["id"]), {})
     for n in reversed(tarjeta.get("notes") or []):
-        if not es_cierre_m5(n):
+        quien = es_cierre_m5(n)
+        if not quien:
             continue
         try:
             cuando = datetime.strptime(n["at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
         except (KeyError, ValueError):
             continue
         if cuando >= hito:
-            j.sin_verificar("cierre", f"{sin}: la cerró un agente con la orden permanente M5 "
+            j.sin_verificar("cierre", f"{sin}: la cerró un agente con {quien} "
                                       f"({n['at']}); el validador no lo ha comprobado")
             return res
     res["bloqueo"] = (f"{sin}: no hay nada que pueda comprobar; la cierra Javier desde el "

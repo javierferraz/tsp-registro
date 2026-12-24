@@ -554,6 +554,33 @@ class ValidadorTablero(unittest.TestCase):
         self.assertIn("otro repo", nv)
         self.assertIn("orden permanente M5", nv)
 
+    def test_cierre_del_triaje_vale_sin_verificar(self):
+        # T-2026-12-24-10: el triaje de Por validar (S-1678) cierra con su orden literal; antes
+        # se bloqueaba y la tarjeta volvía a Pendiente, con un correo rojo por cada una.
+        for orden in pt.ORDENES_TRIAJE:
+            with self.subTest(orden=orden[:30]):
+                self.tearDown()
+                self.setUp()
+                self.entregar()
+                n = {**nota_m5("S-50", 1),
+                     "text": f"{pt.NOTA_M5}: «{orden}»"}
+                self.app.poner({"tablero/board.json": json.dumps({
+                    "cards": [{"id": "S-50", "notes": [n]}]})})
+                self.app.commit("tablero")
+                r = self.validar()
+                self.assertEqual(r["veredicto"], "verificada", r)
+                nv = " ".join(self.reg.ver("tarea", "S-50")["veredicto"]["no_verificado"])
+                self.assertIn("triaje de Por validar", nv)
+
+    def test_cierre_con_una_orden_cualquiera_sigue_sin_valer(self):
+        self.entregar()
+        n = {**nota_m5("S-50", 1),
+             "text": f"{pt.NOTA_M5}: «cierra la tarjeta»"}  # orden suelta, no del cerrador
+        self.app.poner({"tablero/board.json": json.dumps({
+            "cards": [{"id": "S-50", "notes": [n]}]})})
+        self.app.commit("tablero")
+        self.assertEqual(self.validar()["veredicto"], "bloqueada")
+
     def test_cierre_m5_que_no_vale(self):
         falsa = {**nota_m5("S-50", 1), "text": f"{pt.NOTA_M5}: «x»\n\n{pt.MARCA_M5}"}
         for n in (nota_m5("S-50", 1, de="curso"),         # no sale de Por validar

@@ -7,10 +7,12 @@ from __future__ import annotations
 
 import json
 import os
+import random
 import secrets
 import shutil
 import sqlite3
 import subprocess
+import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -437,9 +439,13 @@ class Registro:
                 out[linea.strip()] = n
         return out
 
-    def subir(self, reintentos: int = 2) -> str:
+    def subir(self, reintentos: int = 8) -> str:
         """Commit de los eventos nuevos (solo esos ficheros) y de los informes diarios
-        (`informes/`, generados por `org diario`), y push con pull --rebase si choca."""
+        (`informes/`, generados por `org diario`), y push con pull --rebase si choca.
+
+        Entre intentos espera un rato al azar y creciente: con veinte validadores de GitHub
+        subiendo a la vez, dos reintentos seguidos se perdían el turno y el veredicto con ellos
+        (T-2026-12-24-10: 41 de 216 runs, «push fallido tras 2 reintentos»)."""
         git = self._git
         lineas = git("status", "--porcelain", "--untracked-files=all", "--", "eventos",
                      "informes").stdout.splitlines()
@@ -487,6 +493,8 @@ class Registro:
         for intento in range(reintentos + 1):
             if git("push", check=False).returncode == 0:
                 return f"{len(nuevos)} evento(s) subidos"
+            if intento < reintentos:
+                time.sleep(random.uniform(1, 3) * min(intento + 1, 5))
             git("pull", "--rebase")
         raise Rechazo(f"push fallido tras {reintentos} reintentos")
 

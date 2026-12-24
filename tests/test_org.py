@@ -352,6 +352,25 @@ class Subir(Base):
         with self.assertRaisesRegex(Rechazo, "modificados o borrados"):
             self.reg.subir()
 
+    def test_varios_choques_seguidos_no_pierden_la_subida(self):
+        """T-2026-12-24-10: veinte validadores suben a la vez; con dos reintentos sin espera se
+        perdían el turno y el veredicto. Ahora espera y reintenta más veces."""
+        from unittest import mock
+        from org import registro as modulo
+        self.hasta(1)
+        real, fallos, esperas = self.reg._git, [4], []
+
+        def git(*args, **kw):
+            if args[:1] == ("push",) and fallos[0]:
+                fallos[0] -= 1
+                return subprocess.CompletedProcess(args, 1, "", "rejected (fetch first)")
+            return real(*args, **kw)
+        with mock.patch.object(self.reg, "_git", git), \
+                mock.patch.object(modulo.time, "sleep", esperas.append):
+            self.assertEqual(self.reg.subir(), "1 evento(s) subidos")
+        self.assertEqual(len(esperas), 4)
+        self.assertTrue(all(e > 0 for e in esperas))
+
     def test_conflicto_entre_maquinas_no_atasca_la_subida(self):
         """Dos máquinas mueven la misma tarea sin verse. El evento que queda detrás es un
         conflicto: se sube igual, y las dos máquinas acaban con el mismo estado."""
