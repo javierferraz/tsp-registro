@@ -1,0 +1,41 @@
+{
+ "id": "72f7a2c796df5f43",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:32:22.198366Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-662"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-662:validador:dff751f91139:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "dff751f91139eab49e7af319e664336263f1e005",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "09540c5c61eb, 4affbd62055f, 2a7a79ecd64a, 16e972dcccb2, c494c040f87e, bb7c6286738c, cbedb719b0e7, 591255a74479, 5b6714ca3885, bdc505ddcb14, 455dd50d9c43, 02f05986c4c4 no está en app:Tappy Woodpecker: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:50:05Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 34,
+   "runner": "Linux",
+   "run": "51661876099"
+  },
+  "no_verificado": [
+   "commits: 09540c5c61eb, 4affbd62055f, 2a7a79ecd64a, 16e972dcccb2, c494c040f87e, bb7c6286738c, cbedb719b0e7, 591255a74479, 5b6714ca3885, bdc505ddcb14, 455dd50d9c43, 02f05986c4c4 no está en app:Tappy Woodpecker: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:50:05Z); el validador no lo ha comprobado"
+  ]
+ }
+}
