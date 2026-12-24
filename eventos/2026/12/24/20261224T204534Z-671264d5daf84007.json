@@ -1,0 +1,41 @@
+{
+ "id": "671264d5daf84007",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:45:34.176940Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1329"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1329:validador:596e3bb7c058:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "596e3bb7c05890fa857f5bffb5758864cf38fa62",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "d82d98f42de9, 8c64bc9a703f no está en app:Sharp Crab: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:09Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 33,
+   "runner": "Linux",
+   "run": "51663763374"
+  },
+  "no_verificado": [
+   "commits: d82d98f42de9, 8c64bc9a703f no está en app:Sharp Crab: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:09Z); el validador no lo ha comprobado"
+  ]
+ }
+}
