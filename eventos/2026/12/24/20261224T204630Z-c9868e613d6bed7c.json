@@ -1,0 +1,19 @@
+{
+ "id": "c9868e613d6bed7c",
+ "tipo": "tarea.integrada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:46:30.877500Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1519"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1519:validador:596e3bb7c058:0:integrada",
+ "datos": {
+  "commit": "596e3bb7c05890fa857f5bffb5758864cf38fa62"
+ }
+}
