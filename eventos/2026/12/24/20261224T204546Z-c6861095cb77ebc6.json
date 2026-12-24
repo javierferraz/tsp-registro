@@ -1,0 +1,41 @@
+{
+ "id": "c6861095cb77ebc6",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:45:46.484255Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1215"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1215:validador:596e3bb7c058:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "596e3bb7c05890fa857f5bffb5758864cf38fa62",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "4da33c7c7268, 106fc196f6bc, 11d00ced8829 no está en 2606-thestromboliproject: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:51:17Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 40,
+   "runner": "Linux",
+   "run": "51663716653"
+  },
+  "no_verificado": [
+   "commits: 4da33c7c7268, 106fc196f6bc, 11d00ced8829 no está en 2606-thestromboliproject: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:51:17Z); el validador no lo ha comprobado"
+  ]
+ }
+}
