@@ -1,0 +1,19 @@
+{
+ "id": "71e543d86943a0b1",
+ "tipo": "tarea.descartada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:41:52.277037Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1397"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1397:S-1397-note-7:0:tarea.descartada",
+ "datos": {
+  "motivo": "tablero: adelante -> pedida (claude)"
+ }
+}

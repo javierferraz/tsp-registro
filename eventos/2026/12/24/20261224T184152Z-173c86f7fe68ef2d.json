@@ -1,0 +1,19 @@
+{
+ "id": "173c86f7fe68ef2d",
+ "tipo": "tarea.lista",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:41:52.253960Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1387"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1387:S-1387-note-5:1:tarea.lista",
+ "datos": {
+  "motivo": "tablero: validar -> adelante (claude)"
+ }
+}

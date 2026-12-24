@@ -1,0 +1,19 @@
+{
+ "id": "d050a2c06514bfb8",
+ "tipo": "tarea.reabierta",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:41:52.278375Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1397"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1397:S-1397-note-7:1:tarea.reabierta",
+ "datos": {
+  "motivo": "tablero: adelante -> pedida (claude)"
+ }
+}

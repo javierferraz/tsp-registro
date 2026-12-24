@@ -1,0 +1,21 @@
+{
+ "id": "f4b3777a72f68b36",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:41:52.423469Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1687"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1687:alta",
+ "datos": {
+  "titulo": "S-1687",
+  "repo": "2606-silent-frog",
+  "tipo_trabajo": "tablero"
+ }
+}

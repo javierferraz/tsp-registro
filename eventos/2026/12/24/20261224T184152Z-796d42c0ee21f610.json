@@ -1,0 +1,22 @@
+{
+ "id": "796d42c0ee21f610",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:41:52.408602Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1677"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1677:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1677 a Por validar",
+  "commits": [
+   "27593086beae"
+  ]
+ }
+}

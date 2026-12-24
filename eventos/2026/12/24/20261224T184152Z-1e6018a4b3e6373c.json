@@ -1,0 +1,19 @@
+{
+ "id": "1e6018a4b3e6373c",
+ "tipo": "tarea.bloqueada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:41:52.320158Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1500"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1500:S-1500-note-5:0:tarea.bloqueada",
+ "datos": {
+  "motivo": "tablero: validar -> adelante (claude)"
+ }
+}

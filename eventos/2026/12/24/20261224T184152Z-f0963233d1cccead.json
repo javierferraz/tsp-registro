@@ -1,0 +1,21 @@
+{
+ "id": "f0963233d1cccead",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:41:52.403906Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1677"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1677:alta",
+ "datos": {
+  "titulo": "S-1677",
+  "repo": "2606-watchful-elephant",
+  "tipo_trabajo": "tablero"
+ }
+}

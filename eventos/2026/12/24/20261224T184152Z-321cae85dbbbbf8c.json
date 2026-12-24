@@ -1,0 +1,21 @@
+{
+ "id": "321cae85dbbbbf8c",
+ "tipo": "tarea.propuesta",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:41:52.355178Z",
+ "autor": {
+  "papel": "direccion",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1668"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1668:alta",
+ "datos": {
+  "titulo": "S-1668",
+  "repo": "2610-smart-greenjay",
+  "tipo_trabajo": "tablero"
+ }
+}

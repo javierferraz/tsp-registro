@@ -1,0 +1,19 @@
+{
+ "id": "58dc245c02a782ee",
+ "tipo": "tarea.bloqueada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:41:52.235650Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1369"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1369:S-1369-note-7:0:tarea.bloqueada",
+ "datos": {
+  "motivo": "tablero: validar -> adelante (claude)"
+ }
+}
