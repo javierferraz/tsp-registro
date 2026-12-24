@@ -1,0 +1,52 @@
+{
+ "id": "1811859b6ca15ac1",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:45:53.202924Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1350"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1350:validador:596e3bb7c058:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "596e3bb7c05890fa857f5bffb5758864cf38fa62",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "ok",
+    "detalle": "1 commit(s) ya en la rama principal 596e3bb7c058"
+   },
+   {
+    "nombre": "pruebas",
+    "resultado": "no_verificado",
+    "detalle": "modo tablero: pasaron al fusionar en la rama principal; el validador no las repite"
+   },
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "9077f02fe8c3, b27a9ef9c35b no está en app:Funky Monkey: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:04Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 40,
+   "runner": "Linux",
+   "run": "51663782379"
+  },
+  "no_verificado": [
+   "pruebas: modo tablero: pasaron al fusionar en la rama principal; el validador no las repite",
+   "commits: 9077f02fe8c3, b27a9ef9c35b no está en app:Funky Monkey: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:04Z); el validador no lo ha comprobado"
+  ]
+ }
+}
