@@ -1,0 +1,30 @@
+{
+ "id": "847bb8ee69dc976a",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T06:15:20.571703Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1652"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1652:n2-1da089046ad2e680",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-12-23T17:58:10Z",
+  "actualizada": "2026-12-24T02:12:37Z",
+  "huella_texto": "246777f019a56165",
+  "notas": 6,
+  "app": "Watchful Elephant",
+  "prioridad": "alta",
+  "check": "ojos",
+  "commits": [
+   "c67084f63621"
+  ]
+ }
+}

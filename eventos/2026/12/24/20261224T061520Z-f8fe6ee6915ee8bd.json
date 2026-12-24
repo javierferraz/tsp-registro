@@ -1,0 +1,30 @@
+{
+ "id": "f8fe6ee6915ee8bd",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T06:15:20.471510Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1020"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1020:n2-b6e49fc21ea013c2",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-10-27T07:31:21Z",
+  "actualizada": "2026-12-24T02:12:37Z",
+  "huella_texto": "5d15f88f146fa92a",
+  "notas": 6,
+  "app": "Smart Greenjay",
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "7731870a8459"
+  ]
+ }
+}

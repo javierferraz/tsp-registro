@@ -1,0 +1,35 @@
+{
+ "id": "bead73bd3053b6c8",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T06:15:20.530534Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1640"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1640:n4-3c1ba76e85d68123",
+ "datos": {
+  "estado": "validar",
+  "revision": 9,
+  "creada": "2026-12-21T14:46:03Z",
+  "actualizada": "2026-12-24T02:12:37Z",
+  "huella_texto": "efcd088de1fe03e8",
+  "notas": 13,
+  "etiquetas": [
+   "site"
+  ],
+  "prioridad": "alta",
+  "check": "decision",
+  "commits": [
+   "3b3f7b28a135",
+   "c0d8b01ce009",
+   "6c9bdae34d5e",
+   "45960306ab7c"
+  ]
+ }
+}
