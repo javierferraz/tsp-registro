@@ -327,7 +327,7 @@ TIPOS: dict[str, Tipo] = {
     "migracion.discrepancia": _t("migracion", {"planificador"}, {"en_ciclo"}, None,
                                  {1: Version(obligatorios={"tarjeta": str, "de": str, "a": str,
                                                            "clase": str},
-                                             opcionales={"escritor": str})}),
+                                             opcionales={"escritor": str, "movimiento": str})}),
     "migracion.superada": _t("migracion", {"planificador"}, {"en_ciclo"}, "superada",
                              {1: Version(obligatorios={"escritores": ListaDe(str),
                                                        "ciclo_desde": str})}),

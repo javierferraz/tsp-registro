@@ -269,6 +269,30 @@ class Terminada(Base):
         self.assertEqual(len(etapa["discrepancias"]), 1)
         self.assertEqual(etapa["discrepancias"][0]["tarjeta"], "S-12")
 
+    def test_un_movimiento_rechazado_no_frena_los_siguientes(self):
+        """S-1676: el cierre rechazado se anota una vez y lo que viene detrás se procesa."""
+        self.pasada(tarjeta("S-13", "curso"))
+        mal = nota("S-13", 1, "curso", "hecha", "claude", segundos=5)
+        self.pasada(tarjeta("S-13", "hecha", notas=[mal]))
+        plan = self.pasada(tarjeta("S-13", "curso", notas=[mal]))
+        self.assertEqual(plan["discrepancias"], [])  # no se vuelve a anotar
+        plan = self.pasada(tarjeta("S-13", "validar", commits=["abc"], notas=[
+            mal, nota("S-13", 2, "curso", "validar", "claude", segundos=10)]))
+        self.assertEqual(plan["discrepancias"], [])
+        self.assertEqual(self.estado("S-13"), "entregada")
+        etapa = pt.etapas(self.reg)[0]
+        self.assertEqual([d["movimiento"] for d in etapa["discrepancias"]], ["S-13-note-1"])
+
+    def test_discrepancia_antigua_sin_id_casa_por_columnas_autor_y_fecha(self):
+        m = {"id": "x", "de": "info", "a": "hecha", "actor": "claude",
+             "fecha": pt._fecha("2026-12-14T10:00:00Z")}
+        d = {"tarjeta": "S-1", "de": "info", "a": "hecha", "escritor": "claude",
+             "fecha": "2026-12-16T16:54:39.748801Z"}
+        self.assertTrue(pt._ya_rechazado(m, [d]))
+        self.assertFalse(pt._ya_rechazado({**m, "fecha": pt._fecha("2026-12-20T10:00:00Z")}, [d]))
+        self.assertFalse(pt._ya_rechazado({**m, "de": "validar"}, [d]))
+        self.assertFalse(pt._ya_rechazado(m, [{**d, "movimiento": "otro"}]))
+
 
 class Proyeccion(Base):
     def test_el_validador_cierra_y_la_tarjeta_va_a_terminada(self):

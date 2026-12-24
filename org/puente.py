@@ -247,6 +247,29 @@ def ciclo(etapa: dict, escritores: list[str], actividad: dict[str, list[str]]) -
 
 
 # --- el plan -----------------------------------------------------------------------------
+def _rechazados(reg) -> dict[str, list[dict]]:
+    """Las discrepancias ya anotadas, por tarjeta: sus movimientos se rechazaron una vez."""
+    out: dict[str, list[dict]] = {}
+    for e in etapas(reg):
+        for d in e["discrepancias"]:
+            out.setdefault(d.get("tarjeta"), []).append(d)
+    return out
+
+
+def _ya_rechazado(m: dict, previas: list[dict]) -> bool:
+    """S-1676: un movimiento ya rechazado no se vuelve a juzgar; si no, frena para siempre los
+    que vienen detrás. Por su id; las discrepancias de antes no lo guardan y casan por
+    columnas, autor y fecha (anotadas después del movimiento)."""
+    for d in previas:
+        if d.get("movimiento"):
+            if m["id"] and d["movimiento"] == m["id"]:
+                return True
+        elif ((d.get("de"), d.get("a"), d.get("escritor")) == (m["de"], m["a"], m["actor"])
+              and (f := _fecha(d.get("fecha"))) and m.get("fecha") and m["fecha"] <= f):
+            return True
+    return False
+
+
 def planear(reg, tablero: dict, repo_de, gestionados: set[str], *, exportar=False) -> dict:
     """Lo que hay que escribir en el registro y mover en el tablero. No escribe nada.
 
@@ -254,6 +277,7 @@ def planear(reg, tablero: dict, repo_de, gestionados: set[str], *, exportar=Fals
     registro manda sin mirar los movimientos del tablero (solo proyección)."""
     eventos, proyecciones, discrepancias, despachos, creadas = [], [], [], [], []
     retiradas, reubicadas = [], []
+    rechazados = {} if exportar else _rechazados(reg)
     for card in tablero.get("cards", []):
         cid = card.get("id")
         if not isinstance(cid, str) or not cid.startswith("S-"):
@@ -300,7 +324,8 @@ def planear(reg, tablero: dict, repo_de, gestionados: set[str], *, exportar=Fals
             estado = t["estado"]
             hist = t.get("historial") or []
             ultimo = _fecha(hist[-1]["fecha"] if hist else t.get("creada"))
-            pendientes = [] if exportar else [m for m in movs if ultimo and m["fecha"] > ultimo]
+            pendientes = [] if exportar else [m for m in movs if ultimo and m["fecha"] > ultimo
+                                              and not _ya_rechazado(m, rechazados.get(cid, []))]
             # Movimiento que el puente no vio (una nota más vieja que su último evento, o sin
             # nota): si lo último del registro lo escribió el propio puente, el registro no va
             # por delante y manda la columna del tablero. Si lo escribió otro (el validador),
@@ -316,7 +341,8 @@ def planear(reg, tablero: dict, repo_de, gestionados: set[str], *, exportar=Fals
             destino = m["a"]
             if destino not in COLUMNA_A_ESTADO:
                 discrepancias.append({"tarjeta": cid, "de": m["de"], "a": destino,
-                                      "clase": "columna desconocida", "escritor": m["actor"]})
+                                      "clase": "columna desconocida", "escritor": m["actor"],
+                                      "movimiento": m["id"]})
                 break
             if compatible(destino, estado):
                 continue
@@ -331,7 +357,7 @@ def planear(reg, tablero: dict, repo_de, gestionados: set[str], *, exportar=Fals
                 if objetivo is None:
                     discrepancias.append({"tarjeta": cid, "de": m["de"], "a": destino,
                                           "clase": "terminada sin pasar por Por validar",
-                                          "escritor": m["actor"]})
+                                          "escritor": m["actor"], "movimiento": m["id"]})
                     break
                 despacho = True  # alta de una tarjeta ya terminada: decide el validador
             else:
@@ -340,7 +366,7 @@ def planear(reg, tablero: dict, repo_de, gestionados: set[str], *, exportar=Fals
             if ruta is None:
                 discrepancias.append({"tarjeta": cid, "de": m["de"], "a": destino,
                                       "clase": "salto sin camino en el ciclo",
-                                      "escritor": m["actor"]})
+                                      "escritor": m["actor"], "movimiento": m["id"]})
                 break
             for j, (nombre, papel, hasta) in enumerate(ruta):
                 eventos.append({"tipo": nombre, "entidad": ("tarea", cid), "papel": papel,
@@ -391,7 +417,8 @@ def aplicar(reg, plan: dict, etapa: dict | None) -> dict:
                          "entidad": ("migracion", etapa["id"]), "papel": "planificador",
                          "clave": f"puente:discrepancia:{d['tarjeta']}:{d['de']}:{d['a']}:"
                                   f"{len(etapa['discrepancias'])}",
-                         "datos": {k: d[k] for k in ("tarjeta", "de", "a", "clase", "escritor")}})
+                         "datos": {k: d[k] for k in ("tarjeta", "de", "a", "clase", "escritor",
+                                                     "movimiento") if d.get(k)}})
     res = reg.escribir_lote(lote, "planificador", IDENTIDAD) if lote else []
     rechazos = [{"tipo": e["tipo"], "tarea": e["entidad"][1], "motivo": str(r)}
                 for e, r in zip(lote, res) if isinstance(r, Exception)]
