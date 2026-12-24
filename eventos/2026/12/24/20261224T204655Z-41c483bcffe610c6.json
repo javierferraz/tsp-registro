@@ -1,0 +1,41 @@
+{
+ "id": "41c483bcffe610c6",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:46:55.176840Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1523"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1523:validador:596e3bb7c058:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "596e3bb7c05890fa857f5bffb5758864cf38fa62",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "09078cebe8bc, 88a111cde7b5, 1e5ea68206e2, e27cb0e347f8 no está en app:Agile Ant: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:46:29Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 34,
+   "runner": "Linux",
+   "run": "51663826443"
+  },
+  "no_verificado": [
+   "commits: 09078cebe8bc, 88a111cde7b5, 1e5ea68206e2, e27cb0e347f8 no está en app:Agile Ant: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:46:29Z); el validador no lo ha comprobado"
+  ]
+ }
+}
