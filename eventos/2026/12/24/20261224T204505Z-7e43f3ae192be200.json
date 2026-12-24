@@ -1,0 +1,35 @@
+{
+ "id": "7e43f3ae192be200",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:45:05.047195Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1143"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1143:validador:596e3bb7c058:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "596e3bb7c05890fa857f5bffb5758864cf38fa62",
+  "comprobaciones": [
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "sin commits: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:51Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 26,
+   "runner": "Linux",
+   "run": "51663674341"
+  },
+  "no_verificado": [
+   "cierre: sin commits: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:51Z); el validador no lo ha comprobado"
+  ]
+ }
+}
