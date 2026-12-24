@@ -1,0 +1,41 @@
+{
+ "id": "3fb4f79ac4e4d3c0",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:32:42.928262Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-666"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-666:validador:dff751f91139:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "dff751f91139eab49e7af319e664336263f1e005",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "494d3c7b89e9, 52b4687621b8, a55b1c66e313, f100cf247710, a6b04c66cdd3, 72a880c922e8, 09ff9e782fb0, 56ecd05bedf7, ffd244325fbf, 6ca588377bf5, 510a405faf84, b3c20215d1b6, 778f5cbf4639, b96a1623dc94, 8d1fd36413b1 no está en app:Clear Parrot: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:46:44Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 40,
+   "runner": "Linux",
+   "run": "51661893098"
+  },
+  "no_verificado": [
+   "commits: 494d3c7b89e9, 52b4687621b8, a55b1c66e313, f100cf247710, a6b04c66cdd3, 72a880c922e8, 09ff9e782fb0, 56ecd05bedf7, ffd244325fbf, 6ca588377bf5, 510a405faf84, b3c20215d1b6, 778f5cbf4639, b96a1623dc94, 8d1fd36413b1 no está en app:Clear Parrot: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:46:44Z); el validador no lo ha comprobado"
+  ]
+ }
+}
