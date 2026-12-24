@@ -1,0 +1,41 @@
+{
+ "id": "b5403163cb736641",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:33:03.103631Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-684"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-684:validador:dff751f91139:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "dff751f91139eab49e7af319e664336263f1e005",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "00692c2efee2, 1e1ef224cd8e, 3273d83ebeae, f0c378204408, 16df9f918f6b, 3df6a243f34a, 2be67a824d3a, 455dd50d9c43, abbcf05520b4, d6322477c017, 0527bd9d242a, a38091aebceb, a52564fbeeb4, e7f44825157f, 779a9e21cede no está en 2606-thestromboliproject: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:58Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 43,
+   "runner": "Linux",
+   "run": "51661900035"
+  },
+  "no_verificado": [
+   "commits: 00692c2efee2, 1e1ef224cd8e, 3273d83ebeae, f0c378204408, 16df9f918f6b, 3df6a243f34a, 2be67a824d3a, 455dd50d9c43, abbcf05520b4, d6322477c017, 0527bd9d242a, a38091aebceb, a52564fbeeb4, e7f44825157f, 779a9e21cede no está en 2606-thestromboliproject: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:58Z); el validador no lo ha comprobado"
+  ]
+ }
+}
