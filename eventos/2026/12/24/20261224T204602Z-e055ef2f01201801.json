@@ -1,0 +1,41 @@
+{
+ "id": "e055ef2f01201801",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:46:02.288762Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1328"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1328:validador:596e3bb7c058:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "596e3bb7c05890fa857f5bffb5758864cf38fa62",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "b10514f2d9e5, a1002cf80a08, 7cc0a5c3bc76 no está en app:Watchful Elephant: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:50:34Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 39,
+   "runner": "Linux",
+   "run": "51663757393"
+  },
+  "no_verificado": [
+   "commits: b10514f2d9e5, a1002cf80a08, 7cc0a5c3bc76 no está en app:Watchful Elephant: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:50:34Z); el validador no lo ha comprobado"
+  ]
+ }
+}
