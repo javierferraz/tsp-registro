@@ -1,0 +1,19 @@
+{
+ "id": "3845695295c3a3f6",
+ "tipo": "tarea.bloqueada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T18:49:06.545668Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-657"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-657:validador:50324eb9b76e:0:bloqueada",
+ "datos": {
+  "motivo": "sin commits: no hay nada que pueda comprobar; la cierra Javier desde el navegador (o con su firma)"
+ }
+}
