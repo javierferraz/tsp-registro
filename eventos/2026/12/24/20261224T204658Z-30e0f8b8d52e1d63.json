@@ -1,0 +1,41 @@
+{
+ "id": "30e0f8b8d52e1d63",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:46:58.414530Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1377"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1377:validador:596e3bb7c058:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "596e3bb7c05890fa857f5bffb5758864cf38fa62",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "de1b39b4f586 no está en app:Proud Peacock: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:30Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 41,
+   "runner": "Linux",
+   "run": "51663793061"
+  },
+  "no_verificado": [
+   "commits: de1b39b4f586 no está en app:Proud Peacock: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:30Z); el validador no lo ha comprobado"
+  ]
+ }
+}
