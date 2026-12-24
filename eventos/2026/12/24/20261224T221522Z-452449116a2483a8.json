@@ -1,0 +1,29 @@
+{
+ "id": "452449116a2483a8",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T22:15:22.016245Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1682"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1682:n1-3c2e669d6760415b",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 3,
+  "creada": "2026-12-24T15:02:38Z",
+  "actualizada": "2026-12-24T22:01:02Z",
+  "huella_texto": "d35f5b2924cf24f3",
+  "notas": 5,
+  "app": "Fearless Tiger",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

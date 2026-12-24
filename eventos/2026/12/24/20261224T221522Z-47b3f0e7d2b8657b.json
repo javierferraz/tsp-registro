@@ -1,0 +1,35 @@
+{
+ "id": "47b3f0e7d2b8657b",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T22:15:22.056076Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-24-11"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-24-11:n1-6a8241b1fce4cf1b",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-24T20:06:11Z",
+  "actualizada": "2026-12-24T20:20:33Z",
+  "repo": "1_test_videogame",
+  "tamano": "S",
+  "modelo": "claude-opus-5-6",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 14,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 5
+  },
+  "commits": 1,
+  "rama": "main",
+  "subida": true,
+  "con_informe": true
+ }
+}
