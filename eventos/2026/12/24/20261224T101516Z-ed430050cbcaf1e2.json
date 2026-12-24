@@ -1,0 +1,29 @@
+{
+ "id": "ed430050cbcaf1e2",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T10:15:16.310151Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1668"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1668:n1-7f8fd29926cf89d8",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-24T07:01:58Z",
+  "actualizada": "2026-12-24T08:20:13Z",
+  "huella_texto": "76e1f61cf31d12a7",
+  "notas": 4,
+  "app": "Smart Greenjay",
+  "check": "ojos",
+  "commits": [
+   "2ee8a598f236"
+  ]
+ }
+}

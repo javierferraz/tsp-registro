@@ -1,0 +1,30 @@
+{
+ "id": "cd3ee698d62a229e",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T08:16:18.824422Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1670"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1670",
+ "datos": {
+  "estado": "validar",
+  "revision": 1,
+  "creada": "2026-12-24T07:11:21Z",
+  "actualizada": "2026-12-24T07:11:21Z",
+  "huella_texto": "50c6f61a5c3612e6",
+  "notas": 1,
+  "app": "Smart Greenjay",
+  "check": "ojos",
+  "commits": [
+   "9fc9a75ca191",
+   "dcae0e63b354"
+  ]
+ }
+}

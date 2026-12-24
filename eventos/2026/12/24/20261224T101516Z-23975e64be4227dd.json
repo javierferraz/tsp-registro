@@ -1,0 +1,36 @@
+{
+ "id": "23975e64be4227dd",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T10:15:16.316351Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-24-03"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-24-03:n1-a644d9d47c3502b9",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-24T07:17:17Z",
+  "actualizada": "2026-12-24T09:58:07Z",
+  "tarjeta": "S-835",
+  "repo": "2610-roaring-lion",
+  "tamano": "M",
+  "modelo": "claude-fable-5-2",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 161,
+  "verificacion": "pass",
+  "criterios": {
+   "pass": 6
+  },
+  "commits": 11,
+  "rama": "t2026122403",
+  "subida": true,
+  "con_informe": true
+ }
+}
