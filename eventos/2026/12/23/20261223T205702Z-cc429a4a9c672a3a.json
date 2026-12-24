@@ -1,0 +1,46 @@
+{
+ "id": "cc429a4a9c672a3a",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-23T20:57:02.501373Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1660"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1660",
+ "datos": {
+  "estado": "hecha",
+  "revision": 3,
+  "creada": "2026-12-23T19:26:06Z",
+  "actualizada": "2026-12-23T19:37:46Z",
+  "huella_texto": "6c55dc2c7b009579",
+  "notas": 4,
+  "app": "Sneaky Spider",
+  "etiquetas": [
+   "app"
+  ],
+  "prioridad": "baja",
+  "commits": [
+   "de7b63089bc6"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "adelante",
+    "fecha": "2026-12-23T19:37:11Z",
+    "por": "javier"
+   },
+   {
+    "de": "adelante",
+    "a": "hecha",
+    "fecha": "2026-12-23T19:37:46Z",
+    "por": "javier"
+   }
+  ]
+ }
+}

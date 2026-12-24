@@ -1,0 +1,25 @@
+{
+ "id": "84f0ede6d1d1b63e",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-23T20:57:01.792595Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1658"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1658",
+ "datos": {
+  "estado": "curso",
+  "revision": 2,
+  "creada": "2026-12-23T19:08:20Z",
+  "actualizada": "2026-12-23T19:29:59Z",
+  "huella_texto": "53f040c3222f93d9",
+  "notas": 2,
+  "app": "Clever Cat"
+ }
+}

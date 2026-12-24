@@ -1,0 +1,30 @@
+{
+ "id": "1c4201f31883603e",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T00:15:18.604446Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1663"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1663",
+ "datos": {
+  "estado": "validar",
+  "revision": 1,
+  "creada": "2026-12-23T21:23:46Z",
+  "actualizada": "2026-12-23T21:23:46Z",
+  "huella_texto": "01c8b08851054256",
+  "notas": 2,
+  "app": "Smart Greenjay",
+  "check": "ojos",
+  "commits": [
+   "116ae0294a3d",
+   "10871f41cf92"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "79fea5df6dc42911",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T00:15:17.980626Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1020"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1020:n1-3b7551ba8bb3cf50",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-10-27T07:31:21Z",
+  "actualizada": "2026-12-23T22:12:50Z",
+  "huella_texto": "5d15f88f146fa92a",
+  "notas": 5,
+  "app": "Smart Greenjay",
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "7731870a8459"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-12-23T22:12:38Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-23T22:12:50Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
