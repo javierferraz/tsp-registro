@@ -1,0 +1,19 @@
+{
+ "id": "2e2d95f8b5d52a01",
+ "tipo": "tarea.cerrada",
+ "version_esquema": 1,
+ "fecha": "2026-12-24T20:33:21.933653Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-811"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-811:validador:dff751f91139:0:cerrada",
+ "datos": {
+  "motivo": "verificada en modo tablero"
+ }
+}
