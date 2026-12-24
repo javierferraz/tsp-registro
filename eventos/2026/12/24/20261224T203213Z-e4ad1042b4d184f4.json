@@ -1,0 +1,41 @@
+{
+ "id": "e4ad1042b4d184f4",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:32:13.047673Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-690"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-690:validador:dff751f91139:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "dff751f91139eab49e7af319e664336263f1e005",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "c070b54016e2, e331bc8cc1c5, 92a4be316d14, 8f7de9b51464, eb986a430549, 044e00b0aae6 no está en app:Orderly Owl: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:26Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 25,
+   "runner": "Linux",
+   "run": "51661913513"
+  },
+  "no_verificado": [
+   "commits: c070b54016e2, e331bc8cc1c5, 92a4be316d14, 8f7de9b51464, eb986a430549, 044e00b0aae6 no está en app:Orderly Owl: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:26Z); el validador no lo ha comprobado"
+  ]
+ }
+}
