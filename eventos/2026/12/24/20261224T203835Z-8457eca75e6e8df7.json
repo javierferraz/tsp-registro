@@ -1,0 +1,41 @@
+{
+ "id": "8457eca75e6e8df7",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:38:35.706189Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1044"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1044:validador:dff751f91139:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "dff751f91139eab49e7af319e664336263f1e005",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "ea3214edb570, 88277fb17cd0, 7b4014b8cba9, 116ae0294a3d, 10871f41cf92, 365d3f8d872e, bc7d704ba009, f90e9fb42504, 7731870a8459 no está en app:Smart Greenjay: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:42Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 29,
+   "runner": "Linux",
+   "run": "51662719593"
+  },
+  "no_verificado": [
+   "commits: ea3214edb570, 88277fb17cd0, 7b4014b8cba9, 116ae0294a3d, 10871f41cf92, 365d3f8d872e, bc7d704ba009, f90e9fb42504, 7731870a8459 no está en app:Smart Greenjay: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:42Z); el validador no lo ha comprobado"
+  ]
+ }
+}
