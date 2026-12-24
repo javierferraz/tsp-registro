@@ -1,0 +1,52 @@
+{
+ "id": "389405f14effbf39",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-24T20:45:40.464126Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1339"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1339:validador:596e3bb7c058:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "596e3bb7c05890fa857f5bffb5758864cf38fa62",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "ok",
+    "detalle": "1 commit(s) ya en la rama principal 596e3bb7c058"
+   },
+   {
+    "nombre": "pruebas",
+    "resultado": "no_verificado",
+    "detalle": "modo tablero: pasaron al fusionar en la rama principal; el validador no las repite"
+   },
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "f30955261ba9, 114063377ad2, 0d8aa9f00720, afd705a2ee15 no está en app:Quiet Panda: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:44Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 27,
+   "runner": "Linux",
+   "run": "51663776359"
+  },
+  "no_verificado": [
+   "pruebas: modo tablero: pasaron al fusionar en la rama principal; el validador no las repite",
+   "commits: f30955261ba9, 114063377ad2, 0d8aa9f00720, afd705a2ee15 no está en app:Quiet Panda: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:44Z); el validador no lo ha comprobado"
+  ]
+ }
+}
