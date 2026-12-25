@@ -1,0 +1,41 @@
+{
+ "id": "9c9c371f29abf577",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-25T23:46:59.173783Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1372"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1372:validador:4505a0767c19:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "4505a0767c19d49c525fb729ded284c047671961",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "46bb0aafbcab no está en app:Measuring Marmot: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:12Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 33,
+   "runner": "Linux",
+   "run": "51866102971"
+  },
+  "no_verificado": [
+   "commits: 46bb0aafbcab no está en app:Measuring Marmot: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:47:12Z); el validador no lo ha comprobado"
+  ]
+ }
+}
