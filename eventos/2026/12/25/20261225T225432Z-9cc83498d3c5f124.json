@@ -1,0 +1,41 @@
+{
+ "id": "9cc83498d3c5f124",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-25T22:54:32.092026Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1213"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1213:validador:4505a0767c19:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "4505a0767c19d49c525fb729ded284c047671961",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "12cce32148ce, 818d92dea05f no está en app:Roaring Lion: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:01Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 41,
+   "runner": "Linux",
+   "run": "51860156983"
+  },
+  "no_verificado": [
+   "commits: 12cce32148ce, 818d92dea05f no está en app:Roaring Lion: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:49:01Z); el validador no lo ha comprobado"
+  ]
+ }
+}
