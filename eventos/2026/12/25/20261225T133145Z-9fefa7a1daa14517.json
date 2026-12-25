@@ -1,0 +1,35 @@
+{
+ "id": "9fefa7a1daa14517",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-25T13:31:45.605332Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-25-01"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-25-01:n1-a3dd354f9c22bed6",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-25T08:36:31Z",
+  "actualizada": "2026-12-25T11:40:48Z",
+  "repo": "2610-roaring-lion",
+  "tamano": "M",
+  "modelo": "claude-opus-5-6",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 184,
+  "verificacion": "pass",
+  "criterios": {
+   "pass": 6
+  },
+  "commits": 4,
+  "rama": "t2026122501",
+  "subida": true,
+  "con_informe": true
+ }
+}
