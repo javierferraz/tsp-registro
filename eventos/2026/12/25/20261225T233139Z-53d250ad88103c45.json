@@ -1,0 +1,32 @@
+{
+ "id": "53d250ad88103c45",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-25T23:31:39.807704Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1508"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1508:n3-32b17cad3ffa4581",
+ "datos": {
+  "estado": "info",
+  "revision": 9,
+  "creada": "2026-12-06T19:24:49Z",
+  "actualizada": "2026-12-25T22:52:21Z",
+  "huella_texto": "09bfd236f58262b4",
+  "notas": 15,
+  "movimientos": [
+   {
+    "de": "hecha",
+    "a": "info",
+    "fecha": "2026-12-25T22:52:21Z",
+    "por": "otro"
+   }
+  ]
+ }
+}

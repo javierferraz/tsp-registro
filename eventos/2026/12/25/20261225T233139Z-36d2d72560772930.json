@@ -1,0 +1,41 @@
+{
+ "id": "36d2d72560772930",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-25T23:31:39.824159Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1687"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1687:n1-9c83758fbb591d4b",
+ "datos": {
+  "estado": "validar",
+  "revision": 2,
+  "creada": "2026-12-24T15:02:51Z",
+  "actualizada": "2026-12-25T22:43:10Z",
+  "huella_texto": "77faf87eb8fcc353",
+  "notas": 3,
+  "app": "Silent Frog",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "f735d97a7728"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "validar",
+    "fecha": "2026-12-25T22:43:10Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

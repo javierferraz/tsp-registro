@@ -1,0 +1,43 @@
+{
+ "id": "97c48f889b20691c",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-25T23:31:39.802387Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1364"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1364:n6-27841cf694a6a82b",
+ "datos": {
+  "estado": "curso",
+  "revision": 12,
+  "creada": "2026-11-29T12:45:47Z",
+  "actualizada": "2026-12-25T22:52:21Z",
+  "huella_texto": "bf5b752fba375093",
+  "notas": 21,
+  "app": "Measuring Mole",
+  "commits": [
+   "2ff109b78307",
+   "73a76ddc496b",
+   "02e88ed6212d",
+   "9c82727a9418",
+   "fc7b89cc8b08",
+   "23b355a99cba",
+   "6ccbec3f1a8b",
+   "18b1c7e7f573"
+  ],
+  "movimientos": [
+   {
+    "de": "hecha",
+    "a": "curso",
+    "fecha": "2026-12-25T22:52:21Z",
+    "por": "otro"
+   }
+  ]
+ }
+}
