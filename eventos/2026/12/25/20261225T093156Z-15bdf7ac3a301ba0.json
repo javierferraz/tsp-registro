@@ -1,0 +1,31 @@
+{
+ "id": "15bdf7ac3a301ba0",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-25T09:31:56.371419Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1674"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1674:n1-d655888a16ff326b",
+ "datos": {
+  "estado": "validar",
+  "revision": 6,
+  "creada": "2026-12-24T14:16:23Z",
+  "actualizada": "2026-12-25T08:29:10Z",
+  "huella_texto": "6a6c8778f408c419",
+  "notas": 7,
+  "app": "Clever Cat",
+  "check": "ojos",
+  "commits": [
+   "a2873adaa061",
+   "e16a803d0e57",
+   "06d86bc1fd3b"
+  ]
+ }
+}
