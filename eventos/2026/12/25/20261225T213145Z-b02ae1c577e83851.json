@@ -1,0 +1,26 @@
+{
+ "id": "b02ae1c577e83851",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-25T21:31:45.633509Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1596"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1596:n5-6ce9ce1a5e5983d5",
+ "datos": {
+  "estado": "curso",
+  "revision": 10,
+  "creada": "2026-12-16T16:47:04Z",
+  "actualizada": "2026-12-25T20:46:57Z",
+  "huella_texto": "4160ab53041f4fad",
+  "notas": 12,
+  "app": "Clever Cat",
+  "prioridad": "alta"
+ }
+}
