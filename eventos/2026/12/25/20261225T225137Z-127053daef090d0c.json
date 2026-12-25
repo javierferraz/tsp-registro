@@ -1,0 +1,23 @@
+{
+ "id": "127053daef090d0c",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-25T22:51:37.898014Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1705"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1705:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1705 a Por validar",
+  "commits": [
+   "5294c1580a2f",
+   "1abb38b7a60f"
+  ]
+ }
+}

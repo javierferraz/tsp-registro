@@ -1,0 +1,20 @@
+{
+ "id": "9c045b5a8a97858e",
+ "tipo": "tarea.reubicada",
+ "version_esquema": 1,
+ "fecha": "2026-12-25T22:51:37.836307Z",
+ "autor": {
+  "papel": "planificador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1369"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1369:reubicada:2611-measuring-marmot:2026-12-24T18:41:52.239527Z",
+ "datos": {
+  "repo": "2611-measuring-marmot",
+  "motivo": "la tarjeta pasó al repo 2611-measuring-marmot (antes app:Measuring Marmot)"
+ }
+}

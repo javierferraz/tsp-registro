@@ -1,0 +1,24 @@
+{
+ "id": "29b04023a0d38f85",
+ "tipo": "tarea.entregada",
+ "version_esquema": 1,
+ "fecha": "2026-12-25T22:51:37.874973Z",
+ "autor": {
+  "papel": "trabajador",
+  "identidad": "puente-tablero"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1702"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "puente:S-1702:alta:3:tarea.entregada",
+ "datos": {
+  "resumen": "S-1702 a Por validar",
+  "commits": [
+   "78e7c41feb7a",
+   "3d82501ae9d3",
+   "820d3bdae131"
+  ]
+ }
+}
