@@ -1,0 +1,52 @@
+{
+ "id": "0c271bfc1d071cf5",
+ "tipo": "tarea.verificada",
+ "version_esquema": 2,
+ "fecha": "2026-12-25T22:55:06.273782Z",
+ "autor": {
+  "papel": "validador",
+  "identidad": "validador-github"
+ },
+ "entidad": {
+  "tipo": "tarea",
+  "id": "S-1340"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "S-1340:validador:4505a0767c19:0:verificada",
+ "datos": {
+  "politica": "validador/tablero@1",
+  "cabeza": "4505a0767c19d49c525fb729ded284c047671961",
+  "comprobaciones": [
+   {
+    "nombre": "commits",
+    "resultado": "ok",
+    "detalle": "1 commit(s) ya en la rama principal 4505a0767c19"
+   },
+   {
+    "nombre": "pruebas",
+    "resultado": "no_verificado",
+    "detalle": "modo tablero: pasaron al fusionar en la rama principal; el validador no las repite"
+   },
+   {
+    "nombre": "commits",
+    "resultado": "no_verificado",
+    "detalle": "56707d618d92, 49ee2a4f185a, 4b0444fce4cf no está en app:Crafty Fox: es de otro repo y no lo compruebo"
+   },
+   {
+    "nombre": "cierre",
+    "resultado": "no_verificado",
+    "detalle": "con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:46:57Z); el validador no lo ha comprobado"
+   }
+  ],
+  "coste": {
+   "segundos": 30,
+   "runner": "Linux",
+   "run": "51860209743"
+  },
+  "no_verificado": [
+   "pruebas: modo tablero: pasaron al fusionar en la rama principal; el validador no las repite",
+   "commits: 56707d618d92, 49ee2a4f185a, 4b0444fce4cf no está en app:Crafty Fox: es de otro repo y no lo compruebo",
+   "cierre: con commits de otro repo: la cerró un agente con el triaje de Por validar (2026-12-24T14:46:57Z); el validador no lo ha comprobado"
+  ]
+ }
+}
