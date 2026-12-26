@@ -1,0 +1,35 @@
+{
+ "id": "8c8e4d433b0851e7",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T15:09:01.904371Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-26-06"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-26-06:n1-03166d11a9e23610",
+ "datos": {
+  "estado": "running",
+  "creada": "2026-12-26T12:53:47Z",
+  "actualizada": "2026-12-26T13:22:33Z",
+  "repo": "2610-roaring-lion",
+  "tamano": "S",
+  "modelo": "sonnet",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 29,
+  "verificacion": "pass",
+  "criterios": {
+   "pass": 5
+  },
+  "commits": 1,
+  "rama": "t2026122606",
+  "subida": true,
+  "con_informe": true
+ }
+}

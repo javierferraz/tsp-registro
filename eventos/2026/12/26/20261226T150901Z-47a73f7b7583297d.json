@@ -1,0 +1,30 @@
+{
+ "id": "47a73f7b7583297d",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T15:09:01.860900Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1709"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1709:n1-3918686ac4432ecf",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-26T09:40:48Z",
+  "actualizada": "2026-12-26T13:14:32Z",
+  "huella_texto": "67fa687e119f1de1",
+  "notas": 5,
+  "app": "Smart Greenjay",
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "743542243d61"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "df34019d366ddafa",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T15:09:01.882652Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1714"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1714",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-12-26T14:13:05Z",
+  "actualizada": "2026-12-26T14:13:05Z",
+  "huella_texto": "71ff84de6b67307f",
+  "notas": 3,
+  "app": "Mighty Bison",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "media"
+ }
+}
