@@ -1,0 +1,29 @@
+{
+ "id": "b340e096606cb7f3",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T17:08:52.287681Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1679"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1679:n1-0e3978c9fcaef4ff",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-12-24T15:02:28Z",
+  "actualizada": "2026-12-26T16:23:17Z",
+  "huella_texto": "5581496d23371eca",
+  "notas": 3,
+  "app": "Agile Ant",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

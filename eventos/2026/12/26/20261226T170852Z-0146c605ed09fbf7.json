@@ -1,0 +1,29 @@
+{
+ "id": "0146c605ed09fbf7",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T17:08:52.342741Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1716"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1716",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-26T16:23:43Z",
+  "actualizada": "2026-12-26T16:23:43Z",
+  "huella_texto": "11977e9c004fc917",
+  "notas": 1,
+  "app": "Quick Squirrel",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

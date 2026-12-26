@@ -1,0 +1,29 @@
+{
+ "id": "e24d32a7ebc9e831",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T17:08:52.336491Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1715"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1715",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-26T16:23:28Z",
+  "actualizada": "2026-12-26T16:23:28Z",
+  "huella_texto": "01964738d85dcbd0",
+  "notas": 1,
+  "app": "Funky Monkey",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}
