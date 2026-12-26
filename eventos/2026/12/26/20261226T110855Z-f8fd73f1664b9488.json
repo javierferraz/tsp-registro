@@ -1,0 +1,49 @@
+{
+ "id": "f8fd73f1664b9488",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T11:08:55.404170Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1688"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1688:n3-3c590ae75b1f3c6b",
+ "datos": {
+  "estado": "validar",
+  "revision": 5,
+  "creada": "2026-12-24T15:02:54Z",
+  "actualizada": "2026-12-26T09:34:55Z",
+  "huella_texto": "c793130bc0db684f",
+  "notas": 9,
+  "app": "Smart Greenjay",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "1ce5a9187ef5",
+   "0d3fd54d1d68",
+   "365d3f8d872e"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-26T09:12:24Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-26T09:34:55Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

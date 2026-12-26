@@ -1,0 +1,26 @@
+{
+ "id": "bb5478a5f12ebf6b",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T11:08:55.421956Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1707"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1707",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 1,
+  "creada": "2026-12-26T09:35:17Z",
+  "actualizada": "2026-12-26T09:35:17Z",
+  "huella_texto": "3802eb8c3519b0ee",
+  "notas": 1,
+  "app": "Smart Greenjay",
+  "prioridad": "media"
+ }
+}
