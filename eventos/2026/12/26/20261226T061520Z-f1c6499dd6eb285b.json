@@ -1,0 +1,32 @@
+{
+ "id": "f1c6499dd6eb285b",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T06:15:20.539088Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1704"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1704:n2-2c23ea1fa6c50ed4",
+ "datos": {
+  "estado": "validar",
+  "revision": 5,
+  "creada": "2026-12-25T10:10:12Z",
+  "actualizada": "2026-12-26T02:03:15Z",
+  "huella_texto": "ffde48ed4677340a",
+  "notas": 6,
+  "app": "Clever Cat",
+  "check": "decision",
+  "commits": [
+   "3098cb10287a",
+   "3aee48263c46",
+   "f49df3b57609",
+   "d862b9c28768"
+  ]
+ }
+}

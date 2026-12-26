@@ -1,0 +1,30 @@
+{
+ "id": "619c1adc2e2d8db8",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T06:15:20.522729Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1688"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1688:n2-593078011e6b47e1",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-24T15:02:54Z",
+  "actualizada": "2026-12-26T02:03:15Z",
+  "huella_texto": "c793130bc0db684f",
+  "notas": 4,
+  "app": "Smart Greenjay",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "decision"
+ }
+}
