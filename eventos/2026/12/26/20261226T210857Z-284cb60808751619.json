@@ -1,0 +1,29 @@
+{
+ "id": "284cb60808751619",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.232685Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1740"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1740",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-26T19:26:26Z",
+  "actualizada": "2026-12-26T19:26:26Z",
+  "huella_texto": "afb36bd33c4122b2",
+  "notas": 2,
+  "app": "Quick Mouse",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}

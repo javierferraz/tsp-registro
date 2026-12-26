@@ -1,0 +1,50 @@
+{
+ "id": "de5cbdb34f51e7e8",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.134731Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1727"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1727",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-26T19:12:36Z",
+  "actualizada": "2026-12-26T20:56:56Z",
+  "huella_texto": "ca0365c8b4223441",
+  "notas": 5,
+  "app": "Quiet Panda",
+  "etiquetas": [
+   "app",
+   "desarrollo"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "3f5244ff42ad",
+   "eaf4db81cc20",
+   "d80dfd173b27"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-12-26T19:17:55Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-26T20:56:56Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "4cbaf8ef87464c5c",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.286241Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1744"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1744",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-26T19:27:41Z",
+  "actualizada": "2026-12-26T19:27:41Z",
+  "huella_texto": "f0238b5f09fb6c4b",
+  "notas": 2,
+  "app": "Tidy Koala",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}

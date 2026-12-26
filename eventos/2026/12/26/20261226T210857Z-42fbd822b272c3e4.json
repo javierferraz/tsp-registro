@@ -1,0 +1,29 @@
+{
+ "id": "42fbd822b272c3e4",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.168433Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1733"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1733",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-26T19:23:22Z",
+  "actualizada": "2026-12-26T19:23:22Z",
+  "huella_texto": "4ef7c4cc9b998b44",
+  "notas": 2,
+  "app": "Vivid Butterfly",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}

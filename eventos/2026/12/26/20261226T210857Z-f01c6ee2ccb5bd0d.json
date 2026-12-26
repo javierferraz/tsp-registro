@@ -1,0 +1,29 @@
+{
+ "id": "f01c6ee2ccb5bd0d",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.176432Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1734"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1734",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-26T19:23:44Z",
+  "actualizada": "2026-12-26T19:23:44Z",
+  "huella_texto": "b9e971ac005c583b",
+  "notas": 2,
+  "app": "Handy Raccoon",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}

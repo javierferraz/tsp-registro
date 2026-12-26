@@ -1,0 +1,29 @@
+{
+ "id": "9b6d5eecf4678229",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.140618Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1728"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1728",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-26T19:19:36Z",
+  "actualizada": "2026-12-26T19:19:36Z",
+  "huella_texto": "e138b7623d1d857f",
+  "notas": 2,
+  "app": "Orderly Owl",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}

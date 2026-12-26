@@ -1,0 +1,29 @@
+{
+ "id": "8f6489e4fe5ebe30",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.145284Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1729"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1729",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-26T19:20:37Z",
+  "actualizada": "2026-12-26T19:20:37Z",
+  "huella_texto": "8e7dc2c5fb37f118",
+  "notas": 2,
+  "app": "Silent Frog",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "e86ab8da9f473d23",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.194345Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1736"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1736",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-26T19:25:05Z",
+  "actualizada": "2026-12-26T19:25:05Z",
+  "huella_texto": "5b648324b3c71ebc",
+  "notas": 2,
+  "app": "Diligent Beaver",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}

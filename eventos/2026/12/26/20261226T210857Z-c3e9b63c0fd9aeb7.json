@@ -1,0 +1,29 @@
+{
+ "id": "c3e9b63c0fd9aeb7",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.163121Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1732"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1732",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-26T19:22:56Z",
+  "actualizada": "2026-12-26T19:22:56Z",
+  "huella_texto": "eb659afb1c55c428",
+  "notas": 2,
+  "app": "Crafty Fox",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}

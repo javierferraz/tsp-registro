@@ -1,0 +1,25 @@
+{
+ "id": "762e5ef1c44c340c",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.066138Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1256"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1256:n1-3323b128f5058f0a",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-11-22T10:55:01Z",
+  "actualizada": "2026-12-26T19:28:48Z",
+  "huella_texto": "19e361965b7a76d5",
+  "notas": 3,
+  "prioridad": "media"
+ }
+}

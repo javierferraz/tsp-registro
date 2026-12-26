@@ -1,0 +1,29 @@
+{
+ "id": "1a1b060edb061e83",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-26T21:08:57.215927Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1738"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1738",
+ "datos": {
+  "estado": "adelante",
+  "revision": 1,
+  "creada": "2026-12-26T19:25:56Z",
+  "actualizada": "2026-12-26T19:25:56Z",
+  "huella_texto": "6803e6f5f0ada076",
+  "notas": 2,
+  "app": "Rousing Rooster",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja"
+ }
+}
