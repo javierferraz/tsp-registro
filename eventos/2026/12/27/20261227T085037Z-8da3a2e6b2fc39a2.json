@@ -1,0 +1,28 @@
+{
+ "id": "8da3a2e6b2fc39a2",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-27T08:50:37.490911Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1627"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1627:n7-ed40b097a6d5ee7b",
+ "datos": {
+  "estado": "hecha",
+  "revision": 10,
+  "creada": "2026-12-20T23:30:11Z",
+  "actualizada": "2026-12-27T08:07:48Z",
+  "huella_texto": "4dd30f97714caa8e",
+  "notas": 18,
+  "app": "Site",
+  "commits": [
+   "8d091adec34e"
+  ]
+ }
+}
