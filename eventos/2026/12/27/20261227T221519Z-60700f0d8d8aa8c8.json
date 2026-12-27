@@ -1,0 +1,35 @@
+{
+ "id": "60700f0d8d8aa8c8",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-27T22:15:19.917211Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-27-03"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-27-03:n1-6b2b54bcce48b3d4",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-27T12:32:29Z",
+  "actualizada": "2026-12-27T21:57:03Z",
+  "repo": "2603-echo-control",
+  "tamano": "L",
+  "modelo": "claude-sonnet-5-6",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 565,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 5
+  },
+  "commits": 8,
+  "rama": "giro-1.3.0",
+  "subida": true,
+  "con_informe": true
+ }
+}
