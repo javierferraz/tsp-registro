@@ -1,0 +1,29 @@
+{
+ "id": "0d4bdf5597e3f1c6",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-28T08:15:52.985852Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1760"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1760",
+ "datos": {
+  "estado": "validar",
+  "revision": 1,
+  "creada": "2026-12-28T07:59:38Z",
+  "actualizada": "2026-12-28T07:59:38Z",
+  "huella_texto": "a350cde681d327b5",
+  "notas": 1,
+  "check": "maquina",
+  "commits": [
+   "43445e4ab86b",
+   "04b6f8033feb"
+  ]
+ }
+}
