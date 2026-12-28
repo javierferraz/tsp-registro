@@ -1,0 +1,26 @@
+{
+ "id": "76a5469413d39ab4",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-28T06:15:21.862453Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-836"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-836:n1-44344e7d13fb2c29",
+ "datos": {
+  "estado": "validar",
+  "revision": 10,
+  "creada": "2026-10-19T16:53:11Z",
+  "actualizada": "2026-12-28T02:04:05Z",
+  "huella_texto": "5fcf92e369b3af80",
+  "notas": 12,
+  "app": "Handy Raccoon",
+  "check": "ojos"
+ }
+}

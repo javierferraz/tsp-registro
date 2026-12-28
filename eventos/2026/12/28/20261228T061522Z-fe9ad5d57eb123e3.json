@@ -1,0 +1,35 @@
+{
+ "id": "fe9ad5d57eb123e3",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-28T06:15:22.001007Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-27-05"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-27-05:n1-1e48fa97d6484393",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-27T13:03:00Z",
+  "actualizada": "2026-12-27T22:17:17Z",
+  "repo": "2606-agente-economics-test",
+  "tamano": "M",
+  "modelo": "claude-opus-5-6",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 554,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 6
+  },
+  "commits": 4,
+  "rama": "master",
+  "subida": true,
+  "con_informe": true
+ }
+}

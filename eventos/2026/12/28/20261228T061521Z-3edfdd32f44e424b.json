@@ -1,0 +1,33 @@
+{
+ "id": "3edfdd32f44e424b",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-28T06:15:21.947393Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1721"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1721:n2-2cf2a0662804d715",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-26T16:24:49Z",
+  "actualizada": "2026-12-28T02:06:17Z",
+  "huella_texto": "818c0c42afaecd88",
+  "notas": 4,
+  "app": "Tappy Woodpecker",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "20f2bb506fd4"
+  ]
+ }
+}
