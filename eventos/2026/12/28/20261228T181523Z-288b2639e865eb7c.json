@@ -1,0 +1,32 @@
+{
+ "id": "288b2639e865eb7c",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-28T18:15:23.873102Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1766"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1766",
+ "datos": {
+  "estado": "info",
+  "revision": 6,
+  "creada": "2026-12-28T16:28:59Z",
+  "actualizada": "2026-12-28T16:49:04Z",
+  "huella_texto": "f007a81b6770d5c0",
+  "notas": 11,
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "info",
+    "fecha": "2026-12-28T16:32:07Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

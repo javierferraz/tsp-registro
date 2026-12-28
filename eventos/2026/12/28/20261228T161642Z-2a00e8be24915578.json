@@ -1,0 +1,29 @@
+{
+ "id": "2a00e8be24915578",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-28T16:16:42.902026Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1764"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1764",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-12-28T15:28:35Z",
+  "actualizada": "2026-12-28T16:13:06Z",
+  "huella_texto": "08819aab270eac7e",
+  "notas": 3,
+  "etiquetas": [
+   "fallo",
+   "tablero"
+  ],
+  "prioridad": "media"
+ }
+}

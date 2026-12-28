@@ -1,0 +1,36 @@
+{
+ "id": "c293d88123ac75cc",
+ "tipo": "ejecucion.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-28T16:16:42.970475Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-28-09"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.importada:T-2026-12-28-09",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-28T15:55:17Z",
+  "actualizada": "2026-12-28T16:15:33Z",
+  "tarjeta": "S-1763",
+  "repo": "2606-thestromboliproject",
+  "tamano": "S",
+  "modelo": "claude-sonnet-5-6",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 20,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 6
+  },
+  "commits": 4,
+  "rama": "main",
+  "subida": true,
+  "con_informe": true
+ }
+}
