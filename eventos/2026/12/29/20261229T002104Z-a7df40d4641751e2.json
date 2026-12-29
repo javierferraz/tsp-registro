@@ -1,0 +1,22 @@
+{
+ "id": "a7df40d4641751e2",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-29T00:21:04.326365Z",
+ "autor": {
+  "papel": "motor",
+  "identidad": "vigilante-github"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "vigilante-github"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:vigilante-github:20261229T002104326365",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-12-29T00:21:04.326365Z",
+  "origen": "propio",
+  "detalle": "run 52416048930"
+ }
+}
