@@ -1,0 +1,28 @@
+{
+ "id": "7b06ab383ab3978d",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-29T16:15:32.035192Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1770"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1770",
+ "datos": {
+  "estado": "curso",
+  "revision": 1,
+  "creada": "2026-12-29T16:13:06Z",
+  "actualizada": "2026-12-29T16:13:06Z",
+  "huella_texto": "9fb8309068e10224",
+  "notas": 1,
+  "etiquetas": [
+   "site"
+  ],
+  "prioridad": "media"
+ }
+}
