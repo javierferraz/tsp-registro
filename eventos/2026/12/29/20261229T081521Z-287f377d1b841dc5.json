@@ -1,0 +1,31 @@
+{
+ "id": "287f377d1b841dc5",
+ "tipo": "informe.importado",
+ "version_esquema": 1,
+ "fecha": "2026-12-29T08:15:21.141042Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "informe",
+  "id": "fichas-2026-12-29"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "informe.importado:fichas-2026-12-29",
+ "datos": {
+  "vigia": "fichas",
+  "fecha": "2026-12-29",
+  "ruta": "docs/web/vigia-fichas/ultimo.md",
+  "sha256": "3c4130e6eef08879d2aeda67f39ef314da8decc15b0cc2acf95bec2b6bbd8fc0",
+  "cifras": {
+   "funcionalidades_no_mencionadas": 19,
+   "textos_obsoletos": 11,
+   "promesas_de_mas": 7,
+   "app_revisadas": 12,
+   "sin_revisar_por_error": 0,
+   "sin_cambios": 15,
+   "fuera_del_chequeo": 2
+  }
+ }
+}
