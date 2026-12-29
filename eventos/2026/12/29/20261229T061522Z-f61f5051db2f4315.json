@@ -1,0 +1,34 @@
+{
+ "id": "f61f5051db2f4315",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-29T06:15:22.179596Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1719"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1719:n2-ae8afa4e1c047fcf",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-12-26T16:24:04Z",
+  "actualizada": "2026-12-29T02:10:38Z",
+  "huella_texto": "6db83d0644932d75",
+  "notas": 5,
+  "app": "Diligent Beaver",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "4f5d9bfbd1e6",
+   "4a683e55510d"
+  ]
+ }
+}

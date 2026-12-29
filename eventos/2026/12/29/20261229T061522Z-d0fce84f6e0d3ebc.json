@@ -1,0 +1,35 @@
+{
+ "id": "d0fce84f6e0d3ebc",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-29T06:15:22.181873Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1720"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1720:n3-ecbf6370bbcaf5ac",
+ "datos": {
+  "estado": "validar",
+  "revision": 5,
+  "creada": "2026-12-26T16:24:32Z",
+  "actualizada": "2026-12-29T02:10:38Z",
+  "huella_texto": "77faf87eb8fcc353",
+  "notas": 7,
+  "app": "Silent Frog",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "6bc609817b62",
+   "cef75615d5dd",
+   "3fd2c3f27b86"
+  ]
+ }
+}

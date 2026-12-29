@@ -1,0 +1,47 @@
+{
+ "id": "9e5b08c226beaf34",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-29T06:15:22.190980Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1730"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1730:n1-0cf4fcb1b32bdedd",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-12-26T19:21:31Z",
+  "actualizada": "2026-12-29T02:31:14Z",
+  "huella_texto": "1c393428ea6d2037",
+  "notas": 8,
+  "app": "Agile Ant",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja",
+  "check": "maquina",
+  "commits": [
+   "7cef33432b62"
+  ],
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-29T02:19:02Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-29T02:30:45Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

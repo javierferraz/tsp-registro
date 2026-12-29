@@ -1,0 +1,58 @@
+{
+ "id": "bf036cc2f2b66e59",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-29T06:15:22.208610Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1761"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1761:n3-770f741f6b6c9b49",
+ "datos": {
+  "estado": "validar",
+  "revision": 11,
+  "creada": "2026-12-28T08:05:29Z",
+  "actualizada": "2026-12-29T02:17:44Z",
+  "huella_texto": "2cd3d53068a343fd",
+  "notas": 18,
+  "etiquetas": [
+   "site"
+  ],
+  "check": "ojos",
+  "commits": [
+   "92b048ada606",
+   "379617afc84c",
+   "288886eb0087",
+   "d762b7360d17",
+   "77cf431113d0",
+   "628ac90e2243",
+   "e72c97d7c03f",
+   "3a60f9b0826f"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-28T20:49:05Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "curso",
+    "fecha": "2026-12-28T22:05:53Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-28T22:30:13Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

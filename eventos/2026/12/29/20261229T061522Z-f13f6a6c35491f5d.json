@@ -1,0 +1,33 @@
+{
+ "id": "f13f6a6c35491f5d",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-29T06:15:22.183396Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1723"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1723:n2-80cc60dc916aa06a",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-26T18:37:25Z",
+  "actualizada": "2026-12-29T02:10:38Z",
+  "huella_texto": "59be898854a45650",
+  "notas": 4,
+  "app": "Tidy Koala",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "check": "ojos",
+  "commits": [
+   "fdabb8c0a761"
+  ]
+ }
+}
