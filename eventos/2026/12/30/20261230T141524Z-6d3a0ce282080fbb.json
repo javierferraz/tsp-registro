@@ -1,0 +1,44 @@
+{
+ "id": "6d3a0ce282080fbb",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-30T14:15:24.312701Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1774"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1774",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-30T12:12:35Z",
+  "actualizada": "2026-12-30T12:57:09Z",
+  "huella_texto": "238cae71f42a1b97",
+  "notas": 5,
+  "app": "Neat Bluejay",
+  "prioridad": "alta",
+  "check": "maquina",
+  "commits": [
+   "69090c9ef861"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "curso",
+    "fecha": "2026-12-30T12:17:22Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-30T12:57:09Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

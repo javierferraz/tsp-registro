@@ -1,0 +1,29 @@
+{
+ "id": "5a030a6cfa79d1bb",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-30T14:15:24.287136Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1693"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1693:n3-c7de8824b3880271",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 9,
+  "creada": "2026-12-24T15:03:24Z",
+  "actualizada": "2026-12-30T14:06:41Z",
+  "huella_texto": "493f7152a5469f7f",
+  "notas": 17,
+  "app": "Quiet Panda",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

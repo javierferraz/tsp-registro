@@ -1,0 +1,37 @@
+{
+ "id": "ab9d431feb7fd0e7",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-30T14:15:24.307036Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1773"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1773",
+ "datos": {
+  "estado": "validar",
+  "revision": 2,
+  "creada": "2026-12-30T09:09:12Z",
+  "actualizada": "2026-12-30T09:09:57Z",
+  "huella_texto": "2c57eef3f47373d7",
+  "notas": 3,
+  "app": "Tidy Koala",
+  "check": "maquina",
+  "commits": [
+   "ca79c2bcf5f8"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-30T09:09:57Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

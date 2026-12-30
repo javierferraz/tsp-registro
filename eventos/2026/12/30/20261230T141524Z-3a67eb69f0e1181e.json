@@ -1,0 +1,29 @@
+{
+ "id": "3a67eb69f0e1181e",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-30T14:15:24.293178Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1694"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1694:n1-576b7a6bf94a080f",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-12-24T15:03:52Z",
+  "actualizada": "2026-12-30T12:57:34Z",
+  "huella_texto": "a4dc0a74834ced67",
+  "notas": 3,
+  "app": "Neat Bluejay",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}
