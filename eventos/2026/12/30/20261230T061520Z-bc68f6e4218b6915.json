@@ -1,0 +1,29 @@
+{
+ "id": "bc68f6e4218b6915",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-30T06:15:20.554831Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1686"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1686:n2-1bc4a048602d757a",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 3,
+  "creada": "2026-12-24T15:02:49Z",
+  "actualizada": "2026-12-30T02:25:17Z",
+  "huella_texto": "a557fedead894c66",
+  "notas": 4,
+  "app": "Sharp Crab",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

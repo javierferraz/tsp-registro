@@ -1,0 +1,22 @@
+{
+ "id": "e4d8eb7bb1d50653",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-30T06:16:06.973146Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "registro-diario"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:registro-diario:20261230T061606973146",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-12-30T06:16:06.973146Z",
+  "origen": "propio",
+  "detalle": "11 evento(s), 0 rechazado(s)"
+ }
+}

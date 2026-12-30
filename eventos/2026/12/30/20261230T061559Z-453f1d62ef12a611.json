@@ -1,0 +1,22 @@
+{
+ "id": "453f1d62ef12a611",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-30T06:15:59.691562Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-vigia-soporte"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:tsp-vigia-soporte:52558053664",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-12-29T15:57:32.000000Z",
+  "origen": "github",
+  "detalle": "run 52558053664: success"
+ }
+}
