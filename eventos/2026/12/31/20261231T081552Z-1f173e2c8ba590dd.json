@@ -1,0 +1,29 @@
+{
+ "id": "1f173e2c8ba590dd",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-31T08:15:52.864792Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1684"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1684:n3-9bfe486552b54b66",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 4,
+  "creada": "2026-12-24T15:02:43Z",
+  "actualizada": "2026-12-31T07:27:33Z",
+  "huella_texto": "7639f512777b7cae",
+  "notas": 7,
+  "app": "Mighty Bison",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}
