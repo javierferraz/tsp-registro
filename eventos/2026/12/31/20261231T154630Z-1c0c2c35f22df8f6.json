@@ -1,0 +1,64 @@
+{
+ "id": "1c0c2c35f22df8f6",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-31T15:46:30.043847Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1375"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1375:n11-e457a3509c2a66cc",
+ "datos": {
+  "estado": "curso",
+  "revision": 23,
+  "creada": "2026-11-29T19:51:13Z",
+  "actualizada": "2026-12-31T14:13:35Z",
+  "huella_texto": "60bcd75b6e312e0e",
+  "notas": 48,
+  "app": "Measuring Marmot",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "6b28a9667eef",
+   "fc7b89cc8b08",
+   "23b355a99cba",
+   "04fa7a5042a5",
+   "6ccbec3f1a8b",
+   "a414b3f04d1f",
+   "a8ce420bc16c",
+   "b6f0ed281a09",
+   "46bb0aafbcab",
+   "605b8d5f7a3b",
+   "b44798b25ee1",
+   "71f17f9a2fed",
+   "c679017ca233",
+   "279ca9d72f8d",
+   "7aae2f0d83a8",
+   "174e22b669b9",
+   "739d85235882",
+   "09af21554570",
+   "fb4afcb41707"
+  ],
+  "movimientos": [
+   {
+    "de": "propuesta",
+    "a": "adelante",
+    "fecha": "2026-12-31T14:11:28Z",
+    "por": "claude"
+   },
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-31T14:11:31Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

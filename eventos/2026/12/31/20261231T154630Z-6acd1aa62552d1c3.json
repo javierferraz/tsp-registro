@@ -1,0 +1,58 @@
+{
+ "id": "6acd1aa62552d1c3",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-31T15:46:30.069214Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1498"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1498:n4-f75f790cfafc7734",
+ "datos": {
+  "estado": "hecha",
+  "revision": 10,
+  "creada": "2026-12-05T20:03:14Z",
+  "actualizada": "2026-12-31T13:48:49Z",
+  "huella_texto": "3346dc9db451d4ec",
+  "notas": 17,
+  "app": "Measuring Marmot",
+  "commits": [
+   "6b28a9667eef",
+   "739d85235882",
+   "a8ce420bc16c",
+   "fb4afcb41707",
+   "13c8f40f125b"
+  ],
+  "movimientos": [
+   {
+    "de": "pedida",
+    "a": "adelante",
+    "fecha": "2026-12-31T13:48:03Z",
+    "por": "claude"
+   },
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-31T13:48:04Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-31T13:48:22Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-31T13:48:49Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

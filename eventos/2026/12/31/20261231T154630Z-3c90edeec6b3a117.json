@@ -1,0 +1,26 @@
+{
+ "id": "3c90edeec6b3a117",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-31T15:46:30.075271Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1502"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1502:n1-765b27e8edc47802",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2026-12-05T23:21:32Z",
+  "actualizada": "2026-12-31T13:49:25Z",
+  "huella_texto": "8b735a61c88fba33",
+  "notas": 3,
+  "app": "Measuring Marmot",
+  "prioridad": "alta"
+ }
+}
