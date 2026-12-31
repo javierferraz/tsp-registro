@@ -1,0 +1,48 @@
+{
+ "id": "649c1dc882108229",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-31T06:15:23.089186Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1732"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1732:n1-5d1de101edd69f0d",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-26T19:22:56Z",
+  "actualizada": "2026-12-31T02:14:42Z",
+  "huella_texto": "eb659afb1c55c428",
+  "notas": 6,
+  "app": "Crafty Fox",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja",
+  "check": "maquina",
+  "commits": [
+   "2787194dc512",
+   "8afac4c2fd29"
+  ],
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2026-12-31T02:05:29Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-31T02:14:42Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

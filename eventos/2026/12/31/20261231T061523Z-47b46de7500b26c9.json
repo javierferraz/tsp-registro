@@ -1,0 +1,40 @@
+{
+ "id": "47b46de7500b26c9",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-31T06:15:23.081136Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1731"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1731:n2-27d12d8976f4fb99",
+ "datos": {
+  "estado": "hecha",
+  "revision": 5,
+  "creada": "2026-12-26T19:22:31Z",
+  "actualizada": "2026-12-31T02:04:14Z",
+  "huella_texto": "f8e87cf781a47259",
+  "notas": 9,
+  "app": "Sharp Crab",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja",
+  "commits": [
+   "7c320de3a786"
+  ],
+  "movimientos": [
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-31T02:04:14Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

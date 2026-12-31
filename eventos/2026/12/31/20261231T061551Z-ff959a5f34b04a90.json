@@ -1,0 +1,22 @@
+{
+ "id": "ff959a5f34b04a90",
+ "tipo": "proceso.latido",
+ "version_esquema": 1,
+ "fecha": "2026-12-31T06:15:51.409415Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "proceso",
+  "id": "tsp-parte-diario"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "latido:tsp-parte-diario:52788588724",
+ "datos": {
+  "resultado": "ok",
+  "ejecutado": "2026-12-30T16:10:54.000000Z",
+  "origen": "github",
+  "detalle": "run 52788588724: success"
+ }
+}
