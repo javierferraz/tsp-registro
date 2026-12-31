@@ -1,0 +1,71 @@
+{
+ "id": "03f23f05cb55ed41",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2026-12-31T20:15:22.072792Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1375"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1375:n12-23fa1117d96a7924",
+ "datos": {
+  "estado": "hecha",
+  "revision": 25,
+  "creada": "2026-11-29T19:51:13Z",
+  "actualizada": "2026-12-31T17:18:09Z",
+  "huella_texto": "60bcd75b6e312e0e",
+  "notas": 52,
+  "app": "Measuring Marmot",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media",
+  "commits": [
+   "6b28a9667eef",
+   "fc7b89cc8b08",
+   "23b355a99cba",
+   "04fa7a5042a5",
+   "6ccbec3f1a8b",
+   "a414b3f04d1f",
+   "a8ce420bc16c",
+   "b6f0ed281a09",
+   "46bb0aafbcab",
+   "605b8d5f7a3b",
+   "b44798b25ee1",
+   "71f17f9a2fed",
+   "c679017ca233",
+   "279ca9d72f8d",
+   "7aae2f0d83a8",
+   "174e22b669b9",
+   "739d85235882",
+   "09af21554570",
+   "fb4afcb41707",
+   "a47e85bea96f",
+   "99746d4c6bf1",
+   "b0fd4dec6e1e",
+   "13c8f40f125b",
+   "72f50f9fc3f7",
+   "e6ed67242ec0",
+   "718d9117aa45"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-31T17:14:17Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-31T17:18:09Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
