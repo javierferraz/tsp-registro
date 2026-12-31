@@ -1,0 +1,42 @@
+{
+ "id": "512f3dec101c8de4",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2026-12-31T10:16:51.440797Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1780"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1780",
+ "datos": {
+  "estado": "hecha",
+  "revision": 3,
+  "creada": "2026-12-31T09:05:15Z",
+  "actualizada": "2026-12-31T09:09:31Z",
+  "huella_texto": "aa7a1063d5d9927f",
+  "notas": 5,
+  "app": "Site",
+  "commits": [
+   "fcfa9d796794"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2026-12-31T09:07:15Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2026-12-31T09:09:31Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
