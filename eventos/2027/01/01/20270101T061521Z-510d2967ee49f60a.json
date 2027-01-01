@@ -1,0 +1,48 @@
+{
+ "id": "510d2967ee49f60a",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2027-01-01T06:15:21.455457Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1733"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1733:n1-4c82a1b6480d4316",
+ "datos": {
+  "estado": "validar",
+  "revision": 3,
+  "creada": "2026-12-26T19:23:22Z",
+  "actualizada": "2027-01-01T02:21:04Z",
+  "huella_texto": "4ef7c4cc9b998b44",
+  "notas": 6,
+  "app": "Vivid Butterfly",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja",
+  "check": "maquina",
+  "commits": [
+   "0eb0486a2cb1",
+   "c48993a89aaa"
+  ],
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2027-01-01T02:02:18Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2027-01-01T02:21:04Z",
+    "por": "claude"
+   }
+  ]
+ }
+}

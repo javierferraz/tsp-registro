@@ -1,0 +1,35 @@
+{
+ "id": "d129ceb980c83586",
+ "tipo": "ejecucion.cambiada",
+ "version_esquema": 1,
+ "fecha": "2027-01-01T06:15:21.482377Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2026-12-31-02"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.cambiada:T-2026-12-31-02:n2-33fe81c36cd86056",
+ "datos": {
+  "estado": "done",
+  "creada": "2026-12-31T09:30:38Z",
+  "actualizada": "2026-12-31T12:13:53Z",
+  "repo": "2611-libro-comic",
+  "tamano": "M",
+  "modelo": "claude-sonnet-5-6",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 163,
+  "verificacion": "unverifiable",
+  "criterios": {
+   "pass": 7
+  },
+  "commits": 5,
+  "rama": "main",
+  "subida": true,
+  "con_informe": true
+ }
+}
