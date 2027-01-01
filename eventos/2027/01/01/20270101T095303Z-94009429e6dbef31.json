@@ -1,0 +1,28 @@
+{
+ "id": "94009429e6dbef31",
+ "tipo": "ejecucion.importada",
+ "version_esquema": 1,
+ "fecha": "2027-01-01T09:53:03.318528Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "ejecucion",
+  "id": "T-2027-01-01-01"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "ejecucion.importada:T-2027-01-01-01",
+ "datos": {
+  "estado": "running",
+  "creada": "2027-01-01T09:23:38Z",
+  "actualizada": "2027-01-01T09:23:38Z",
+  "repo": "2610-roaring-lion",
+  "tamano": "M",
+  "modelo": "sonnet",
+  "esfuerzo": "high",
+  "intentos": 1,
+  "minutos": 0,
+  "con_informe": false
+ }
+}

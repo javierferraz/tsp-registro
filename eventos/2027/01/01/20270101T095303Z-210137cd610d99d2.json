@@ -1,0 +1,29 @@
+{
+ "id": "210137cd610d99d2",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2027-01-01T09:53:03.168701Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1783"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1783:n1-93500118d00ebeaf",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2027-01-01T04:04:22Z",
+  "actualizada": "2027-01-01T08:56:51Z",
+  "huella_texto": "26c1c18135709778",
+  "notas": 3,
+  "app": "Measuring Marmot",
+  "etiquetas": [
+   "release"
+  ],
+  "prioridad": "media"
+ }
+}

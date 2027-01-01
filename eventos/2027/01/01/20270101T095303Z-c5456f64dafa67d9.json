@@ -1,0 +1,32 @@
+{
+ "id": "c5456f64dafa67d9",
+ "tipo": "informe.importado",
+ "version_esquema": 1,
+ "fecha": "2027-01-01T09:53:03.476325Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "informe",
+  "id": "contenidos-2027-01-01"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "informe.importado:contenidos-2027-01-01",
+ "datos": {
+  "vigia": "contenidos",
+  "fecha": "2027-01-01",
+  "ruta": "docs/web/vigia-contenidos/ultimo.json",
+  "sha256": "2f4c79206b3184c800ec383083784003c5f0f93758bfe6908f770c598bc7ec3d",
+  "cifras": {
+   "seo_fallos": 0,
+   "seo_avisos": 40,
+   "paginas_revisadas": 85,
+   "paginas_sin_visitas": 11,
+   "descargas_semana": 6,
+   "pageviews": 284,
+   "visitors": 172,
+   "visits": 255
+  }
+ }
+}

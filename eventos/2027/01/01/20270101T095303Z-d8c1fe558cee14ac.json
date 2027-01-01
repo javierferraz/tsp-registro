@@ -1,0 +1,43 @@
+{
+ "id": "d8c1fe558cee14ac",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2027-01-01T09:53:03.192355Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1785"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1785:n1-cf6cfc16b7edc8a4",
+ "datos": {
+  "estado": "hecha",
+  "revision": 3,
+  "creada": "2027-01-01T04:06:27Z",
+  "actualizada": "2027-01-01T09:40:39Z",
+  "huella_texto": "1cf57c5d5af1513a",
+  "notas": 5,
+  "app": "Measuring Marmot",
+  "commits": [
+   "c755af96cdd3",
+   "a038c5a4b372"
+  ],
+  "movimientos": [
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2027-01-01T08:55:43Z",
+    "por": "claude"
+   },
+   {
+    "de": "validar",
+    "a": "hecha",
+    "fecha": "2027-01-01T09:40:39Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
