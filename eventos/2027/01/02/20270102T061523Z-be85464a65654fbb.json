@@ -1,0 +1,48 @@
+{
+ "id": "be85464a65654fbb",
+ "tipo": "tarjeta.cambiada",
+ "version_esquema": 1,
+ "fecha": "2027-01-02T06:15:23.027287Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1734"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.cambiada:S-1734:n1-3c3e489f160f1bdb",
+ "datos": {
+  "estado": "validar",
+  "revision": 4,
+  "creada": "2026-12-26T19:23:44Z",
+  "actualizada": "2027-01-02T02:14:42Z",
+  "huella_texto": "b9e971ac005c583b",
+  "notas": 8,
+  "app": "Handy Raccoon",
+  "etiquetas": [
+   "desarrollo"
+  ],
+  "prioridad": "baja",
+  "check": "maquina",
+  "commits": [
+   "59909ba36b86",
+   "11f5aacadc63"
+  ],
+  "movimientos": [
+   {
+    "de": "adelante",
+    "a": "curso",
+    "fecha": "2027-01-02T02:03:36Z",
+    "por": "claude"
+   },
+   {
+    "de": "curso",
+    "a": "validar",
+    "fecha": "2027-01-02T02:13:54Z",
+    "por": "claude"
+   }
+  ]
+ }
+}
