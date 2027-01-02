@@ -1,0 +1,26 @@
+{
+ "id": "10a203255b3d7e7b",
+ "tipo": "tarjeta.importada",
+ "version_esquema": 1,
+ "fecha": "2027-01-02T10:15:17.319798Z",
+ "autor": {
+  "papel": "importador",
+  "identidad": "importador-pc"
+ },
+ "entidad": {
+  "tipo": "tarjeta",
+  "id": "S-1795"
+ },
+ "correlacion": null,
+ "clave_idempotencia": "tarjeta.importada:S-1795",
+ "datos": {
+  "estado": "propuesta",
+  "revision": 2,
+  "creada": "2027-01-02T09:26:25Z",
+  "actualizada": "2027-01-02T09:27:05Z",
+  "huella_texto": "867bb3ce926182b2",
+  "notas": 3,
+  "app": "Measuring Marmot",
+  "prioridad": "media"
+ }
+}
